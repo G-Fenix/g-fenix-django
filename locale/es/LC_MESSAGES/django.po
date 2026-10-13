@@ -8118,3 +8118,464 @@ msgstr ""
 
 msgid "HOSPITALITY · MULTI-LOCATION"
 msgstr "HOSTELERÍA · MULTI-LOCAL"
+
+# ── LEGAL PAGES (legal notice, privacy, cookies, terms, cookie banner) ──
+msgid "Trade name"
+msgstr "Nombre comercial"
+
+msgid "Owner"
+msgstr "Titular"
+
+msgid "Tax ID (NIF/NIE)"
+msgstr "NIF/NIE"
+
+msgid "Registered address"
+msgstr "Domicilio"
+
+msgid "Registry details"
+msgstr "Datos registrales"
+
+msgid "Website"
+msgstr "Sitio web"
+
+msgid "2. Cookies We Use"
+msgstr "2. Cookies que utilizamos"
+
+msgid "Duration"
+msgstr "Duración"
+
+msgid "Security: protects the forms against cross-site request forgery (CSRF)."
+msgstr "Seguridad: protege los formularios frente a la falsificación de peticiones en sitios cruzados (CSRF)."
+
+msgid "Remembers the language you selected."
+msgstr "Recuerda el idioma que ha seleccionado."
+
+msgid "Keeps authorised staff signed in to the administration area. It is not set for regular visitors."
+msgstr "Mantiene la sesión del personal autorizado en el área de administración. No se instala a los visitantes habituales."
+
+msgid "2 weeks"
+msgstr "2 semanas"
+
+msgid "Remembers whether you accepted or rejected cookies in the banner."
+msgstr "Recuerda si ha aceptado o rechazado las cookies en el banner."
+
+msgid "session storage"
+msgstr "almacenamiento de sesión"
+
+msgid "Keeps your scroll position when you switch language."
+msgstr "Conserva su posición en la página al cambiar de idioma."
+
+msgid "Until you close the tab"
+msgstr "Hasta que cierre la pestaña"
+
+msgid "3. Third-Party Content"
+msgstr "3. Contenido de terceros"
+
+msgid "4. How to Manage or Delete Cookies"
+msgstr "4. Cómo gestionar o eliminar las cookies"
+
+msgid "5. Changes to This Policy"
+msgstr "5. Cambios en esta política"
+
+msgid "This Cookie Policy explains which cookies and similar technologies are used on g-fenix.com, in accordance with Article 22.2 of Spanish Law 34/2002 (LSSI-CE) and the GDPR."
+msgstr "Esta Política de Cookies explica qué cookies y tecnologías similares se utilizan en g-fenix.com, de conformidad con el artículo 22.2 de la Ley 34/2002 (LSSI-CE) y el RGPD."
+
+msgid "<strong>In short:</strong> we do not use analytics, advertising or tracking cookies. We only use the technical cookies needed for the website to work. Google Maps cookies are only set if you accept them in the cookie banner."
+msgstr "<strong>En resumen:</strong> no utilizamos cookies analíticas, publicitarias ni de seguimiento. Solo usamos las cookies técnicas necesarias para el funcionamiento del sitio web. Las cookies de Google Maps solo se instalan si las acepta en el banner de cookies."
+
+msgid "Cookies are small text files that a website stores in your browser. Similar technologies, such as the browser's local or session storage, work in a comparable way. They allow the website to work properly, remember your preferences and keep it secure."
+msgstr "Las cookies son pequeños archivos de texto que un sitio web guarda en su navegador. Otras tecnologías similares, como el almacenamiento local o de sesión del navegador, funcionan de forma parecida. Permiten que el sitio web funcione correctamente, recuerde sus preferencias y se mantenga seguro."
+
+msgid "All the cookies below are first-party cookies set by g-fenix.com. They are strictly necessary or used for a function you have requested, so they are exempt from consent under Article 22.2 LSSI-CE."
+msgstr "Todas las cookies siguientes son propias, instaladas por g-fenix.com. Son estrictamente necesarias o se utilizan para una función que usted ha solicitado, por lo que están exentas de consentimiento según el artículo 22.2 LSSI-CE."
+
+msgid "The Contact page includes a Google Maps map. It is only loaded if you click “Accept” in the cookie banner or “Accept and load map” on the map itself. Once loaded, Google may set its own cookies and receive information such as your IP address. These cookies are controlled by Google, not by G-Fenix."
+msgstr "La página de Contacto incluye un mapa de Google Maps. Solo se carga si hace clic en “Aceptar” en el banner de cookies o en “Aceptar y cargar el mapa” sobre el propio mapa. Una vez cargado, Google puede instalar sus propias cookies y recibir información como su dirección IP. Estas cookies están controladas por Google, no por G-Fenix."
+
+msgid "More information: <a href=\"https://policies.google.com/technologies/cookies\" target=\"_blank\" rel=\"noopener\">how Google uses cookies</a>."
+msgstr "Más información: <a href=\"https://policies.google.com/technologies/cookies\" target=\"_blank\" rel=\"noopener\">cómo utiliza Google las cookies</a>."
+
+msgid "We also load fonts, icons and scripts from external content delivery networks (Google Fonts, cdnjs, jsDelivr, unpkg). These services technically receive your IP address when your browser requests the files."
+msgstr "También cargamos tipografías, iconos y scripts desde redes externas de distribución de contenidos (Google Fonts, cdnjs, jsDelivr, unpkg). Estos servicios reciben técnicamente su dirección IP cuando su navegador solicita los archivos."
+
+msgid "You can change your choice at any time with the “Cookie settings” link at the bottom of every page. If you withdraw your consent, Google cookies that have already been set can be deleted from your browser settings."
+msgstr "Puede cambiar su elección en cualquier momento con el enlace “Configuración de cookies” que encontrará al pie de cada página. Si retira su consentimiento, puede eliminar desde la configuración de su navegador las cookies de Google que ya se hayan instalado."
+
+msgid "You can block or delete cookies at any time from your browser settings (Chrome, Firefox, Safari, Edge, etc.). If you block the technical cookies, some features — such as sending the contact form or remembering your language — may not work properly."
+msgstr "Puede bloquear o eliminar las cookies en cualquier momento desde la configuración de su navegador (Chrome, Firefox, Safari, Edge, etc.). Si bloquea las cookies técnicas, algunas funciones —como el envío del formulario de contacto o el recuerdo de su idioma— podrían no funcionar correctamente."
+
+msgid "If we ever start using analytics, advertising or other non-essential cookies, we will update this policy and add them to the cookie banner so that you can accept or reject them before they are used."
+msgstr "Si en algún momento empezamos a utilizar cookies analíticas, publicitarias u otras no necesarias, actualizaremos esta política y las añadiremos al banner de cookies para que pueda aceptarlas o rechazarlas antes de que se utilicen."
+
+msgid "Legal documents"
+msgstr "Documentos legales"
+
+msgid "Legal Notice"
+msgstr "Aviso Legal"
+
+msgid "Questions about this document? Write to us at <a href=\"mailto:hello@g-fenix.com\">hello@g-fenix.com</a>."
+msgstr "¿Tiene preguntas sobre este documento? Escríbanos a <a href=\"mailto:hello@g-fenix.com\">hello@g-fenix.com</a>."
+
+msgid "G-Fenix | Legal Notice"
+msgstr "G-Fenix | Aviso Legal"
+
+msgid "1. Website Owner"
+msgstr "1. Titular del sitio web"
+
+msgid "2. Purpose of the Website"
+msgstr "2. Objeto del sitio web"
+
+msgid "3. Conditions of Use"
+msgstr "3. Condiciones de uso"
+
+msgid "4. Intellectual and Industrial Property"
+msgstr "4. Propiedad intelectual e industrial"
+
+msgid "5. Liability"
+msgstr "5. Responsabilidad"
+
+msgid "6. Links to Other Websites"
+msgstr "6. Enlaces a otros sitios web"
+
+msgid "7. Applicable Law"
+msgstr "7. Legislación aplicable"
+
+msgid "In compliance with Article 10 of Spanish Law 34/2002 of 11 July on Information Society Services and Electronic Commerce (LSSI-CE), we provide the following information about the owner of this website."
+msgstr "En cumplimiento del artículo 10 de la Ley 34/2002, de 11 de julio, de Servicios de la Sociedad de la Información y de Comercio Electrónico (LSSI-CE), se facilitan a continuación los datos identificativos del titular de este sitio web."
+
+msgid "This website presents the services of G-Fenix — web development, QR menu and digital card solutions, AI chatbots, data consultancy, training and automation — and allows visitors to get in touch with us."
+msgstr "Este sitio web presenta los servicios de G-Fenix —desarrollo web, soluciones de menú QR y tarjeta digital, chatbots con IA, consultoría de datos, formación y automatización— y permite a los visitantes ponerse en contacto con nosotros."
+
+msgid "Access to and use of this website imply acceptance of this Legal Notice, our <a href=\"%(terms_url)s\">Terms of Service</a>, our <a href=\"%(privacy_url)s\">Privacy Policy</a> and our <a href=\"%(cookie_url)s\">Cookie Policy</a>."
+msgstr "El acceso y uso de este sitio web implican la aceptación de este Aviso Legal, de nuestros <a href=\"%(terms_url)s\">Términos de Servicio</a>, de nuestra <a href=\"%(privacy_url)s\">Política de Privacidad</a> y de nuestra <a href=\"%(cookie_url)s\">Política de Cookies</a>."
+
+msgid "All content on this website — including texts, design, graphics, logos, images and source code — is owned by G-Fenix or used under licence. Reproducing, distributing or transforming it without our prior written permission is not allowed. Third-party trademarks and technology logos shown on the website belong to their respective owners and are used for informational purposes only."
+msgstr "Todos los contenidos de este sitio web —incluidos textos, diseño, gráficos, logotipos, imágenes y código fuente— son propiedad de G-Fenix o se utilizan bajo licencia. Queda prohibida su reproducción, distribución o transformación sin nuestra autorización previa por escrito. Las marcas de terceros y los logotipos de tecnologías que aparecen en el sitio pertenecen a sus respectivos titulares y se muestran únicamente con fines informativos."
+
+msgid "We make every reasonable effort to keep the information on this website accurate and up to date, but we cannot guarantee that it is free of errors or always available. To the extent permitted by law, G-Fenix is not liable for damages caused by interruptions, technical failures, viruses or misuse of the website by third parties."
+msgstr "Hacemos todos los esfuerzos razonables para que la información de este sitio web sea correcta y esté actualizada, pero no podemos garantizar que esté libre de errores ni que esté siempre disponible. En la medida en que lo permita la ley, G-Fenix no se hace responsable de los daños causados por interrupciones, fallos técnicos, virus o un uso indebido del sitio por parte de terceros."
+
+msgid "This website contains links to third-party websites and social networks (for example Instagram, Facebook, GitHub, WhatsApp or Telegram). We do not control their content and are not responsible for it or for their privacy practices; their own terms and policies apply."
+msgstr "Este sitio web contiene enlaces a sitios web y redes sociales de terceros (por ejemplo, Instagram, Facebook, GitHub, WhatsApp o Telegram). No controlamos su contenido ni somos responsables de él ni de sus prácticas de privacidad; se aplican sus propios términos y políticas."
+
+msgid "This Legal Notice is governed by Spanish law."
+msgstr "Este Aviso Legal se rige por la legislación española."
+
+msgid "1. Data Controller"
+msgstr "1. Responsable del tratamiento"
+
+msgid "The controller of your personal data is the owner of this website:"
+msgstr "El responsable del tratamiento de sus datos personales es el titular de este sitio web:"
+
+msgid "2. What Data We Process and Why"
+msgstr "2. Qué datos tratamos y para qué"
+
+msgid "2.1 Contact form"
+msgstr "2.1 Formulario de contacto"
+
+msgid "Data:"
+msgstr "Datos:"
+
+msgid "First name, last name, email address, subject and message."
+msgstr "Nombre, apellidos, dirección de correo electrónico, asunto y mensaje."
+
+msgid "Purpose:"
+msgstr "Finalidad:"
+
+msgid "Legal basis:"
+msgstr "Base jurídica:"
+
+msgid "Retention:"
+msgstr "Conservación:"
+
+msgid "2.2 “Have a project in mind?” form"
+msgstr "2.2 Formulario “¿Tienes un proyecto en mente?”"
+
+msgid "Email address and, if you tick the optional box, your consent to receive news and offers."
+msgstr "Dirección de correo electrónico y, si marca la casilla opcional, su consentimiento para recibir novedades y ofertas."
+
+msgid "Until you withdraw your consent or ask us to stop contacting you."
+msgstr "Hasta que retire su consentimiento o nos pida que dejemos de contactarle."
+
+msgid "2.3 G-Chat (AI assistant)"
+msgstr "2.3 G-Chat (asistente de IA)"
+
+msgid "The messages you type into the chat and the language of the page."
+msgstr "Los mensajes que escribe en el chat y el idioma de la página."
+
+msgid "Please do not share personal, confidential or sensitive information in the chat."
+msgstr "Por favor, no comparta información personal, confidencial o sensible en el chat."
+
+msgid "2.4 Email, phone, WhatsApp and Telegram"
+msgstr "2.4 Correo electrónico, teléfono, WhatsApp y Telegram"
+
+msgid "Your name, contact details and the content of your messages."
+msgstr "Su nombre, sus datos de contacto y el contenido de sus mensajes."
+
+msgid "To reply to you and, where applicable, manage the services you contract with us."
+msgstr "Responderle y, en su caso, gestionar los servicios que contrate con nosotros."
+
+msgid "Your request and, if you become a client, the performance of the contract (Art. 6(1)(b) GDPR)."
+msgstr "Su solicitud y, si pasa a ser cliente, la ejecución del contrato (art. 6.1.b RGPD)."
+
+msgid "As long as needed to handle your request and, for clients, for the periods required by tax and commercial law."
+msgstr "El tiempo necesario para atender su solicitud y, en el caso de clientes, durante los plazos exigidos por la normativa fiscal y mercantil."
+
+msgid "2.5 Technical data"
+msgstr "2.5 Datos técnicos"
+
+msgid "IP address, browser and device type, pages requested and date and time of access, recorded in server logs."
+msgstr "Dirección IP, tipo de navegador y dispositivo, páginas solicitadas y fecha y hora de acceso, registrados en los logs del servidor."
+
+msgid "To run the website, prevent abuse and keep it secure."
+msgstr "Hacer funcionar el sitio web, prevenir abusos y mantenerlo seguro."
+
+msgid "Our legitimate interest in the security and proper operation of the website (Art. 6(1)(f) GDPR)."
+msgstr "Nuestro interés legítimo en la seguridad y el correcto funcionamiento del sitio web (art. 6.1.f RGPD)."
+
+msgid "For a limited period, normally no longer than 90 days."
+msgstr "Durante un periodo limitado, normalmente no superior a 90 días."
+
+msgid "3. Who Receives Your Data"
+msgstr "3. Quién recibe sus datos"
+
+msgid "hosting of the website and its database."
+msgstr "alojamiento del sitio web y de su base de datos."
+
+msgid "email service (sending and receiving emails)."
+msgstr "servicio de correo electrónico (envío y recepción de correos)."
+
+msgid "AI model that powers G-Chat; it only receives the messages typed into the chat."
+msgstr "modelo de IA que impulsa G-Chat; solo recibe los mensajes escritos en el chat."
+
+msgid "map on the Contact page; it is only loaded with your consent."
+msgstr "mapa de la página de Contacto; solo se carga con su consentimiento."
+
+msgid "4. International Transfers"
+msgstr "4. Transferencias internacionales"
+
+msgid "5. Your Rights"
+msgstr "5. Sus derechos"
+
+msgid "You can exercise the following rights at any time, free of charge:"
+msgstr "Puede ejercer en cualquier momento y de forma gratuita los siguientes derechos:"
+
+msgid "Access — find out whether we process your data and obtain a copy."
+msgstr "Acceso: saber si tratamos sus datos y obtener una copia."
+
+msgid "Rectification — correct inaccurate or incomplete data."
+msgstr "Rectificación: corregir datos inexactos o incompletos."
+
+msgid "Erasure — ask us to delete your data."
+msgstr "Supresión: pedirnos que eliminemos sus datos."
+
+msgid "Restriction — ask us to limit how we use your data."
+msgstr "Limitación: pedirnos que limitemos el uso de sus datos."
+
+msgid "Objection — object to processing based on our legitimate interest."
+msgstr "Oposición: oponerse al tratamiento basado en nuestro interés legítimo."
+
+msgid "Portability — receive your data in a structured, machine-readable format."
+msgstr "Portabilidad: recibir sus datos en un formato estructurado y de lectura mecánica."
+
+msgid "Withdrawal of consent — at any time, without affecting the lawfulness of processing carried out before."
+msgstr "Retirada del consentimiento: en cualquier momento, sin que ello afecte a la licitud del tratamiento anterior."
+
+msgid "6. Minors"
+msgstr "6. Menores de edad"
+
+msgid "7. Security"
+msgstr "7. Seguridad"
+
+msgid "8. Cookies"
+msgstr "8. Cookies"
+
+msgid "9. Changes to This Policy"
+msgstr "9. Cambios en esta política"
+
+msgid "This Privacy Policy explains how G-Fenix processes the personal data you share with us through this website — in particular through the contact form, the “Have a project in mind?” email form and the G-Chat assistant — in accordance with the EU General Data Protection Regulation (GDPR, Regulation (EU) 2016/679) and Spanish Organic Law 3/2018 on Personal Data Protection and Guarantee of Digital Rights (LOPDGDD)."
+msgstr "Esta Política de Privacidad explica cómo G-Fenix trata los datos personales que nos facilita a través de este sitio web —en particular, mediante el formulario de contacto, el formulario de correo “¿Tienes un proyecto en mente?” y el asistente G-Chat— de acuerdo con el Reglamento General de Protección de Datos de la UE (RGPD, Reglamento (UE) 2016/679) y la Ley Orgánica 3/2018, de Protección de Datos Personales y garantía de los derechos digitales (LOPDGDD)."
+
+msgid "We have not appointed a Data Protection Officer because it is not mandatory for our activity. For any privacy question, write to hello@g-fenix.com."
+msgstr "No hemos designado un Delegado de Protección de Datos porque no es obligatorio para nuestra actividad. Para cualquier cuestión sobre privacidad, escríbanos a hello@g-fenix.com."
+
+msgid "To answer your enquiry, send you an automatic confirmation email and, if you ask for it, prepare a proposal."
+msgstr "Responder a su consulta, enviarle un correo automático de confirmación y, si lo solicita, preparar una propuesta."
+
+msgid "Your consent, given by ticking the box on the form, and the application of pre-contractual measures at your request (Art. 6(1)(a) and (b) GDPR)."
+msgstr "Su consentimiento, otorgado al marcar la casilla del formulario, y la aplicación de medidas precontractuales a petición suya (art. 6.1.a y 6.1.b RGPD)."
+
+msgid "Until your enquiry has been handled and, after that, for up to 2 years, unless a business relationship follows or you ask us to delete it earlier."
+msgstr "Hasta que se haya gestionado su consulta y, después, durante un máximo de 2 años, salvo que se inicie una relación comercial o nos pida suprimirlos antes."
+
+msgid "To contact you about your project and send you an automatic confirmation email. Only if you also tick the optional box will we send you occasional news and offers about our services; you can unsubscribe at any time by replying to any of our emails or writing to hello@g-fenix.com."
+msgstr "Ponernos en contacto con usted sobre su proyecto y enviarle un correo automático de confirmación. Solo si marca también la casilla opcional le enviaremos ocasionalmente novedades y ofertas sobre nuestros servicios; puede darse de baja en cualquier momento respondiendo a cualquiera de nuestros correos o escribiendo a hello@g-fenix.com."
+
+msgid "Your consent (Art. 6(1)(a) GDPR and Art. 21 LSSI-CE). You can withdraw it at any time."
+msgstr "Su consentimiento (art. 6.1.a RGPD y art. 21 LSSI-CE). Puede retirarlo en cualquier momento."
+
+msgid "To generate an automatic answer to your question. Messages are sent to our AI provider (Anthropic) to produce the reply. G-Fenix does not store chat conversations."
+msgstr "Generar una respuesta automática a su pregunta. Los mensajes se envían a nuestro proveedor de IA (Anthropic) para producir la respuesta. G-Fenix no almacena las conversaciones del chat."
+
+msgid "Our legitimate interest in answering the questions you choose to ask us (Art. 6(1)(f) GDPR)."
+msgstr "Nuestro interés legítimo en responder a las preguntas que decide hacernos (art. 6.1.f RGPD)."
+
+msgid "Not stored by G-Fenix. The AI provider may keep the data for a limited period under its commercial terms, which do not allow it to use the data to train its models."
+msgstr "G-Fenix no los almacena. El proveedor de IA puede conservarlos durante un periodo limitado conforme a sus condiciones comerciales, que no le permiten utilizarlos para entrenar sus modelos."
+
+msgid "Providing your data is voluntary, but the fields marked as required are needed to handle your request. We do not make automated decisions or create profiles that produce legal effects on you."
+msgstr "Facilitar sus datos es voluntario, pero los campos marcados como obligatorios son necesarios para atender su solicitud. No tomamos decisiones automatizadas ni elaboramos perfiles que produzcan efectos jurídicos sobre usted."
+
+msgid "We do not sell your personal data or share it with third parties. To run the website we use the following service providers, which process data only on our behalf and following our instructions (data processors), under agreements that comply with the GDPR:"
+msgstr "No vendemos sus datos personales ni los compartimos con terceros. Para hacer funcionar el sitio web utilizamos los siguientes proveedores de servicios, que tratan los datos únicamente por cuenta nuestra y siguiendo nuestras instrucciones (encargados del tratamiento), en virtud de contratos conformes con el RGPD:"
+
+msgid "content delivery networks that serve fonts, icons and scripts; they technically receive your IP address when your browser loads these files."
+msgstr "redes de distribución de contenidos que sirven tipografías, iconos y scripts; reciben técnicamente su dirección IP cuando su navegador carga estos archivos."
+
+msgid "We may also disclose your data to public authorities, judges and courts when we are legally obliged to do so."
+msgstr "También podremos comunicar sus datos a las autoridades públicas, jueces y tribunales cuando estemos legalmente obligados a ello."
+
+msgid "Some of these providers (such as Render, Anthropic, Google and Cloudflare) are based in, or may process data in, the United States. In those cases transfers are covered by the EU–U.S. Data Privacy Framework when the provider is certified under it, or by the Standard Contractual Clauses approved by the European Commission (Art. 46 GDPR)."
+msgstr "Algunos de estos proveedores (como Render, Anthropic, Google y Cloudflare) están ubicados en Estados Unidos o pueden tratar datos allí. En esos casos, las transferencias se amparan en el Marco de Privacidad de Datos UE-EE. UU. cuando el proveedor está certificado, o en las Cláusulas Contractuales Tipo aprobadas por la Comisión Europea (art. 46 RGPD)."
+
+msgid "To exercise them, email hello@g-fenix.com with the subject “Data protection”, stating which right you want to exercise. We may ask you for additional information to verify your identity. We will reply within one month."
+msgstr "Para ejercerlos, envíe un correo a hello@g-fenix.com con el asunto “Protección de datos”, indicando el derecho que desea ejercer. Podremos pedirle información adicional para verificar su identidad. Le responderemos en el plazo de un mes."
+
+msgid "If you believe your rights have not been respected, you can file a complaint with the Spanish Data Protection Agency (AEPD) at <a href=\"https://www.aepd.es\" target=\"_blank\" rel=\"noopener\">www.aepd.es</a>."
+msgstr "Si considera que no se han respetado sus derechos, puede presentar una reclamación ante la Agencia Española de Protección de Datos (AEPD) en <a href=\"https://www.aepd.es\" target=\"_blank\" rel=\"noopener\">www.aepd.es</a>."
+
+msgid "Our services are aimed at businesses and adults. We do not knowingly collect data from children under 14. If you are under 14, please do not send us your personal data."
+msgstr "Nuestros servicios se dirigen a empresas y personas adultas. No recopilamos conscientemente datos de menores de 14 años. Si es menor de 14 años, por favor, no nos envíe sus datos personales."
+
+msgid "We apply appropriate technical and organisational measures to protect your data: all traffic is encrypted with HTTPS (TLS), access to stored messages is restricted to authorised team members, and our providers apply their own security safeguards."
+msgstr "Aplicamos medidas técnicas y organizativas adecuadas para proteger sus datos: todo el tráfico se cifra mediante HTTPS (TLS), el acceso a los mensajes almacenados está restringido a los miembros autorizados del equipo y nuestros proveedores aplican sus propias garantías de seguridad."
+
+msgid "We only use technical cookies that are necessary for the website to work. The Google map on the Contact page, which sets Google cookies, is only loaded if you accept it in the cookie banner. You can find all the details in our <a href=\"%(cookie_url)s\">Cookie Policy</a>."
+msgstr "Solo utilizamos cookies técnicas necesarias para el funcionamiento del sitio web. El mapa de Google de la página de Contacto, que instala cookies de Google, solo se carga si lo acepta en el banner de cookies. Encontrará todos los detalles en nuestra <a href=\"%(cookie_url)s\">Política de Cookies</a>."
+
+msgid "We may update this policy to reflect legal or technical changes. We will publish any new version on this page with its update date and, if the changes are significant, we will let you know through a notice on the website."
+msgstr "Podemos actualizar esta política para reflejar cambios legales o técnicos. Publicaremos cualquier nueva versión en esta página con su fecha de actualización y, si los cambios son relevantes, se lo comunicaremos mediante un aviso en el sitio web."
+
+msgid "1. About These Terms"
+msgstr "1. Sobre estos términos"
+
+msgid "2. Our Services"
+msgstr "2. Nuestros servicios"
+
+msgid "3. Proposals and Contracts"
+msgstr "3. Propuestas y contratos"
+
+msgid "4. Prices and Payment"
+msgstr "4. Precios y pago"
+
+msgid "5. Client Responsibilities"
+msgstr "5. Responsabilidades del cliente"
+
+msgid "6. Intellectual Property"
+msgstr "6. Propiedad intelectual"
+
+msgid "We may mention completed projects in our portfolio unless the client objects in writing."
+msgstr "Podemos mencionar los proyectos finalizados en nuestro portfolio, salvo que el cliente se oponga por escrito."
+
+msgid "7. Acceptable Use of the Website"
+msgstr "7. Uso aceptable del sitio web"
+
+msgid "When using the Website you agree not to:"
+msgstr "Al utilizar el Sitio web, se compromete a no:"
+
+msgid "use it for unlawful purposes or in a way that harms G-Fenix or third parties;"
+msgstr "utilizarlo con fines ilícitos o de forma que perjudique a G-Fenix o a terceros;"
+
+msgid "try to access systems or data without authorisation, or introduce viruses or malicious code;"
+msgstr "intentar acceder sin autorización a sistemas o datos, ni introducir virus o código malicioso;"
+
+msgid "copy content automatically (scraping) or overload the Website;"
+msgstr "copiar contenidos de forma automatizada (scraping) ni sobrecargar el Sitio web;"
+
+msgid "send false data, spam or messages that are not genuine enquiries through the forms or the chat."
+msgstr "enviar a través de los formularios o del chat datos falsos, spam o mensajes que no sean consultas reales."
+
+msgid "8. G-Chat AI Assistant"
+msgstr "8. Asistente de IA G-Chat"
+
+msgid "9. Liability"
+msgstr "9. Responsabilidad"
+
+msgid "10. Consumers"
+msgstr "10. Consumidores"
+
+msgid "11. Third-Party Links"
+msgstr "11. Enlaces de terceros"
+
+msgid "12. Governing Law and Jurisdiction"
+msgstr "12. Legislación aplicable y jurisdicción"
+
+msgid "13. Changes to These Terms"
+msgstr "13. Cambios en estos términos"
+
+msgid "These Terms of Service govern the use of the website g-fenix.com (the “Website”) and the general conditions of the services offered by G-Fenix (identified in the <a href=\"%(notice_url)s\">Legal Notice</a>). By using the Website you accept these Terms. If you do not agree with them, please do not use the Website."
+msgstr "Estos Términos de Servicio regulan el uso del sitio web g-fenix.com (el “Sitio web”) y las condiciones generales de los servicios que ofrece G-Fenix (identificado en el <a href=\"%(notice_url)s\">Aviso Legal</a>). Al utilizar el Sitio web, usted acepta estos Términos. Si no está de acuerdo con ellos, le rogamos que no utilice el Sitio web."
+
+msgid "G-Fenix offers web development, QR menu and digital card solutions, AI chatbots and agents, data consultancy, training, and automation services. The descriptions, examples, timelines and prices shown on the Website are for information only and do not constitute a binding offer."
+msgstr "G-Fenix ofrece servicios de desarrollo web, soluciones de menú QR y tarjeta digital, chatbots y agentes de IA, consultoría de datos, formación y automatización. Las descripciones, ejemplos, plazos y precios que aparecen en el Sitio web son meramente informativos y no constituyen una oferta vinculante."
+
+msgid "Each project is governed by a written proposal or contract that sets out its scope, deliverables, timeline, price and payment schedule. The project starts once the client has accepted the proposal in writing (email is enough). If a proposal or contract conflicts with these Terms, the proposal or contract prevails."
+msgstr "Cada proyecto se rige por una propuesta o un contrato por escrito que establece su alcance, entregables, calendario, precio y forma de pago. El proyecto comienza cuando el cliente acepta la propuesta por escrito (basta con un correo electrónico). Si una propuesta o contrato contradice estos Términos, prevalecerá la propuesta o el contrato."
+
+msgid "Prices are quoted in euros and, unless stated otherwise, do not include VAT. Payments are usually made in instalments linked to project milestones, as set out in each proposal. The number of revision rounds included is specified in the proposal; additional work or changes in scope are quoted separately."
+msgstr "Los precios se indican en euros y, salvo que se especifique lo contrario, no incluyen el IVA. Los pagos suelen realizarse en plazos vinculados a los hitos del proyecto, según lo establecido en cada propuesta. El número de rondas de revisión incluidas se especifica en la propuesta; los trabajos adicionales o los cambios de alcance se presupuestan por separado."
+
+msgid "The client agrees to provide accurate information and, on time, the content, access and feedback needed for the project, and guarantees that it holds the rights to any material it provides (texts, images, logos, data). Delays in providing them may extend the agreed timeline."
+msgstr "El cliente se compromete a facilitar información veraz y, a tiempo, los contenidos, accesos y comentarios necesarios para el proyecto, y garantiza que dispone de los derechos sobre cualquier material que aporte (textos, imágenes, logotipos, datos). Los retrasos en su entrega pueden ampliar el calendario acordado."
+
+msgid "The content of the Website (texts, design, graphics, logos and code) belongs to G-Fenix or its licensors and may not be reproduced without our prior written consent."
+msgstr "Los contenidos del Sitio web (textos, diseño, gráficos, logotipos y código) pertenecen a G-Fenix o a sus licenciantes y no pueden reproducirse sin nuestro consentimiento previo por escrito."
+
+msgid "Unless otherwise agreed in writing, once a project has been paid in full the client owns its content, domain, data and the code developed specifically for it. G-Fenix keeps ownership of its pre-existing tools, components and know-how, and grants the client a licence to use them as part of the delivered project. Open-source components remain subject to their own licences."
+msgstr "Salvo acuerdo por escrito en contrario, una vez abonado íntegramente un proyecto, el cliente es titular de sus contenidos, dominio, datos y del código desarrollado específicamente para él. G-Fenix conserva la titularidad de sus herramientas, componentes y conocimientos preexistentes, y concede al cliente una licencia para utilizarlos como parte del proyecto entregado. Los componentes de código abierto siguen sujetos a sus propias licencias."
+
+msgid "G-Chat answers automatically using artificial intelligence. Its answers may be inaccurate or incomplete and are not professional advice or a binding offer: prices, deadlines and commitments are only valid when included in a written proposal. Please do not share personal, confidential or sensitive information in the chat."
+msgstr "G-Chat responde de forma automática mediante inteligencia artificial. Sus respuestas pueden ser inexactas o incompletas y no constituyen asesoramiento profesional ni una oferta vinculante: los precios, plazos y compromisos solo son válidos cuando figuran en una propuesta por escrito. Por favor, no comparta información personal, confidencial o sensible en el chat."
+
+msgid "The Website is provided “as is”. To the extent permitted by law, G-Fenix is not liable for indirect or consequential damages arising from the use of the Website or reliance on its content. Liability related to client projects is governed by the corresponding proposal or contract. Nothing in these Terms limits liability that cannot be limited by law, such as liability for wilful misconduct or gross negligence."
+msgstr "El Sitio web se ofrece “tal cual”. En la medida en que lo permita la ley, G-Fenix no será responsable de los daños indirectos o consecuentes derivados del uso del Sitio web o de la confianza depositada en sus contenidos. La responsabilidad relativa a los proyectos de clientes se rige por la propuesta o el contrato correspondiente. Nada de lo dispuesto en estos Términos limita la responsabilidad que no puede limitarse por ley, como la derivada de dolo o culpa grave."
+
+msgid "If you contract our services as a consumer, you keep all the rights granted to you by consumer protection law, including, where applicable, the right to withdraw from a distance contract within 14 days (Spanish Royal Legislative Decree 1/2007). If you ask us to start the work during that period and then withdraw, you will have to pay for the part of the service already provided."
+msgstr "Si contrata nuestros servicios como consumidor, conserva todos los derechos que le reconoce la normativa de protección de los consumidores, incluido, cuando proceda, el derecho de desistimiento de un contrato a distancia en un plazo de 14 días (Real Decreto Legislativo 1/2007). Si nos pide que comencemos el trabajo durante ese plazo y después desiste, deberá abonar la parte del servicio ya prestada."
+
+msgid "These Terms are governed by Spanish law. Any dispute will be submitted to the courts of Barcelona, except where you are a consumer, in which case you may go to the courts of your place of residence."
+msgstr "Estos Términos se rigen por la legislación española. Cualquier controversia se someterá a los juzgados y tribunales de Barcelona, salvo que usted sea consumidor, en cuyo caso podrá acudir a los tribunales de su domicilio."
+
+msgid "We may update these Terms. The version published on this page, with its update date, is the one that applies. Changes do not affect projects already agreed, which remain governed by their own proposal or contract."
+msgstr "Podemos actualizar estos Términos. La versión aplicable es la publicada en esta página con su fecha de actualización. Los cambios no afectan a los proyectos ya acordados, que se siguen rigiendo por su propia propuesta o contrato."
+
+msgid "Also send me occasional news and offers (optional)"
+msgstr "Envíame también novedades y ofertas ocasionales (opcional)"
+
+msgid "Cookie settings"
+msgstr "Configuración de cookies"
+
+msgid "Cookies"
+msgstr "Cookies"
+
+msgid "We only use the technical cookies this website needs to work. If you accept, we will also load the Google Maps map on the Contact page, which sets Google cookies."
+msgstr "Solo usamos las cookies técnicas que este sitio web necesita para funcionar. Si aceptas, también cargaremos el mapa de Google Maps de la página de Contacto, que instala cookies de Google."
+
+msgid "Reject"
+msgstr "Rechazar"
+
+msgid "Accept"
+msgstr "Aceptar"
+
+msgid "This map is provided by Google Maps, which sets its own cookies. It is only loaded with your consent."
+msgstr "Este mapa lo ofrece Google Maps, que instala sus propias cookies. Solo se carga con tu consentimiento."
+
+msgid "Accept and load map"
+msgstr "Aceptar y cargar el mapa"
+
+msgid "G-Fenix Location"
+msgstr "Ubicación de G-Fenix"
+
+msgid "Message sent successfully!"
+msgstr "¡Mensaje enviado correctamente!"
+

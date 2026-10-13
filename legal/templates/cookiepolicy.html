@@ -1,70 +1,71 @@
-{% extends "layout.html" %}
-{% load static i18n %}
+{% extends "legal_base.html" %}
+{% load i18n %}
 {% block title %}{% trans "G-Fenix | Cookie Policy" %}{% endblock %}
+{% block legal_title %}{% trans "Cookie Policy" %}{% endblock %}
 
-{% block content %}
-<section class="container py-5 page-dark">
-  <h1>{% trans "Cookie Policy" %}</h1>
-  <p><strong>{% trans "Last updated:" %}</strong> {% trans "June 2025" %}</p>
+{% block legal_content %}
+  <p>{% blocktrans %}This Cookie Policy explains which cookies and similar technologies are used on g-fenix.com, in accordance with Article 22.2 of Spanish Law 34/2002 (LSSI-CE) and the GDPR.{% endblocktrans %}</p>
+  <p class="legal-callout">{% blocktrans %}<strong>In short:</strong> we do not use analytics, advertising or tracking cookies. We only use the technical cookies needed for the website to work. Google Maps cookies are only set if you accept them in the cookie banner.{% endblocktrans %}</p>
 
   <h2>{% trans "1. What Are Cookies?" %}</h2>
-  {% blocktrans %}Cookies are small text files placed on your device. They help keep you signed in, secure the Platform, and improve performance.{% endblocktrans %}
+  <p>{% blocktrans %}Cookies are small text files that a website stores in your browser. Similar technologies, such as the browser's local or session storage, work in a comparable way. They allow the website to work properly, remember your preferences and keep it secure.{% endblocktrans %}</p>
 
-  <h2>{% trans "2. Who Sets Cookies?" %}</h2>
-  <ul>
-    <li><strong>{% trans "First-party cookies" %}</strong> — {% trans "set by G-Fenix." %}</li>
-    <li><strong>{% trans "Third-party cookies" %}</strong> — {% blocktrans %}set by our providers (e.g., analytics, payment).{% endblocktrans %}</li>
-  </ul>
+  <h2>{% trans "2. Cookies We Use" %}</h2>
+  <p>{% blocktrans %}All the cookies below are first-party cookies set by g-fenix.com. They are strictly necessary or used for a function you have requested, so they are exempt from consent under Article 22.2 LSSI-CE.{% endblocktrans %}</p>
+  <div class="table-responsive">
+    <table class="table">
+      <thead>
+        <tr>
+          <th>{% trans "Name" %}</th>
+          <th>{% trans "Purpose" %}</th>
+          <th>{% trans "Duration" %}</th>
+          <th>{% trans "Type" %}</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><code>csrftoken</code></td>
+          <td>{% trans "Security: protects the forms against cross-site request forgery (CSRF)." %}</td>
+          <td>{% trans "1 year" %}</td>
+          <td>{% trans "Technical" %}</td>
+        </tr>
+        <tr>
+          <td><code>django_language</code></td>
+          <td>{% trans "Remembers the language you selected." %}</td>
+          <td>{% trans "1 year" %}</td>
+          <td>{% trans "Preferences" %}</td>
+        </tr>
+        <tr>
+          <td><code>sessionid</code></td>
+          <td>{% trans "Keeps authorised staff signed in to the administration area. It is not set for regular visitors." %}</td>
+          <td>{% trans "2 weeks" %}</td>
+          <td>{% trans "Technical" %}</td>
+        </tr>
+        <tr>
+          <td><code>gf_cookie_consent</code></td>
+          <td>{% trans "Remembers whether you accepted or rejected cookies in the banner." %}</td>
+          <td>{% trans "1 year" %}</td>
+          <td>{% trans "Technical" %}</td>
+        </tr>
+        <tr>
+          <td><code>gf_scroll_pos</code><br><small>({% trans "session storage" %})</small></td>
+          <td>{% trans "Keeps your scroll position when you switch language." %}</td>
+          <td>{% trans "Until you close the tab" %}</td>
+          <td>{% trans "Technical" %}</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
 
-  <h2>{% trans "3. Types of Cookies We Use" %}</h2>
-  <ul>
-    <li><strong>{% trans "Strictly necessary" %}</strong> — {% trans "session, CSRF, authentication." %}</li>
-    <li><strong>{% trans "Preferences" %}</strong> — {% trans "remembers language and UI choices." %}</li>
-    <li><strong>{% trans "Analytics" %}</strong> — {% trans "helps us understand usage to improve the Platform (consent-based)." %}</li>
-    <li><strong>{% trans "Security & fraud prevention" %}</strong></li>
-    <li><strong>{% trans "Marketing (optional)" %}</strong> — {% trans "only if you opt-in." %}</li>
-  </ul>
+  <h2>{% trans "3. Third-Party Content" %}</h2>
+  <p>{% blocktrans %}The Contact page includes a Google Maps map. It is only loaded if you click “Accept” in the cookie banner or “Accept and load map” on the map itself. Once loaded, Google may set its own cookies and receive information such as your IP address. These cookies are controlled by Google, not by G-Fenix.{% endblocktrans %}</p>
+  <p>{% blocktrans %}More information: <a href="https://policies.google.com/technologies/cookies" target="_blank" rel="noopener">how Google uses cookies</a>.{% endblocktrans %}</p>
+  <p>{% blocktrans %}We also load fonts, icons and scripts from external content delivery networks (Google Fonts, cdnjs, jsDelivr, unpkg). These services technically receive your IP address when your browser requests the files.{% endblocktrans %}</p>
 
-  <h2>{% trans "4. Cookies in Use (examples)" %}</h2>
-  <table class="table">
-    <thead>
-      <tr>
-        <th>{% trans "Name" %}</th>
-        <th>{% trans "Purpose" %}</th>
-        <th>{% trans "Type" %}</th>
-        <th>{% trans "Retention" %}</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td>sessionid</td>
-        <td>{% trans "Keeps you logged in (strictly necessary)." %}</td>
-        <td>{% trans "First-party" %}</td>
-        <td>{% trans "Session" %}</td>
-      </tr>
-      <tr>
-        <td>csrftoken</td>
-        <td>{% trans "Protects against cross-site request forgery." %}</td>
-        <td>{% trans "First-party" %}</td>
-        <td>{% trans "1 year" %}</td>
-      </tr>
-      <tr>
-        <td>django_language</td>
-        <td>{% trans "Stores your language preference." %}</td>
-        <td>{% trans "First-party" %}</td>
-        <td>{% trans "1 year" %}</td>
-      </tr>
-      <tr>
-        <td>_ga, _gid</td>
-        <td>{% trans "Analytics (only with your consent)." %}</td>
-        <td>{% trans "Third-party" %}</td>
-        <td>{% trans "26 months" %}</td>
-      </tr>
-    </tbody>
-  </table>
+  <h2>{% trans "4. How to Manage or Delete Cookies" %}</h2>
+  <p>{% blocktrans %}You can change your choice at any time with the “Cookie settings” link at the bottom of every page. If you withdraw your consent, Google cookies that have already been set can be deleted from your browser settings.{% endblocktrans %}</p>
+  <p>{% blocktrans %}You can block or delete cookies at any time from your browser settings (Chrome, Firefox, Safari, Edge, etc.). If you block the technical cookies, some features — such as sending the contact form or remembering your language — may not work properly.{% endblocktrans %}</p>
 
-  <h2>{% trans "5. Legal Basis" %}</h2>
-  {% blocktrans %}We use strictly necessary cookies without consent. All other cookies (e.g., analytics/marketing) are used only with your consent, which you can withdraw at any time.{% endblocktrans %}
-
-</section>
+  <h2>{% trans "5. Changes to This Policy" %}</h2>
+  <p>{% blocktrans %}If we ever start using analytics, advertising or other non-essential cookies, we will update this policy and add them to the cookie banner so that you can accept or reject them before they are used.{% endblocktrans %}</p>
 {% endblock %}

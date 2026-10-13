@@ -22,6 +22,9 @@ class NewsletterSubscriber(models.Model):
     email      = models.EmailField(unique=True)
     created_at = models.DateTimeField(auto_now_add=True)
     is_active  = models.BooleanField(default=True)
+    # Explicit opt-in for news/offers emails (LSSI-CE art. 21). Only send marketing when True.
+    marketing_consent    = models.BooleanField(default=False)
+    marketing_consent_at = models.DateTimeField(null=True, blank=True)
 
     class Meta:
         ordering = ['-created_at']

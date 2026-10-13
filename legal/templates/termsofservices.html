@@ -1,48 +1,53 @@
-{% extends “layout.html” %}
-{% load static i18n %}
-{% block title %}{% trans “G-Fenix | Terms of Service” %}{% endblock %}
+{% extends "legal_base.html" %}
+{% load i18n %}
+{% block title %}{% trans "G-Fenix | Terms of Service" %}{% endblock %}
+{% block legal_title %}{% trans "Terms of Service" %}{% endblock %}
 
-{% block content %}
-<section class=”container py-5 page-dark”>
-  <h1>{% trans “Terms of Service” %}</h1>
-  <p><strong>{% trans “Effective date:” %}</strong> {% trans “June 2025” %}</p>
+{% block legal_content %}
+  <h2>{% trans "1. About These Terms" %}</h2>
+  <p>{% blocktrans %}These Terms of Service govern the use of the website g-fenix.com (the “Website”) and the general conditions of the services offered by G-Fenix (identified in the <a href="{{ notice_url }}">Legal Notice</a>). By using the Website you accept these Terms. If you do not agree with them, please do not use the Website.{% endblocktrans %}</p>
 
-  <h2>{% trans “1. Acceptance” %}</h2>
-  <p>{% blocktrans %}By accessing or using the G-Fénix website and services, you agree to these Terms of Service and our Privacy Policy and Cookie Policy.{% endblocktrans %}</p>
+  <h2>{% trans "2. Our Services" %}</h2>
+  <p>{% blocktrans %}G-Fenix offers web development, QR menu and digital card solutions, AI chatbots and agents, data consultancy, training, and automation services. The descriptions, examples, timelines and prices shown on the Website are for information only and do not constitute a binding offer.{% endblocktrans %}</p>
 
-  <h2>{% trans “2. Services” %}</h2>
-  <p>{% blocktrans %}G-Fénix provides web development, AI integration, data consultancy, digital design, and related digital services. The scope, deliverables, and pricing of any project are agreed in a separate written proposal or contract.{% endblocktrans %}</p>
+  <h2>{% trans "3. Proposals and Contracts" %}</h2>
+  <p>{% blocktrans %}Each project is governed by a written proposal or contract that sets out its scope, deliverables, timeline, price and payment schedule. The project starts once the client has accepted the proposal in writing (email is enough). If a proposal or contract conflicts with these Terms, the proposal or contract prevails.{% endblocktrans %}</p>
 
-  <h2>{% trans “3. Use of the Website” %}</h2>
+  <h2>{% trans "4. Prices and Payment" %}</h2>
+  <p>{% blocktrans %}Prices are quoted in euros and, unless stated otherwise, do not include VAT. Payments are usually made in instalments linked to project milestones, as set out in each proposal. The number of revision rounds included is specified in the proposal; additional work or changes in scope are quoted separately.{% endblocktrans %}</p>
+
+  <h2>{% trans "5. Client Responsibilities" %}</h2>
+  <p>{% blocktrans %}The client agrees to provide accurate information and, on time, the content, access and feedback needed for the project, and guarantees that it holds the rights to any material it provides (texts, images, logos, data). Delays in providing them may extend the agreed timeline.{% endblocktrans %}</p>
+
+  <h2>{% trans "6. Intellectual Property" %}</h2>
+  <p>{% blocktrans %}The content of the Website (texts, design, graphics, logos and code) belongs to G-Fenix or its licensors and may not be reproduced without our prior written consent.{% endblocktrans %}</p>
+  <p>{% blocktrans %}Unless otherwise agreed in writing, once a project has been paid in full the client owns its content, domain, data and the code developed specifically for it. G-Fenix keeps ownership of its pre-existing tools, components and know-how, and grants the client a licence to use them as part of the delivered project. Open-source components remain subject to their own licences.{% endblocktrans %}</p>
+  <p>{% trans "We may mention completed projects in our portfolio unless the client objects in writing." %}</p>
+
+  <h2>{% trans "7. Acceptable Use of the Website" %}</h2>
+  <p>{% trans "When using the Website you agree not to:" %}</p>
   <ul>
-    <li>{% trans “You agree to use the website only for lawful purposes.” %}</li>
-    <li>{% trans “You must not attempt to access systems or data without authorisation, scrape content automatically, or interfere with the website’s operation.” %}</li>
-    <li>{% trans “Contact form submissions must be genuine enquiries.” %}</li>
+    <li>{% trans "use it for unlawful purposes or in a way that harms G-Fenix or third parties;" %}</li>
+    <li>{% trans "try to access systems or data without authorisation, or introduce viruses or malicious code;" %}</li>
+    <li>{% trans "copy content automatically (scraping) or overload the Website;" %}</li>
+    <li>{% trans "send false data, spam or messages that are not genuine enquiries through the forms or the chat." %}</li>
   </ul>
 
-  <h2>{% trans “4. AI Assistant” %}</h2>
-  <p>{% blocktrans %}Our website includes an AI-powered assistant. Responses are generated automatically and may not always be accurate. Do not share personal, confidential, or sensitive information through the chat. G-Fénix accepts no liability for decisions made based on AI responses.{% endblocktrans %}</p>
+  <h2>{% trans "8. G-Chat AI Assistant" %}</h2>
+  <p>{% blocktrans %}G-Chat answers automatically using artificial intelligence. Its answers may be inaccurate or incomplete and are not professional advice or a binding offer: prices, deadlines and commitments are only valid when included in a written proposal. Please do not share personal, confidential or sensitive information in the chat.{% endblocktrans %}</p>
 
-  <h2>{% trans “5. Intellectual Property” %}</h2>
-  <p>{% blocktrans %}All content on this website — including text, design, code, and graphics — belongs to G-Fénix or its licensors. You may not reproduce or reuse any content without our prior written consent.{% endblocktrans %}</p>
-  <p>{% blocktrans %}For client projects, intellectual property ownership is defined in the individual project contract. Unless otherwise agreed, full ownership transfers to the client upon final payment.{% endblocktrans %}</p>
+  <h2>{% trans "9. Liability" %}</h2>
+  <p>{% blocktrans %}The Website is provided “as is”. To the extent permitted by law, G-Fenix is not liable for indirect or consequential damages arising from the use of the Website or reliance on its content. Liability related to client projects is governed by the corresponding proposal or contract. Nothing in these Terms limits liability that cannot be limited by law, such as liability for wilful misconduct or gross negligence.{% endblocktrans %}</p>
 
-  <h2>{% trans “6. Disclaimers” %}</h2>
-  <p>{% blocktrans %}The website and AI assistant are provided “as is.” We make no warranties regarding uninterrupted availability, accuracy of AI responses, or fitness for a particular purpose, to the fullest extent permitted by law.{% endblocktrans %}</p>
+  <h2>{% trans "10. Consumers" %}</h2>
+  <p>{% blocktrans %}If you contract our services as a consumer, you keep all the rights granted to you by consumer protection law, including, where applicable, the right to withdraw from a distance contract within 14 days (Spanish Royal Legislative Decree 1/2007). If you ask us to start the work during that period and then withdraw, you will have to pay for the part of the service already provided.{% endblocktrans %}</p>
 
-  <h2>{% trans “7. Limitation of Liability” %}</h2>
-  <p>{% blocktrans %}To the maximum extent permitted by applicable law, G-Fénix is not liable for indirect, incidental, or consequential damages arising from the use of this website or reliance on any content on it.{% endblocktrans %}</p>
-
-  <h2>{% trans “8. Third-Party Links” %}</h2>
+  <h2>{% trans "11. Third-Party Links" %}</h2>
   <p>{% blocktrans %}The website may contain links to third-party websites. We are not responsible for their content or privacy practices.{% endblocktrans %}</p>
 
-  <h2>{% trans “9. Governing Law” %}</h2>
-  <p>{% blocktrans %}These Terms are governed by the laws of Spain. Any disputes shall be subject to the exclusive jurisdiction of the courts of Barcelona, except where mandatory consumer protection rules provide otherwise.{% endblocktrans %}</p>
+  <h2>{% trans "12. Governing Law and Jurisdiction" %}</h2>
+  <p>{% blocktrans %}These Terms are governed by Spanish law. Any dispute will be submitted to the courts of Barcelona, except where you are a consumer, in which case you may go to the courts of your place of residence.{% endblocktrans %}</p>
 
-  <h2>{% trans “10. Changes” %}</h2>
-  <p>{% blocktrans %}We may update these Terms from time to time. Continued use of the website after changes are posted constitutes acceptance of the updated Terms.{% endblocktrans %}</p>
-
-  <h2>{% trans “11. Contact” %}</h2>
-  <p>{% blocktrans %}Questions about these Terms? Contact us at hello@g-fenix.com{% endblocktrans %}</p>
-</section>
+  <h2>{% trans "13. Changes to These Terms" %}</h2>
+  <p>{% blocktrans %}We may update these Terms. The version published on this page, with its update date, is the one that applies. Changes do not affect projects already agreed, which remain governed by their own proposal or contract.{% endblocktrans %}</p>
 {% endblock %}

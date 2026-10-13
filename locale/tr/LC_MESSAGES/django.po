@@ -8035,3 +8035,464 @@ msgstr "● Yazıyor..."
 
 msgid "● Online"
 msgstr "● Çevrimiçi"
+
+# ── LEGAL PAGES (legal notice, privacy, cookies, terms, cookie banner) ──
+msgid "Trade name"
+msgstr "Ticari ad"
+
+msgid "Owner"
+msgstr "Sahibi"
+
+msgid "Tax ID (NIF/NIE)"
+msgstr "Vergi numarası (NIF/NIE)"
+
+msgid "Registered address"
+msgstr "Kayıtlı adres"
+
+msgid "Registry details"
+msgstr "Sicil bilgileri"
+
+msgid "Website"
+msgstr "Web sitesi"
+
+msgid "2. Cookies We Use"
+msgstr "2. Kullandığımız Çerezler"
+
+msgid "Duration"
+msgstr "Süre"
+
+msgid "Security: protects the forms against cross-site request forgery (CSRF)."
+msgstr "Güvenlik: formları siteler arası istek sahteciliğine (CSRF) karşı korur."
+
+msgid "Remembers the language you selected."
+msgstr "Seçtiğiniz dili hatırlar."
+
+msgid "Keeps authorised staff signed in to the administration area. It is not set for regular visitors."
+msgstr "Yetkili personelin yönetim paneline giriş yapmış olarak kalmasını sağlar. Normal ziyaretçiler için kullanılmaz."
+
+msgid "2 weeks"
+msgstr "2 hafta"
+
+msgid "Remembers whether you accepted or rejected cookies in the banner."
+msgstr "Çerez bildiriminde verdiğiniz kabul veya ret tercihini hatırlar."
+
+msgid "session storage"
+msgstr "oturum depolama"
+
+msgid "Keeps your scroll position when you switch language."
+msgstr "Dil değiştirdiğinizde sayfadaki kaydırma konumunuzu korur."
+
+msgid "Until you close the tab"
+msgstr "Sekmeyi kapatana kadar"
+
+msgid "3. Third-Party Content"
+msgstr "3. Üçüncü Taraf İçerikleri"
+
+msgid "4. How to Manage or Delete Cookies"
+msgstr "4. Çerezleri Yönetme veya Silme"
+
+msgid "5. Changes to This Policy"
+msgstr "5. Bu Politikadaki Değişiklikler"
+
+msgid "This Cookie Policy explains which cookies and similar technologies are used on g-fenix.com, in accordance with Article 22.2 of Spanish Law 34/2002 (LSSI-CE) and the GDPR."
+msgstr "Bu Çerez Politikası, 34/2002 sayılı İspanyol Kanunu'nun (LSSI-CE) 22.2. maddesi ve GDPR uyarınca g-fenix.com'da hangi çerezlerin ve benzeri teknolojilerin kullanıldığını açıklar."
+
+msgid "<strong>In short:</strong> we do not use analytics, advertising or tracking cookies. We only use the technical cookies needed for the website to work. Google Maps cookies are only set if you accept them in the cookie banner."
+msgstr "<strong>Kısacası:</strong> analiz, reklam veya takip çerezleri kullanmıyoruz. Yalnızca web sitesinin çalışması için gereken teknik çerezleri kullanıyoruz. Google Haritalar çerezleri yalnızca çerez bildiriminde kabul ederseniz yerleştirilir."
+
+msgid "Cookies are small text files that a website stores in your browser. Similar technologies, such as the browser's local or session storage, work in a comparable way. They allow the website to work properly, remember your preferences and keep it secure."
+msgstr "Çerezler, bir web sitesinin tarayıcınızda sakladığı küçük metin dosyalarıdır. Tarayıcının yerel depolama (local storage) veya oturum depolama (session storage) alanı gibi benzer teknolojiler de aynı şekilde çalışır. Bunlar web sitesinin düzgün çalışmasını, tercihlerinizin hatırlanmasını ve güvenliğin sağlanmasını mümkün kılar."
+
+msgid "All the cookies below are first-party cookies set by g-fenix.com. They are strictly necessary or used for a function you have requested, so they are exempt from consent under Article 22.2 LSSI-CE."
+msgstr "Aşağıdaki çerezlerin tamamı g-fenix.com tarafından yerleştirilen birinci taraf çerezlerdir. Kesinlikle gerekli oldukları veya talep ettiğiniz bir işlev için kullanıldıkları için LSSI-CE md. 22.2 uyarınca onay gerektirmezler."
+
+msgid "The Contact page includes a Google Maps map. It is only loaded if you click “Accept” in the cookie banner or “Accept and load map” on the map itself. Once loaded, Google may set its own cookies and receive information such as your IP address. These cookies are controlled by Google, not by G-Fenix."
+msgstr "İletişim sayfasında bir Google Haritalar haritası bulunur. Harita yalnızca çerez bildiriminde “Kabul et”e veya haritanın üzerindeki “Kabul et ve haritayı yükle” düğmesine tıklarsanız yüklenir. Yüklendikten sonra Google kendi çerezlerini yerleştirebilir ve IP adresiniz gibi bilgileri alabilir. Bu çerezler G-Fenix tarafından değil, Google tarafından kontrol edilir."
+
+msgid "More information: <a href=\"https://policies.google.com/technologies/cookies\" target=\"_blank\" rel=\"noopener\">how Google uses cookies</a>."
+msgstr "Daha fazla bilgi: <a href=\"https://policies.google.com/technologies/cookies\" target=\"_blank\" rel=\"noopener\">Google çerezleri nasıl kullanır</a>."
+
+msgid "We also load fonts, icons and scripts from external content delivery networks (Google Fonts, cdnjs, jsDelivr, unpkg). These services technically receive your IP address when your browser requests the files."
+msgstr "Ayrıca yazı tiplerini, simgeleri ve betikleri harici içerik dağıtım ağlarından (Google Fonts, cdnjs, jsDelivr, unpkg) yüklüyoruz. Tarayıcınız bu dosyaları talep ettiğinde bu hizmetler teknik olarak IP adresinizi alır."
+
+msgid "You can change your choice at any time with the “Cookie settings” link at the bottom of every page. If you withdraw your consent, Google cookies that have already been set can be deleted from your browser settings."
+msgstr "Tercihinizi dilediğiniz zaman her sayfanın altındaki “Çerez ayarları” bağlantısından değiştirebilirsiniz. Onayınızı geri çekerseniz, daha önce yerleştirilmiş Google çerezlerini tarayıcı ayarlarınızdan silebilirsiniz."
+
+msgid "You can block or delete cookies at any time from your browser settings (Chrome, Firefox, Safari, Edge, etc.). If you block the technical cookies, some features — such as sending the contact form or remembering your language — may not work properly."
+msgstr "Çerezleri dilediğiniz zaman tarayıcı ayarlarınızdan (Chrome, Firefox, Safari, Edge vb.) engelleyebilir veya silebilirsiniz. Teknik çerezleri engellerseniz iletişim formunun gönderilmesi veya dil tercihinizin hatırlanması gibi bazı özellikler düzgün çalışmayabilir."
+
+msgid "If we ever start using analytics, advertising or other non-essential cookies, we will update this policy and add them to the cookie banner so that you can accept or reject them before they are used."
+msgstr "İleride analiz, reklam veya zorunlu olmayan başka çerezler kullanmaya başlarsak bu politikayı güncelleyecek ve bu çerezleri, kullanılmadan önce kabul veya reddedebilmeniz için çerez bildirimine ekleyeceğiz."
+
+msgid "Legal documents"
+msgstr "Yasal belgeler"
+
+msgid "Legal Notice"
+msgstr "Yasal Bilgilendirme"
+
+msgid "Questions about this document? Write to us at <a href=\"mailto:hello@g-fenix.com\">hello@g-fenix.com</a>."
+msgstr "Bu belgeyle ilgili sorularınız mı var? Bize <a href=\"mailto:hello@g-fenix.com\">hello@g-fenix.com</a> adresinden yazın."
+
+msgid "G-Fenix | Legal Notice"
+msgstr "G-Fenix | Yasal Bilgilendirme"
+
+msgid "1. Website Owner"
+msgstr "1. Web Sitesinin Sahibi"
+
+msgid "2. Purpose of the Website"
+msgstr "2. Web Sitesinin Amacı"
+
+msgid "3. Conditions of Use"
+msgstr "3. Kullanım Koşulları"
+
+msgid "4. Intellectual and Industrial Property"
+msgstr "4. Fikri ve Sınai Mülkiyet"
+
+msgid "5. Liability"
+msgstr "5. Sorumluluk"
+
+msgid "6. Links to Other Websites"
+msgstr "6. Diğer Web Sitelerine Bağlantılar"
+
+msgid "7. Applicable Law"
+msgstr "7. Uygulanacak Hukuk"
+
+msgid "In compliance with Article 10 of Spanish Law 34/2002 of 11 July on Information Society Services and Electronic Commerce (LSSI-CE), we provide the following information about the owner of this website."
+msgstr "11 Temmuz tarihli ve 34/2002 sayılı İspanyol Bilgi Toplumu Hizmetleri ve Elektronik Ticaret Kanunu'nun (LSSI-CE) 10. maddesi uyarınca, bu web sitesinin sahibine ilişkin bilgiler aşağıda sunulmaktadır."
+
+msgid "This website presents the services of G-Fenix — web development, QR menu and digital card solutions, AI chatbots, data consultancy, training and automation — and allows visitors to get in touch with us."
+msgstr "Bu web sitesi G-Fenix'in hizmetlerini — web geliştirme, QR menü ve dijital kartvizit çözümleri, yapay zekâ sohbet botları, veri danışmanlığı, eğitim ve otomasyon — tanıtır ve ziyaretçilerin bizimle iletişime geçmesini sağlar."
+
+msgid "Access to and use of this website imply acceptance of this Legal Notice, our <a href=\"%(terms_url)s\">Terms of Service</a>, our <a href=\"%(privacy_url)s\">Privacy Policy</a> and our <a href=\"%(cookie_url)s\">Cookie Policy</a>."
+msgstr "Bu web sitesine erişmek ve siteyi kullanmak; bu Yasal Bilgilendirme'nin, <a href=\"%(terms_url)s\">Hizmet Şartları</a>'mızın, <a href=\"%(privacy_url)s\">Gizlilik Politikası</a>'mızın ve <a href=\"%(cookie_url)s\">Çerez Politikası</a>'mızın kabul edildiği anlamına gelir."
+
+msgid "All content on this website — including texts, design, graphics, logos, images and source code — is owned by G-Fenix or used under licence. Reproducing, distributing or transforming it without our prior written permission is not allowed. Third-party trademarks and technology logos shown on the website belong to their respective owners and are used for informational purposes only."
+msgstr "Bu web sitesindeki tüm içerikler — metinler, tasarım, grafikler, logolar, görseller ve kaynak kodu dâhil — G-Fenix'e aittir veya lisans kapsamında kullanılmaktadır. Önceden yazılı iznimiz olmadan çoğaltılması, dağıtılması veya değiştirilmesi yasaktır. Sitede yer alan üçüncü taraf markaları ve teknoloji logoları ilgili sahiplerine aittir ve yalnızca bilgilendirme amacıyla kullanılmaktadır."
+
+msgid "We make every reasonable effort to keep the information on this website accurate and up to date, but we cannot guarantee that it is free of errors or always available. To the extent permitted by law, G-Fenix is not liable for damages caused by interruptions, technical failures, viruses or misuse of the website by third parties."
+msgstr "Bu web sitesindeki bilgilerin doğru ve güncel olması için makul her türlü çabayı gösteriyoruz; ancak hatasız veya her zaman erişilebilir olacağını garanti edemeyiz. Yasaların izin verdiği ölçüde G-Fenix; kesintiler, teknik arızalar, virüsler veya sitenin üçüncü kişilerce kötüye kullanılmasından doğan zararlardan sorumlu değildir."
+
+msgid "This website contains links to third-party websites and social networks (for example Instagram, Facebook, GitHub, WhatsApp or Telegram). We do not control their content and are not responsible for it or for their privacy practices; their own terms and policies apply."
+msgstr "Bu web sitesi üçüncü taraf web sitelerine ve sosyal ağlara (örneğin Instagram, Facebook, GitHub, WhatsApp veya Telegram) bağlantılar içerir. Bu sitelerin içeriğini kontrol etmiyoruz; içeriklerinden ve gizlilik uygulamalarından sorumlu değiliz. Bu sitelerde kendi koşul ve politikaları geçerlidir."
+
+msgid "This Legal Notice is governed by Spanish law."
+msgstr "Bu Yasal Bilgilendirme İspanyol hukukuna tabidir."
+
+msgid "1. Data Controller"
+msgstr "1. Veri Sorumlusu"
+
+msgid "The controller of your personal data is the owner of this website:"
+msgstr "Kişisel verilerinizin sorumlusu bu web sitesinin sahibidir:"
+
+msgid "2. What Data We Process and Why"
+msgstr "2. Hangi Verileri Neden İşliyoruz"
+
+msgid "2.1 Contact form"
+msgstr "2.1 İletişim formu"
+
+msgid "Data:"
+msgstr "Veriler:"
+
+msgid "First name, last name, email address, subject and message."
+msgstr "Ad, soyad, e-posta adresi, konu ve mesaj."
+
+msgid "Purpose:"
+msgstr "Amaç:"
+
+msgid "Legal basis:"
+msgstr "Hukuki dayanak:"
+
+msgid "Retention:"
+msgstr "Saklama süresi:"
+
+msgid "2.2 “Have a project in mind?” form"
+msgstr "2.2 “Aklınızda bir proje mi var?” formu"
+
+msgid "Email address and, if you tick the optional box, your consent to receive news and offers."
+msgstr "E-posta adresi ve isteğe bağlı kutucuğu işaretlerseniz haber ve kampanya almaya ilişkin onayınız."
+
+msgid "Until you withdraw your consent or ask us to stop contacting you."
+msgstr "Rızanızı geri çekene veya sizinle iletişime geçmeyi bırakmamızı isteyene kadar."
+
+msgid "2.3 G-Chat (AI assistant)"
+msgstr "2.3 G-Chat (yapay zekâ asistanı)"
+
+msgid "The messages you type into the chat and the language of the page."
+msgstr "Sohbete yazdığınız mesajlar ve sayfanın dili."
+
+msgid "Please do not share personal, confidential or sensitive information in the chat."
+msgstr "Lütfen sohbette kişisel, gizli veya hassas bilgiler paylaşmayın."
+
+msgid "2.4 Email, phone, WhatsApp and Telegram"
+msgstr "2.4 E-posta, telefon, WhatsApp ve Telegram"
+
+msgid "Your name, contact details and the content of your messages."
+msgstr "Adınız, iletişim bilgileriniz ve mesajlarınızın içeriği."
+
+msgid "To reply to you and, where applicable, manage the services you contract with us."
+msgstr "Size yanıt vermek ve gerektiğinde bizden aldığınız hizmetleri yönetmek."
+
+msgid "Your request and, if you become a client, the performance of the contract (Art. 6(1)(b) GDPR)."
+msgstr "Talebiniz ve müşterimiz olmanız hâlinde sözleşmenin ifası (GDPR md. 6(1)(b))."
+
+msgid "As long as needed to handle your request and, for clients, for the periods required by tax and commercial law."
+msgstr "Talebinizi sonuçlandırmak için gerekli olduğu sürece; müşterilerimiz için ise vergi ve ticaret mevzuatının öngördüğü süreler boyunca."
+
+msgid "2.5 Technical data"
+msgstr "2.5 Teknik veriler"
+
+msgid "IP address, browser and device type, pages requested and date and time of access, recorded in server logs."
+msgstr "Sunucu kayıtlarına (log) işlenen IP adresi, tarayıcı ve cihaz türü, ziyaret edilen sayfalar ile erişim tarihi ve saati."
+
+msgid "To run the website, prevent abuse and keep it secure."
+msgstr "Web sitesini çalıştırmak, kötüye kullanımı önlemek ve güvenliğini sağlamak."
+
+msgid "Our legitimate interest in the security and proper operation of the website (Art. 6(1)(f) GDPR)."
+msgstr "Web sitesinin güvenliği ve düzgün çalışmasına ilişkin meşru menfaatimiz (GDPR md. 6(1)(f))."
+
+msgid "For a limited period, normally no longer than 90 days."
+msgstr "Sınırlı bir süre, genellikle en fazla 90 gün."
+
+msgid "3. Who Receives Your Data"
+msgstr "3. Verilerinizi Kimler Alır"
+
+msgid "hosting of the website and its database."
+msgstr "web sitesinin ve veritabanının barındırılması."
+
+msgid "email service (sending and receiving emails)."
+msgstr "e-posta hizmeti (e-posta gönderme ve alma)."
+
+msgid "AI model that powers G-Chat; it only receives the messages typed into the chat."
+msgstr "G-Chat'i çalıştıran yapay zekâ modeli; yalnızca sohbete yazılan mesajları alır."
+
+msgid "map on the Contact page; it is only loaded with your consent."
+msgstr "İletişim sayfasındaki harita; yalnızca onayınızla yüklenir."
+
+msgid "4. International Transfers"
+msgstr "4. Uluslararası Aktarımlar"
+
+msgid "5. Your Rights"
+msgstr "5. Haklarınız"
+
+msgid "You can exercise the following rights at any time, free of charge:"
+msgstr "Aşağıdaki haklarınızı dilediğiniz zaman ve ücretsiz olarak kullanabilirsiniz:"
+
+msgid "Access — find out whether we process your data and obtain a copy."
+msgstr "Erişim — verilerinizin işlenip işlenmediğini öğrenme ve bir kopyasını alma."
+
+msgid "Rectification — correct inaccurate or incomplete data."
+msgstr "Düzeltme — yanlış veya eksik verilerin düzeltilmesini isteme."
+
+msgid "Erasure — ask us to delete your data."
+msgstr "Silme — verilerinizin silinmesini isteme."
+
+msgid "Restriction — ask us to limit how we use your data."
+msgstr "Kısıtlama — verilerinizin kullanımının sınırlandırılmasını isteme."
+
+msgid "Objection — object to processing based on our legitimate interest."
+msgstr "İtiraz — meşru menfaatimize dayanan işlemeye itiraz etme."
+
+msgid "Portability — receive your data in a structured, machine-readable format."
+msgstr "Taşınabilirlik — verilerinizi yapılandırılmış ve makinece okunabilir bir formatta alma."
+
+msgid "Withdrawal of consent — at any time, without affecting the lawfulness of processing carried out before."
+msgstr "Rızanın geri alınması — dilediğiniz zaman; bu, daha önce yapılan işlemenin hukuka uygunluğunu etkilemez."
+
+msgid "6. Minors"
+msgstr "6. Reşit Olmayanlar"
+
+msgid "7. Security"
+msgstr "7. Güvenlik"
+
+msgid "8. Cookies"
+msgstr "8. Çerezler"
+
+msgid "9. Changes to This Policy"
+msgstr "9. Bu Politikadaki Değişiklikler"
+
+msgid "This Privacy Policy explains how G-Fenix processes the personal data you share with us through this website — in particular through the contact form, the “Have a project in mind?” email form and the G-Chat assistant — in accordance with the EU General Data Protection Regulation (GDPR, Regulation (EU) 2016/679) and Spanish Organic Law 3/2018 on Personal Data Protection and Guarantee of Digital Rights (LOPDGDD)."
+msgstr "Bu Gizlilik Politikası, G-Fenix'in bu web sitesi aracılığıyla — özellikle iletişim formu, “Aklınızda bir proje mi var?” e-posta formu ve G-Chat asistanı üzerinden — bizimle paylaştığınız kişisel verileri AB Genel Veri Koruma Tüzüğü (GDPR, (AB) 2016/679 sayılı Tüzük) ve Kişisel Verilerin Korunması ve Dijital Hakların Güvence Altına Alınmasına İlişkin 3/2018 sayılı İspanyol Organik Kanunu (LOPDGDD) uyarınca nasıl işlediğini açıklar."
+
+msgid "We have not appointed a Data Protection Officer because it is not mandatory for our activity. For any privacy question, write to hello@g-fenix.com."
+msgstr "Faaliyetimiz için zorunlu olmadığından bir Veri Koruma Görevlisi atamadık. Gizlilikle ilgili tüm sorularınız için hello@g-fenix.com adresine yazabilirsiniz."
+
+msgid "To answer your enquiry, send you an automatic confirmation email and, if you ask for it, prepare a proposal."
+msgstr "Talebinizi yanıtlamak, size otomatik bir onay e-postası göndermek ve isterseniz bir teklif hazırlamak."
+
+msgid "Your consent, given by ticking the box on the form, and the application of pre-contractual measures at your request (Art. 6(1)(a) and (b) GDPR)."
+msgstr "Formdaki kutucuğu işaretleyerek verdiğiniz açık rıza ve talebiniz üzerine sözleşme öncesi adımların atılması (GDPR md. 6(1)(a) ve (b))."
+
+msgid "Until your enquiry has been handled and, after that, for up to 2 years, unless a business relationship follows or you ask us to delete it earlier."
+msgstr "Talebiniz sonuçlanana kadar; sonrasında ise bir iş ilişkisi kurulmadıkça veya daha önce silinmesini talep etmedikçe en fazla 2 yıl."
+
+msgid "To contact you about your project and send you an automatic confirmation email. Only if you also tick the optional box will we send you occasional news and offers about our services; you can unsubscribe at any time by replying to any of our emails or writing to hello@g-fenix.com."
+msgstr "Projeniz hakkında sizinle iletişime geçmek ve size otomatik bir onay e-postası göndermek. Hizmetlerimizle ilgili ara sıra haber ve kampanyaları yalnızca isteğe bağlı kutucuğu da işaretlediyseniz göndeririz; e-postalarımızdan herhangi birini yanıtlayarak veya hello@g-fenix.com adresine yazarak aboneliğinizi dilediğiniz zaman sonlandırabilirsiniz."
+
+msgid "Your consent (Art. 6(1)(a) GDPR and Art. 21 LSSI-CE). You can withdraw it at any time."
+msgstr "Açık rızanız (GDPR md. 6(1)(a) ve LSSI-CE md. 21). Rızanızı dilediğiniz zaman geri çekebilirsiniz."
+
+msgid "To generate an automatic answer to your question. Messages are sent to our AI provider (Anthropic) to produce the reply. G-Fenix does not store chat conversations."
+msgstr "Sorunuza otomatik bir yanıt üretmek. Yanıtı oluşturmak için mesajlar yapay zekâ sağlayıcımıza (Anthropic) iletilir. G-Fenix sohbet içeriklerini saklamaz."
+
+msgid "Our legitimate interest in answering the questions you choose to ask us (Art. 6(1)(f) GDPR)."
+msgstr "Bize yöneltmeyi seçtiğiniz soruları yanıtlamaktaki meşru menfaatimiz (GDPR md. 6(1)(f))."
+
+msgid "Not stored by G-Fenix. The AI provider may keep the data for a limited period under its commercial terms, which do not allow it to use the data to train its models."
+msgstr "G-Fenix tarafından saklanmaz. Yapay zekâ sağlayıcısı verileri ticari koşulları çerçevesinde sınırlı bir süre tutabilir; bu koşullar verilerin modellerini eğitmek için kullanılmasına izin vermez."
+
+msgid "Providing your data is voluntary, but the fields marked as required are needed to handle your request. We do not make automated decisions or create profiles that produce legal effects on you."
+msgstr "Verilerinizi paylaşmak isteğe bağlıdır; ancak zorunlu olarak işaretlenen alanlar talebinizi işleme alabilmemiz için gereklidir. Hakkınızda hukuki sonuç doğuran otomatik kararlar vermiyor veya profil oluşturmuyoruz."
+
+msgid "We do not sell your personal data or share it with third parties. To run the website we use the following service providers, which process data only on our behalf and following our instructions (data processors), under agreements that comply with the GDPR:"
+msgstr "Kişisel verilerinizi satmıyor ve üçüncü kişilerle paylaşmıyoruz. Web sitesini işletmek için, verileri yalnızca bizim adımıza ve talimatlarımız doğrultusunda işleyen (veri işleyen) aşağıdaki hizmet sağlayıcıları GDPR'a uygun sözleşmeler çerçevesinde kullanıyoruz:"
+
+msgid "content delivery networks that serve fonts, icons and scripts; they technically receive your IP address when your browser loads these files."
+msgstr "yazı tiplerini, simgeleri ve betikleri sunan içerik dağıtım ağları; tarayıcınız bu dosyaları yüklediğinde teknik olarak IP adresinizi alırlar."
+
+msgid "We may also disclose your data to public authorities, judges and courts when we are legally obliged to do so."
+msgstr "Yasal olarak zorunlu olduğumuz durumlarda verilerinizi kamu makamlarına ve mahkemelere de açıklayabiliriz."
+
+msgid "Some of these providers (such as Render, Anthropic, Google and Cloudflare) are based in, or may process data in, the United States. In those cases transfers are covered by the EU–U.S. Data Privacy Framework when the provider is certified under it, or by the Standard Contractual Clauses approved by the European Commission (Art. 46 GDPR)."
+msgstr "Bu sağlayıcılardan bazıları (Render, Anthropic, Google ve Cloudflare gibi) Amerika Birleşik Devletleri'nde yerleşiktir veya verileri orada işleyebilir. Bu durumlarda aktarımlar, sağlayıcı sertifikalıysa AB–ABD Veri Gizliliği Çerçevesi'ne (Data Privacy Framework), değilse Avrupa Komisyonu tarafından onaylanan Standart Sözleşme Hükümlerine (GDPR md. 46) dayanır."
+
+msgid "To exercise them, email hello@g-fenix.com with the subject “Data protection”, stating which right you want to exercise. We may ask you for additional information to verify your identity. We will reply within one month."
+msgstr "Bu haklarınızı kullanmak için, hangi hakkı kullanmak istediğinizi belirterek “Veri koruma” konu başlığıyla hello@g-fenix.com adresine e-posta gönderin. Kimliğinizi doğrulamak için ek bilgi isteyebiliriz. Talebinizi en geç bir ay içinde yanıtlarız."
+
+msgid "If you believe your rights have not been respected, you can file a complaint with the Spanish Data Protection Agency (AEPD) at <a href=\"https://www.aepd.es\" target=\"_blank\" rel=\"noopener\">www.aepd.es</a>."
+msgstr "Haklarınıza saygı gösterilmediğini düşünüyorsanız İspanya Veri Koruma Kurumu'na (AEPD) <a href=\"https://www.aepd.es\" target=\"_blank\" rel=\"noopener\">www.aepd.es</a> adresi üzerinden şikâyette bulunabilirsiniz."
+
+msgid "Our services are aimed at businesses and adults. We do not knowingly collect data from children under 14. If you are under 14, please do not send us your personal data."
+msgstr "Hizmetlerimiz işletmelere ve yetişkinlere yöneliktir. 14 yaşından küçük çocuklardan bilerek veri toplamıyoruz. 14 yaşından küçükseniz lütfen bize kişisel verilerinizi göndermeyin."
+
+msgid "We apply appropriate technical and organisational measures to protect your data: all traffic is encrypted with HTTPS (TLS), access to stored messages is restricted to authorised team members, and our providers apply their own security safeguards."
+msgstr "Verilerinizi korumak için uygun teknik ve idari tedbirleri uyguluyoruz: tüm trafik HTTPS (TLS) ile şifrelenir, saklanan mesajlara erişim yalnızca yetkili ekip üyeleriyle sınırlıdır ve sağlayıcılarımız kendi güvenlik önlemlerini uygular."
+
+msgid "We only use technical cookies that are necessary for the website to work. The Google map on the Contact page, which sets Google cookies, is only loaded if you accept it in the cookie banner. You can find all the details in our <a href=\"%(cookie_url)s\">Cookie Policy</a>."
+msgstr "Yalnızca web sitesinin çalışması için gerekli teknik çerezleri kullanıyoruz. İletişim sayfasındaki, Google çerezleri yerleştiren Google haritası yalnızca çerez bildiriminde kabul ederseniz yüklenir. Tüm ayrıntıları <a href=\"%(cookie_url)s\">Çerez Politikamızda</a> bulabilirsiniz."
+
+msgid "We may update this policy to reflect legal or technical changes. We will publish any new version on this page with its update date and, if the changes are significant, we will let you know through a notice on the website."
+msgstr "Bu politikayı hukuki veya teknik değişiklikleri yansıtmak için güncelleyebiliriz. Yeni sürümleri güncelleme tarihiyle birlikte bu sayfada yayımlarız; önemli değişiklikleri ayrıca web sitesindeki bir duyuruyla bildiririz."
+
+msgid "1. About These Terms"
+msgstr "1. Bu Şartlar Hakkında"
+
+msgid "2. Our Services"
+msgstr "2. Hizmetlerimiz"
+
+msgid "3. Proposals and Contracts"
+msgstr "3. Teklifler ve Sözleşmeler"
+
+msgid "4. Prices and Payment"
+msgstr "4. Fiyatlar ve Ödeme"
+
+msgid "5. Client Responsibilities"
+msgstr "5. Müşterinin Sorumlulukları"
+
+msgid "6. Intellectual Property"
+msgstr "6. Fikri Mülkiyet"
+
+msgid "We may mention completed projects in our portfolio unless the client objects in writing."
+msgstr "Müşteri yazılı olarak itiraz etmedikçe tamamlanan projelere portföyümüzde yer verebiliriz."
+
+msgid "7. Acceptable Use of the Website"
+msgstr "7. Web Sitesinin Kabul Edilebilir Kullanımı"
+
+msgid "When using the Website you agree not to:"
+msgstr "Web Sitesini kullanırken şunları yapmamayı kabul edersiniz:"
+
+msgid "use it for unlawful purposes or in a way that harms G-Fenix or third parties;"
+msgstr "siteyi hukuka aykırı amaçlarla veya G-Fenix'e ya da üçüncü kişilere zarar verecek şekilde kullanmak;"
+
+msgid "try to access systems or data without authorisation, or introduce viruses or malicious code;"
+msgstr "sistemlere veya verilere yetkisiz erişmeye çalışmak ya da virüs veya kötü amaçlı kod yüklemek;"
+
+msgid "copy content automatically (scraping) or overload the Website;"
+msgstr "içerikleri otomatik olarak kopyalamak (scraping) veya Web Sitesine aşırı yük bindirmek;"
+
+msgid "send false data, spam or messages that are not genuine enquiries through the forms or the chat."
+msgstr "formlar veya sohbet üzerinden yanlış veriler, spam ya da gerçek bir talep içermeyen mesajlar göndermek."
+
+msgid "8. G-Chat AI Assistant"
+msgstr "8. G-Chat Yapay Zekâ Asistanı"
+
+msgid "9. Liability"
+msgstr "9. Sorumluluk"
+
+msgid "10. Consumers"
+msgstr "10. Tüketiciler"
+
+msgid "11. Third-Party Links"
+msgstr "11. Üçüncü Taraf Bağlantıları"
+
+msgid "12. Governing Law and Jurisdiction"
+msgstr "12. Uygulanacak Hukuk ve Yetkili Mahkeme"
+
+msgid "13. Changes to These Terms"
+msgstr "13. Bu Şartlardaki Değişiklikler"
+
+msgid "These Terms of Service govern the use of the website g-fenix.com (the “Website”) and the general conditions of the services offered by G-Fenix (identified in the <a href=\"%(notice_url)s\">Legal Notice</a>). By using the Website you accept these Terms. If you do not agree with them, please do not use the Website."
+msgstr "Bu Hizmet Şartları, g-fenix.com web sitesinin (“Web Sitesi”) kullanımını ve G-Fenix'in (<a href=\"%(notice_url)s\">Yasal Bilgilendirme</a> sayfasında tanımlanmıştır) sunduğu hizmetlerin genel koşullarını düzenler. Web Sitesini kullanarak bu Şartları kabul etmiş olursunuz. Kabul etmiyorsanız lütfen Web Sitesini kullanmayın."
+
+msgid "G-Fenix offers web development, QR menu and digital card solutions, AI chatbots and agents, data consultancy, training, and automation services. The descriptions, examples, timelines and prices shown on the Website are for information only and do not constitute a binding offer."
+msgstr "G-Fenix; web geliştirme, QR menü ve dijital kartvizit çözümleri, yapay zekâ sohbet botları ve ajanları, veri danışmanlığı, eğitim ve otomasyon hizmetleri sunar. Web Sitesinde yer alan açıklamalar, örnekler, süreler ve fiyatlar yalnızca bilgilendirme amaçlıdır ve bağlayıcı bir teklif niteliği taşımaz."
+
+msgid "Each project is governed by a written proposal or contract that sets out its scope, deliverables, timeline, price and payment schedule. The project starts once the client has accepted the proposal in writing (email is enough). If a proposal or contract conflicts with these Terms, the proposal or contract prevails."
+msgstr "Her proje; kapsamını, teslim edilecekleri, takvimini, fiyatını ve ödeme planını belirleyen yazılı bir teklif veya sözleşmeye tabidir. Proje, müşteri teklifi yazılı olarak (e-posta yeterlidir) kabul ettiğinde başlar. Bir teklif veya sözleşme bu Şartlarla çelişirse teklif veya sözleşme esas alınır."
+
+msgid "Prices are quoted in euros and, unless stated otherwise, do not include VAT. Payments are usually made in instalments linked to project milestones, as set out in each proposal. The number of revision rounds included is specified in the proposal; additional work or changes in scope are quoted separately."
+msgstr "Fiyatlar avro cinsinden verilir ve aksi belirtilmedikçe KDV hariçtir. Ödemeler genellikle her teklifte belirtildiği şekilde proje aşamalarına bağlı taksitler hâlinde yapılır. Dahil olan revizyon turu sayısı teklifte belirtilir; ek işler veya kapsam değişiklikleri ayrıca fiyatlandırılır."
+
+msgid "The client agrees to provide accurate information and, on time, the content, access and feedback needed for the project, and guarantees that it holds the rights to any material it provides (texts, images, logos, data). Delays in providing them may extend the agreed timeline."
+msgstr "Müşteri, doğru bilgi vermeyi ve proje için gereken içerikleri, erişimleri ve geri bildirimleri zamanında sağlamayı kabul eder; ayrıca sağladığı tüm materyaller (metinler, görseller, logolar, veriler) üzerinde gerekli haklara sahip olduğunu taahhüt eder. Bunların sağlanmasındaki gecikmeler kararlaştırılan takvimi uzatabilir."
+
+msgid "The content of the Website (texts, design, graphics, logos and code) belongs to G-Fenix or its licensors and may not be reproduced without our prior written consent."
+msgstr "Web Sitesinin içeriği (metinler, tasarım, grafikler, logolar ve kod) G-Fenix'e veya lisans verenlerine aittir ve önceden yazılı iznimiz olmadan çoğaltılamaz."
+
+msgid "Unless otherwise agreed in writing, once a project has been paid in full the client owns its content, domain, data and the code developed specifically for it. G-Fenix keeps ownership of its pre-existing tools, components and know-how, and grants the client a licence to use them as part of the delivered project. Open-source components remain subject to their own licences."
+msgstr "Yazılı olarak aksi kararlaştırılmadıkça, bir projenin bedeli tamamen ödendiğinde içeriği, alan adı, verileri ve proje için özel olarak geliştirilen kod müşteriye ait olur. G-Fenix, önceden var olan araçları, bileşenleri ve know-how'ı üzerindeki mülkiyeti korur ve müşteriye bunları teslim edilen projenin bir parçası olarak kullanma lisansı verir. Açık kaynak bileşenler kendi lisanslarına tabi olmaya devam eder."
+
+msgid "G-Chat answers automatically using artificial intelligence. Its answers may be inaccurate or incomplete and are not professional advice or a binding offer: prices, deadlines and commitments are only valid when included in a written proposal. Please do not share personal, confidential or sensitive information in the chat."
+msgstr "G-Chat, yapay zekâ kullanarak otomatik yanıtlar verir. Yanıtları hatalı veya eksik olabilir; profesyonel tavsiye ya da bağlayıcı bir teklif niteliği taşımaz: fiyatlar, süreler ve taahhütler yalnızca yazılı bir teklifte yer aldıklarında geçerlidir. Lütfen sohbette kişisel, gizli veya hassas bilgiler paylaşmayın."
+
+msgid "The Website is provided “as is”. To the extent permitted by law, G-Fenix is not liable for indirect or consequential damages arising from the use of the Website or reliance on its content. Liability related to client projects is governed by the corresponding proposal or contract. Nothing in these Terms limits liability that cannot be limited by law, such as liability for wilful misconduct or gross negligence."
+msgstr "Web Sitesi “olduğu gibi” sunulmaktadır. Yasaların izin verdiği ölçüde G-Fenix, Web Sitesinin kullanımından veya içeriğine güvenilmesinden doğan dolaylı zararlardan sorumlu değildir. Müşteri projelerine ilişkin sorumluluk ilgili teklif veya sözleşmeyle belirlenir. Bu Şartlardaki hiçbir hüküm, kasıt veya ağır ihmal gibi yasal olarak sınırlandırılamayan sorumlulukları sınırlamaz."
+
+msgid "If you contract our services as a consumer, you keep all the rights granted to you by consumer protection law, including, where applicable, the right to withdraw from a distance contract within 14 days (Spanish Royal Legislative Decree 1/2007). If you ask us to start the work during that period and then withdraw, you will have to pay for the part of the service already provided."
+msgstr "Hizmetlerimizi tüketici olarak satın alıyorsanız, tüketicinin korunması mevzuatının size tanıdığı tüm haklar saklıdır; buna, uygulanabildiği durumlarda mesafeli sözleşmeden 14 gün içinde cayma hakkı da dahildir (1/2007 sayılı İspanyol Kraliyet Yasama Kararnamesi). Bu süre içinde işe başlamamızı talep eder ve ardından cayarsanız, o ana kadar sunulan hizmet bölümünün bedelini ödemeniz gerekir."
+
+msgid "These Terms are governed by Spanish law. Any dispute will be submitted to the courts of Barcelona, except where you are a consumer, in which case you may go to the courts of your place of residence."
+msgstr "Bu Şartlar İspanyol hukukuna tabidir. Her türlü uyuşmazlık Barselona mahkemelerine sunulur; tüketiciyseniz kendi yerleşim yerinizdeki mahkemelere de başvurabilirsiniz."
+
+msgid "We may update these Terms. The version published on this page, with its update date, is the one that applies. Changes do not affect projects already agreed, which remain governed by their own proposal or contract."
+msgstr "Bu Şartları güncelleyebiliriz. Geçerli olan, bu sayfada güncelleme tarihiyle yayımlanan sürümdür. Değişiklikler, halihazırda kararlaştırılmış ve kendi teklif veya sözleşmesine tabi olan projeleri etkilemez."
+
+msgid "Also send me occasional news and offers (optional)"
+msgstr "Ara sıra haber ve kampanyalar da gönderin (isteğe bağlı)"
+
+msgid "Cookie settings"
+msgstr "Çerez ayarları"
+
+msgid "Cookies"
+msgstr "Çerezler"
+
+msgid "We only use the technical cookies this website needs to work. If you accept, we will also load the Google Maps map on the Contact page, which sets Google cookies."
+msgstr "Yalnızca bu web sitesinin çalışması için gereken teknik çerezleri kullanıyoruz. Kabul ederseniz İletişim sayfasındaki Google Haritalar haritasını da yükleriz; bu harita Google çerezleri yerleştirir."
+
+msgid "Reject"
+msgstr "Reddet"
+
+msgid "Accept"
+msgstr "Kabul et"
+
+msgid "This map is provided by Google Maps, which sets its own cookies. It is only loaded with your consent."
+msgstr "Bu harita, kendi çerezlerini yerleştiren Google Haritalar tarafından sağlanır. Yalnızca onayınızla yüklenir."
+
+msgid "Accept and load map"
+msgstr "Kabul et ve haritayı yükle"
+
+msgid "G-Fenix Location"
+msgstr "G-Fenix Konumu"
+
+msgid "Message sent successfully!"
+msgstr "Mesajınız başarıyla gönderildi!"
+

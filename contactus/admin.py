@@ -22,10 +22,10 @@ class ContactMessageAdmin(admin.ModelAdmin):
 
 @admin.register(NewsletterSubscriber)
 class NewsletterSubscriberAdmin(admin.ModelAdmin):
-    list_display    = ('email', 'created_at', 'is_active')
-    list_filter     = ('is_active', 'created_at')
+    list_display    = ('email', 'created_at', 'is_active', 'marketing_consent')
+    list_filter     = ('is_active', 'marketing_consent', 'created_at')
     search_fields   = ('email',)
-    readonly_fields = ('email', 'created_at')
+    readonly_fields = ('email', 'created_at', 'marketing_consent_at')
     ordering        = ('-created_at',)
 
     def has_add_permission(self, request):

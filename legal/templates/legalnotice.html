@@ -1,0 +1,29 @@
+{% extends "legal_base.html" %}
+{% load i18n %}
+{% block title %}{% trans "G-Fenix | Legal Notice" %}{% endblock %}
+{% block legal_title %}{% trans "Legal Notice" %}{% endblock %}
+
+{% block legal_content %}
+  <p>{% blocktrans %}In compliance with Article 10 of Spanish Law 34/2002 of 11 July on Information Society Services and Electronic Commerce (LSSI-CE), we provide the following information about the owner of this website.{% endblocktrans %}</p>
+
+  <h2>{% trans "1. Website Owner" %}</h2>
+  {% include "_legal_identity.html" %}
+
+  <h2>{% trans "2. Purpose of the Website" %}</h2>
+  <p>{% blocktrans %}This website presents the services of G-Fenix — web development, QR menu and digital card solutions, AI chatbots, data consultancy, training and automation — and allows visitors to get in touch with us.{% endblocktrans %}</p>
+
+  <h2>{% trans "3. Conditions of Use" %}</h2>
+  <p>{% blocktrans %}Access to and use of this website imply acceptance of this Legal Notice, our <a href="{{ terms_url }}">Terms of Service</a>, our <a href="{{ privacy_url }}">Privacy Policy</a> and our <a href="{{ cookie_url }}">Cookie Policy</a>.{% endblocktrans %}</p>
+
+  <h2>{% trans "4. Intellectual and Industrial Property" %}</h2>
+  <p>{% blocktrans %}All content on this website — including texts, design, graphics, logos, images and source code — is owned by G-Fenix or used under licence. Reproducing, distributing or transforming it without our prior written permission is not allowed. Third-party trademarks and technology logos shown on the website belong to their respective owners and are used for informational purposes only.{% endblocktrans %}</p>
+
+  <h2>{% trans "5. Liability" %}</h2>
+  <p>{% blocktrans %}We make every reasonable effort to keep the information on this website accurate and up to date, but we cannot guarantee that it is free of errors or always available. To the extent permitted by law, G-Fenix is not liable for damages caused by interruptions, technical failures, viruses or misuse of the website by third parties.{% endblocktrans %}</p>
+
+  <h2>{% trans "6. Links to Other Websites" %}</h2>
+  <p>{% blocktrans %}This website contains links to third-party websites and social networks (for example Instagram, Facebook, GitHub, WhatsApp or Telegram). We do not control their content and are not responsible for it or for their privacy practices; their own terms and policies apply.{% endblocktrans %}</p>
+
+  <h2>{% trans "7. Applicable Law" %}</h2>
+  <p>{% blocktrans %}This Legal Notice is governed by Spanish law.{% endblocktrans %}</p>
+{% endblock %}

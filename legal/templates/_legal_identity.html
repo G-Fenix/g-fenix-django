@@ -1,0 +1,11 @@
+{% load i18n %}
+<ul class="legal-identity">
+  <li><strong>{% trans "Trade name" %}:</strong> {{ legal.trade_name }}</li>
+  {% if legal.holder %}<li><strong>{% trans "Owner" %}:</strong> {{ legal.holder }}</li>{% endif %}
+  {% if legal.nif %}<li><strong>{% trans "Tax ID (NIF/NIE)" %}:</strong> {{ legal.nif }}</li>{% endif %}
+  {% if legal.address %}<li><strong>{% trans "Registered address" %}:</strong> {{ legal.address }}</li>{% else %}<li><strong>{% trans "Location" %}:</strong> {% trans "Barcelona, Spain" %}</li>{% endif %}
+  {% if legal.registry %}<li><strong>{% trans "Registry details" %}:</strong> {{ legal.registry }}</li>{% endif %}
+  <li><strong>{% trans "Email" %}:</strong> <a href="mailto:{{ legal.email }}">{{ legal.email }}</a></li>
+  <li><strong>{% trans "Phone" %}:</strong> <a href="tel:{{ legal.phone|cut:' ' }}">{{ legal.phone }}</a></li>
+  <li><strong>{% trans "Website" %}:</strong> <a href="https://{{ legal.website }}">{{ legal.website }}</a></li>
+</ul>

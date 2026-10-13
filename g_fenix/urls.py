@@ -30,6 +30,10 @@ def sitemap_view(request):
         ('/about-us/our-mission/', 'monthly', '0.5'),
         ('/blog/', 'weekly', '0.6'),
         ('/contact-us/', 'monthly', '0.7'),
+        ('/legal/legal-notice/', 'yearly', '0.3'),
+        ('/legal/privacy-policy/', 'yearly', '0.3'),
+        ('/legal/cookies-policy/', 'yearly', '0.3'),
+        ('/legal/terms-of-service/', 'yearly', '0.3'),
     ]
     urls = [{'path': p, 'lastmod': today, 'freq': f, 'priority': pr} for p, f, pr in pages]
     content = render(request, 'sitemap.xml', {'urls': urls, 'base': base})

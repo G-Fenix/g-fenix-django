@@ -1,0 +1,21 @@
+{% extends "layout.html" %}
+{% load static i18n %}
+
+{% block content %}
+{% url 'legalnotice' as notice_url %}{% url 'privacypolicy' as privacy_url %}{% url 'cookiepolicy' as cookie_url %}{% url 'termsofservices' as terms_url %}
+<section class="container py-5 page-dark legal-page">
+  <nav class="legal-nav" aria-label="{% trans 'Legal documents' %}">
+    <a href="{{ notice_url }}"{% if request.path == notice_url %} class="active" aria-current="page"{% endif %}>{% trans "Legal Notice" %}</a>
+    <a href="{{ privacy_url }}"{% if request.path == privacy_url %} class="active" aria-current="page"{% endif %}>{% trans "Privacy Policy" %}</a>
+    <a href="{{ cookie_url }}"{% if request.path == cookie_url %} class="active" aria-current="page"{% endif %}>{% trans "Cookie Policy" %}</a>
+    <a href="{{ terms_url }}"{% if request.path == terms_url %} class="active" aria-current="page"{% endif %}>{% trans "Terms of Service" %}</a>
+  </nav>
+
+  <h1>{% block legal_title %}{% endblock %}</h1>
+  <p class="legal-updated"><strong>{% trans "Last updated:" %}</strong> {{ last_updated|date:"j F Y" }}</p>
+
+  {% block legal_content %}{% endblock %}
+
+  <p class="legal-contact">{% blocktrans %}Questions about this document? Write to us at <a href="mailto:hello@g-fenix.com">hello@g-fenix.com</a>.{% endblocktrans %}</p>
+</section>
+{% endblock %}

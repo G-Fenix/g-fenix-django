@@ -148,14 +148,19 @@
 
         <!-- Harita -->
         <div class="cu-map" data-aos="fade-up" data-aos-delay="150">
-            <div class="cu-map-overlay" id="cuMapOverlay">
+            <div class="cu-map-consent" id="cuMapConsent">
+              <i class="fa-solid fa-map-location-dot"></i>
+              <p>{% trans "This map is provided by Google Maps, which sets its own cookies. It is only loaded with your consent." %}</p>
+              <button type="button" class="cu-map-load" id="cuMapLoad">{% trans "Accept and load map" %}</button>
+            </div>
+            <div class="cu-map-overlay" id="cuMapOverlay" hidden>
               <div class="cu-map-overlay-hint">
                 <i class="fa-solid fa-hand-pointer"></i>
                 <span>{% trans "Tap to interact" %}</span>
               </div>
             </div>
-            <iframe
-                src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d2710.358884257943!2d2.1037110755320554!3d41.351395998227716!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zNDHCsDIxJzA1LjAiTiAywrAwNicyMi42IkU!5e1!3m2!1sen!2ses!4v1781772068922!5m2!1sen!2ses"
+            <iframe hidden
+                data-src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d2710.358884257943!2d2.1037110755320554!3d41.351395998227716!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zNDHCsDIxJzA1LjAiTiAywrAwNicyMi42IkU!5e1!3m2!1sen!2ses!4v1781772068922!5m2!1sen!2ses"
                 loading="lazy"
                 allowfullscreen
                 title="{% trans 'G-Fenix Location' %}"
@@ -182,6 +187,25 @@
 
 {% block extra_js %}
 <script>
+/* Google Maps is only loaded after cookie consent (see cookie banner in layout.html) */
+(function(){
+  const box = document.getElementById('cuMapConsent');
+  if (!box) return;
+  const iframe  = box.parentNode.querySelector('iframe[data-src]');
+  const overlay = document.getElementById('cuMapOverlay');
+  function loadMap() {
+    if (!iframe.dataset.src) return;
+    iframe.src = iframe.dataset.src;
+    iframe.removeAttribute('data-src');
+    iframe.hidden = false;
+    overlay.hidden = false;
+    box.remove();
+  }
+  if (/(?:^|; )gf_cookie_consent=accepted/.test(document.cookie)) loadMap();
+  document.addEventListener('gf:consent', e => { if (e.detail === 'accepted') loadMap(); });
+  document.getElementById('cuMapLoad').addEventListener('click', () => window.gfConsent.accept());
+})();
+
 /* Map tap-to-interact overlay — mobile only */
 (function(){
   const overlay = document.getElementById('cuMapOverlay');

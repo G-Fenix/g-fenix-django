@@ -1,55 +1,98 @@
-{% extends "layout.html" %}
-{% load static i18n %}
+{% extends "legal_base.html" %}
+{% load i18n %}
 {% block title %}{% trans "G-Fenix | Privacy Policy" %}{% endblock %}
+{% block legal_title %}{% trans "Privacy Policy" %}{% endblock %}
 
-{% block content %}
-<section class="container py-5 page-dark">
-  <h1>{% trans "Privacy Policy" %}</h1>
-  <p><strong>{% trans "Last updated:" %}</strong> {% trans "June 2025" %}</p>
+{% block legal_content %}
+  <p>{% blocktrans %}This Privacy Policy explains how G-Fenix processes the personal data you share with us through this website — in particular through the contact form, the “Have a project in mind?” email form and the G-Chat assistant — in accordance with the EU General Data Protection Regulation (GDPR, Regulation (EU) 2016/679) and Spanish Organic Law 3/2018 on Personal Data Protection and Guarantee of Digital Rights (LOPDGDD).{% endblocktrans %}</p>
 
-  <h2>{% trans "1. Who We Are" %}</h2>
-  <p>{% blocktrans %}G-Fénix is a web development and data studio based in Barcelona, Spain. We provide services including web development, AI integration, data consultancy, and digital solutions. Contact: hello@g-fenix.com{% endblocktrans %}</p>
+  <h2>{% trans "1. Data Controller" %}</h2>
+  <p>{% trans "The controller of your personal data is the owner of this website:" %}</p>
+  {% include "_legal_identity.html" %}
+  <p>{% blocktrans %}We have not appointed a Data Protection Officer because it is not mandatory for our activity. For any privacy question, write to hello@g-fenix.com.{% endblocktrans %}</p>
 
-  <h2>{% trans "2. What Data We Collect" %}</h2>
+  <h2>{% trans "2. What Data We Process and Why" %}</h2>
+
+  <h3>{% trans "2.1 Contact form" %}</h3>
   <ul>
-    <li><strong>{% trans "Contact form data" %}:</strong> {% trans "first name, last name, email address, subject, and message." %}</li>
-    <li><strong>{% trans "Newsletter subscription" %}:</strong> {% trans "email address only." %}</li>
-    <li><strong>{% trans "AI chat messages" %}:</strong> {% trans "messages you send to our AI assistant. These are processed in real time and not stored permanently." %}</li>
-    <li><strong>{% trans "Technical data" %}:</strong> {% trans "IP address, browser type, device information, and session cookies." %}</li>
+    <li><strong>{% trans "Data:" %}</strong> {% trans "First name, last name, email address, subject and message." %}</li>
+    <li><strong>{% trans "Purpose:" %}</strong> {% blocktrans %}To answer your enquiry, send you an automatic confirmation email and, if you ask for it, prepare a proposal.{% endblocktrans %}</li>
+    <li><strong>{% trans "Legal basis:" %}</strong> {% blocktrans %}Your consent, given by ticking the box on the form, and the application of pre-contractual measures at your request (Art. 6(1)(a) and (b) GDPR).{% endblocktrans %}</li>
+    <li><strong>{% trans "Retention:" %}</strong> {% blocktrans %}Until your enquiry has been handled and, after that, for up to 2 years, unless a business relationship follows or you ask us to delete it earlier.{% endblocktrans %}</li>
   </ul>
 
-  <h2>{% trans "3. How We Use Your Data" %}</h2>
+  <h3>{% trans "2.2 “Have a project in mind?” form" %}</h3>
   <ul>
-    <li><strong>{% trans "To respond to your enquiries" %}</strong> — {% trans "contact form messages are reviewed by our team and used solely to reply to you." %}</li>
-    <li><strong>{% trans "To send updates" %}</strong> — {% trans "newsletter emails are sent only if you opted in. You can unsubscribe at any time." %}</li>
-    <li><strong>{% trans "To improve our services" %}</strong> — {% trans "technical data helps us keep the website secure and performant." %}</li>
+    <li><strong>{% trans "Data:" %}</strong> {% trans "Email address and, if you tick the optional box, your consent to receive news and offers." %}</li>
+    <li><strong>{% trans "Purpose:" %}</strong> {% blocktrans %}To contact you about your project and send you an automatic confirmation email. Only if you also tick the optional box will we send you occasional news and offers about our services; you can unsubscribe at any time by replying to any of our emails or writing to hello@g-fenix.com.{% endblocktrans %}</li>
+    <li><strong>{% trans "Legal basis:" %}</strong> {% blocktrans %}Your consent (Art. 6(1)(a) GDPR and Art. 21 LSSI-CE). You can withdraw it at any time.{% endblocktrans %}</li>
+    <li><strong>{% trans "Retention:" %}</strong> {% trans "Until you withdraw your consent or ask us to stop contacting you." %}</li>
   </ul>
 
-  <h2>{% trans "4. Legal Basis (GDPR)" %}</h2>
+  <h3>{% trans "2.3 G-Chat (AI assistant)" %}</h3>
   <ul>
-    <li><strong>{% trans "Consent" %}</strong> — {% trans "for newsletter subscriptions and optional communications." %}</li>
-    <li><strong>{% trans "Legitimate interests" %}</strong> — {% trans "for responding to contact enquiries and website security." %}</li>
-    <li><strong>{% trans "Legal obligations" %}</strong> — {% trans "where required by Spanish or EU law." %}</li>
+    <li><strong>{% trans "Data:" %}</strong> {% trans "The messages you type into the chat and the language of the page." %}</li>
+    <li><strong>{% trans "Purpose:" %}</strong> {% blocktrans %}To generate an automatic answer to your question. Messages are sent to our AI provider (Anthropic) to produce the reply. G-Fenix does not store chat conversations.{% endblocktrans %}</li>
+    <li><strong>{% trans "Legal basis:" %}</strong> {% blocktrans %}Our legitimate interest in answering the questions you choose to ask us (Art. 6(1)(f) GDPR).{% endblocktrans %}</li>
+    <li><strong>{% trans "Retention:" %}</strong> {% blocktrans %}Not stored by G-Fenix. The AI provider may keep the data for a limited period under its commercial terms, which do not allow it to use the data to train its models.{% endblocktrans %}</li>
+  </ul>
+  <p>{% trans "Please do not share personal, confidential or sensitive information in the chat." %}</p>
+
+  <h3>{% trans "2.4 Email, phone, WhatsApp and Telegram" %}</h3>
+  <ul>
+    <li><strong>{% trans "Data:" %}</strong> {% trans "Your name, contact details and the content of your messages." %}</li>
+    <li><strong>{% trans "Purpose:" %}</strong> {% trans "To reply to you and, where applicable, manage the services you contract with us." %}</li>
+    <li><strong>{% trans "Legal basis:" %}</strong> {% trans "Your request and, if you become a client, the performance of the contract (Art. 6(1)(b) GDPR)." %}</li>
+    <li><strong>{% trans "Retention:" %}</strong> {% trans "As long as needed to handle your request and, for clients, for the periods required by tax and commercial law." %}</li>
   </ul>
 
-  <h2>{% trans "5. Cookies" %}</h2>
-  <p>{% blocktrans %}We use cookies for session management, security (CSRF protection), and language preference. See our{% endblocktrans %} <a href="{% url 'cookiepolicy' %}">{% trans "Cookie Policy" %}</a>.</p>
+  <h3>{% trans "2.5 Technical data" %}</h3>
+  <ul>
+    <li><strong>{% trans "Data:" %}</strong> {% trans "IP address, browser and device type, pages requested and date and time of access, recorded in server logs." %}</li>
+    <li><strong>{% trans "Purpose:" %}</strong> {% trans "To run the website, prevent abuse and keep it secure." %}</li>
+    <li><strong>{% trans "Legal basis:" %}</strong> {% trans "Our legitimate interest in the security and proper operation of the website (Art. 6(1)(f) GDPR)." %}</li>
+    <li><strong>{% trans "Retention:" %}</strong> {% trans "For a limited period, normally no longer than 90 days." %}</li>
+  </ul>
 
-  <h2>{% trans "6. Sharing Your Data" %}</h2>
-  <p>{% blocktrans %}We do not sell your data. We may share it with trusted service providers (e.g., hosting, email delivery) under strict data processing agreements. If data is transferred outside the EEA, we apply appropriate safeguards such as Standard Contractual Clauses.{% endblocktrans %}</p>
+  <p>{% blocktrans %}Providing your data is voluntary, but the fields marked as required are needed to handle your request. We do not make automated decisions or create profiles that produce legal effects on you.{% endblocktrans %}</p>
 
-  <h2>{% trans "7. Data Retention" %}</h2>
-  <p>{% blocktrans %}Contact form messages are kept for up to 2 years or until you request deletion. Newsletter emails are kept until you unsubscribe. Technical logs are retained for up to 90 days.{% endblocktrans %}</p>
+  <h2>{% trans "3. Who Receives Your Data" %}</h2>
+  <p>{% blocktrans %}We do not sell your personal data or share it with third parties. To run the website we use the following service providers, which process data only on our behalf and following our instructions (data processors), under agreements that comply with the GDPR:{% endblocktrans %}</p>
+  <ul>
+    <li><strong>Render</strong> — {% trans "hosting of the website and its database." %}</li>
+    <li><strong>IONOS</strong> — {% trans "email service (sending and receiving emails)." %}</li>
+    <li><strong>Anthropic</strong> — {% trans "AI model that powers G-Chat; it only receives the messages typed into the chat." %}</li>
+    <li><strong>Google Maps</strong> — {% trans "map on the Contact page; it is only loaded with your consent." %}</li>
+    <li><strong>Google Fonts, cdnjs (Cloudflare), jsDelivr, unpkg</strong> — {% blocktrans %}content delivery networks that serve fonts, icons and scripts; they technically receive your IP address when your browser loads these files.{% endblocktrans %}</li>
+  </ul>
+  <p>{% blocktrans %}We may also disclose your data to public authorities, judges and courts when we are legally obliged to do so.{% endblocktrans %}</p>
 
-  <h2>{% trans "8. Your Rights" %}</h2>
-  <p>{% blocktrans %}Under GDPR you have the right to access, correct, delete, or restrict your data, and to object to processing or request portability. To exercise any right, contact us at hello@g-fenix.com. You may also lodge a complaint with the Spanish Data Protection Authority (AEPD).{% endblocktrans %}</p>
+  <h2>{% trans "4. International Transfers" %}</h2>
+  <p>{% blocktrans %}Some of these providers (such as Render, Anthropic, Google and Cloudflare) are based in, or may process data in, the United States. In those cases transfers are covered by the EU–U.S. Data Privacy Framework when the provider is certified under it, or by the Standard Contractual Clauses approved by the European Commission (Art. 46 GDPR).{% endblocktrans %}</p>
 
-  <h2>{% trans "9. Security" %}</h2>
-  <p>{% blocktrans %}All data is transmitted over TLS (HTTPS). We apply role-based access controls and maintain regular backups.{% endblocktrans %}</p>
+  <h2>{% trans "5. Your Rights" %}</h2>
+  <p>{% trans "You can exercise the following rights at any time, free of charge:" %}</p>
+  <ul>
+    <li>{% trans "Access — find out whether we process your data and obtain a copy." %}</li>
+    <li>{% trans "Rectification — correct inaccurate or incomplete data." %}</li>
+    <li>{% trans "Erasure — ask us to delete your data." %}</li>
+    <li>{% trans "Restriction — ask us to limit how we use your data." %}</li>
+    <li>{% trans "Objection — object to processing based on our legitimate interest." %}</li>
+    <li>{% trans "Portability — receive your data in a structured, machine-readable format." %}</li>
+    <li>{% trans "Withdrawal of consent — at any time, without affecting the lawfulness of processing carried out before." %}</li>
+  </ul>
+  <p>{% blocktrans %}To exercise them, email hello@g-fenix.com with the subject “Data protection”, stating which right you want to exercise. We may ask you for additional information to verify your identity. We will reply within one month.{% endblocktrans %}</p>
+  <p>{% blocktrans %}If you believe your rights have not been respected, you can file a complaint with the Spanish Data Protection Agency (AEPD) at <a href="https://www.aepd.es" target="_blank" rel="noopener">www.aepd.es</a>.{% endblocktrans %}</p>
 
-  <h2>{% trans "10. Changes to this Policy" %}</h2>
-  <p>{% blocktrans %}We may update this policy. Material changes will be communicated via a notice on our website.{% endblocktrans %}</p>
+  <h2>{% trans "6. Minors" %}</h2>
+  <p>{% blocktrans %}Our services are aimed at businesses and adults. We do not knowingly collect data from children under 14. If you are under 14, please do not send us your personal data.{% endblocktrans %}</p>
 
-  <p><strong>{% trans "Contact:" %}</strong> hello@g-fenix.com</p>
-</section>
+  <h2>{% trans "7. Security" %}</h2>
+  <p>{% blocktrans %}We apply appropriate technical and organisational measures to protect your data: all traffic is encrypted with HTTPS (TLS), access to stored messages is restricted to authorised team members, and our providers apply their own security safeguards.{% endblocktrans %}</p>
+
+  <h2>{% trans "8. Cookies" %}</h2>
+  <p>{% blocktrans %}We only use technical cookies that are necessary for the website to work. The Google map on the Contact page, which sets Google cookies, is only loaded if you accept it in the cookie banner. You can find all the details in our <a href="{{ cookie_url }}">Cookie Policy</a>.{% endblocktrans %}</p>
+
+  <h2>{% trans "9. Changes to This Policy" %}</h2>
+  <p>{% blocktrans %}We may update this policy to reflect legal or technical changes. We will publish any new version on this page with its update date and, if the changes are significant, we will let you know through a notice on the website.{% endblocktrans %}</p>
 {% endblock %}

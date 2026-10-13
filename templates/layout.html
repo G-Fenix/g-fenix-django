@@ -335,9 +335,15 @@
           <input type="email" name="email" placeholder="your@email.com" required>
         </div>
         <div class="gf-fcta-bottom">
-          <div class="gf-fcta-consent">
-            <input type="checkbox" id="gfNlConsent" name="consent" required>
-            <label for="gfNlConsent">{% trans "I accept the" %} <a href="{% url 'privacypolicy' %}" target="_blank" rel="noopener">{% trans "Privacy Policy" %}</a></label>
+          <div class="gf-fcta-consents">
+            <div class="gf-fcta-consent">
+              <input type="checkbox" id="gfNlConsent" name="consent" required>
+              <label for="gfNlConsent">{% trans "I accept the" %} <a href="{% url 'privacypolicy' %}" target="_blank" rel="noopener">{% trans "Privacy Policy" %}</a></label>
+            </div>
+            <div class="gf-fcta-consent gf-fcta-consent--optional">
+              <input type="checkbox" id="gfNlMarketing" name="marketing">
+              <label for="gfNlMarketing">{% trans "Also send me occasional news and offers (optional)" %}</label>
+            </div>
           </div>
           <button type="submit" class="gf-fcta-btn" id="gfNewsletterBtn">
             {% trans "Get in touch" %} <i class="fa-solid fa-arrow-right"></i>
@@ -400,6 +406,7 @@
         </ul>
         <h6 class="mt-4">{% trans "Legal" %}</h6>
         <ul>
+          <li><a href="/legal/legal-notice">{% trans "Legal Notice" %}</a></li>
           <li><a href="/legal/privacy-policy">{% trans "Privacy Policy" %}</a></li>
           <li><a href="/legal/cookies-policy">{% trans "Cookies Policy" %}</a></li>
           <li><a href="/legal/terms-of-service">{% trans "Terms of Service" %}</a></li>
@@ -410,7 +417,7 @@
 
     <!-- BOTTOM BAR -->
     <div class="gf-footer-bottom">
-      <span>© 2025 G-Fenix. {% trans "All rights reserved." %}</span>
+      <span>© 2025 G-Fenix. {% trans "All rights reserved." %} · <button type="button" class="gf-cookie-settings-btn" onclick="gfCookieSettings()">{% trans "Cookie settings" %}</button></span>
       <div class="gf-footer-bottom-lang">
         <a href="#" onclick="gfSwitchLang('en');return false;"><span class="fi fi-gb gf-flag-sm"></span> EN</a>
         <a href="#" onclick="gfSwitchLang('tr');return false;"><span class="fi fi-tr gf-flag-sm"></span> TR</a>
@@ -421,6 +428,36 @@
   </div>
 
 </footer>
+
+<!-- ══ COOKIE CONSENT ══ -->
+<div class="gf-cookie" id="gfCookieBanner" role="dialog" aria-live="polite" aria-labelledby="gfCookieTitle" hidden>
+  <div class="gf-cookie-title" id="gfCookieTitle"><i class="fa-solid fa-cookie-bite"></i> {% trans "Cookies" %}</div>
+  <p>{% trans "We only use the technical cookies this website needs to work. If you accept, we will also load the Google Maps map on the Contact page, which sets Google cookies." %} <a href="{% url 'cookiepolicy' %}">{% trans "Cookie Policy" %}</a></p>
+  <div class="gf-cookie-actions">
+    <button type="button" class="gf-cookie-btn" data-consent="rejected">{% trans "Reject" %}</button>
+    <button type="button" class="gf-cookie-btn" data-consent="accepted">{% trans "Accept" %}</button>
+  </div>
+</div>
+<script>
+(function () {
+  var banner = document.getElementById('gfCookieBanner');
+  function get() {
+    var m = document.cookie.match(/(?:^|; )gf_cookie_consent=(accepted|rejected)/);
+    return m ? m[1] : null;
+  }
+  function set(value) {
+    document.cookie = 'gf_cookie_consent=' + value + '; path=/; max-age=31536000; SameSite=Lax';
+    banner.hidden = true;
+    document.dispatchEvent(new CustomEvent('gf:consent', { detail: value }));
+  }
+  window.gfConsent = { get: get, accept: function () { set('accepted'); } };
+  window.gfCookieSettings = function () { banner.hidden = false; };
+  banner.querySelectorAll('[data-consent]').forEach(function (btn) {
+    btn.addEventListener('click', function () { set(btn.dataset.consent); });
+  });
+  if (!get()) banner.hidden = false;
+}());
+</script>
 
 <!-- SCRIPTS -->
 <script src="{% static 'js/bootstrap.bundle.min.js' %}"></script>
@@ -1145,10 +1182,10 @@ window.addEventListener('load', function() {
 
   /* Success / resend messages */
   const successMsgs = {
-    en: "Got it! Weekdays we reply within 2 h — weekends on Monday.",
-    tr: "Alındı! Hafta içi 2 saat içinde, hafta sonu Pazartesi yanıt veririz.",
-    es: "¡Recibido! Días laborables en 2 h — fines de semana, el lunes.",
-    ca: "Rebut! Dies feiners en 2 h — caps de setmana, el dilluns."
+    en: "Got it! Weekdays we reply within 24 h — weekends on Monday.",
+    tr: "Alındı! Hafta içi 24 saat içinde, hafta sonu Pazartesi yanıt veririz.",
+    es: "¡Recibido! Días laborables en 24 h — fines de semana, el lunes.",
+    ca: "Rebut! Dies feiners en 24 h — caps de setmana, el dilluns."
   };
   const resendLabels = { en: "Send again", tr: "Tekrar gönder", es: "Enviar de nuevo", ca: "Enviar de nou" };
   const origBottom = form.querySelector('.gf-fcta-bottom').innerHTML;
@@ -1181,7 +1218,7 @@ window.addEventListener('load', function() {
           form.querySelector('.gf-fcta-field').innerHTML = origField;
           bottom.innerHTML = origBottom;
           form.querySelector('input[type="email"]').value = '';
-          form.querySelector('input[type="checkbox"]').checked = false;
+          form.querySelectorAll('input[type="checkbox"]').forEach(cb => { cb.checked = false; });
         });
       } else { throw new Error(); }
     } catch {

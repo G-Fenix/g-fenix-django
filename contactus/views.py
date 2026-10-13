@@ -2,6 +2,7 @@ from django.shortcuts import render
 from django.http import JsonResponse
 from django.views.decorators.http import require_POST
 from django.core.mail import EmailMultiAlternatives
+from django.utils import timezone
 from .models import ContactMessage, NewsletterSubscriber
 
 LOGO_URL = 'https://g-fenix.com/static/images/l1ye.png'
@@ -290,7 +291,11 @@ def newsletter_subscribe(request):
     if not email:
         return JsonResponse({'status': 'error'}, status=400)
     try:
-        NewsletterSubscriber.objects.get_or_create(email=email)
+        subscriber, _ = NewsletterSubscriber.objects.get_or_create(email=email)
+        if request.POST.get('marketing') == 'on' and not subscriber.marketing_consent:
+            subscriber.marketing_consent = True
+            subscriber.marketing_consent_at = timezone.now()
+            subscriber.save(update_fields=['marketing_consent', 'marketing_consent_at'])
 
         lang  = _lang(request)
         reply = NEWSLETTER_REPLY.get(lang, NEWSLETTER_REPLY['en'])
