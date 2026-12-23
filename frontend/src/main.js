@@ -81,6 +81,31 @@ if ($('#cases')) {
 /* ---------- reading list ---------- */
 if ($('#read')) { const B = $$('[data-r]'), A = $$('#read a'); B.forEach(b => b.onclick = () => { press(B, b); A.forEach(a => { a.hidden = b.dataset.r !== '' && !a.dataset.t.includes(b.dataset.r); }); if (!still) gsap.from(A.filter(a => !a.hidden), { opacity: 0, y: 24, duration: .4, stagger: .04, clearProps: 'all' }); ScrollTrigger.refresh(); }); }
 
+/* ---------- contact ---------- */
+if ($('#cuForm')) {
+  // Barcelona time; working hours are Mon-Fri, 9-18 GMT
+  const open = $('#open'), tick = () => { const d = new Date(), on = d.getUTCDay() % 6 && d.getUTCHours() >= 9 && d.getUTCHours() < 18; open.innerHTML = `<p>${_('In Barcelona it is now')}</p><div class="d">${new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Madrid', hour: '2-digit', minute: '2-digit' }).format(d)}</div><p class="${on ? 'on' : ''}">${on ? _('We are at work right now.') : _('We are closed right now. We will read your message on the next working day.')}</p>`; }; tick(); setInterval(tick, 20000);
+
+  const f = $('#cuForm'), T = f.dataset, btn = $('#cuBtn'), label = btn.innerHTML, sub = $('#cuSubject'), done = $('#cuSuccess'), chips = $$('[data-topic]', f); let own = false;
+  sub.addEventListener('input', () => { own = !!sub.value; });
+  chips.forEach(b => b.onclick = () => { b.setAttribute('aria-pressed', b.getAttribute('aria-pressed') !== 'true'); if (!own) sub.value = chips.filter(x => x.getAttribute('aria-pressed') === 'true').map(x => x.textContent.trim()).join(', '); });
+  $$('[required]', f).forEach(e => { e.addEventListener('invalid', () => e.setCustomValidity(e.type === 'checkbox' ? _('Please accept the privacy policy to continue.') : e.validity.typeMismatch ? _('Please check the email address.') : _('Please fill in this field.'))); ['input', 'change'].forEach(n => e.addEventListener(n, () => e.setCustomValidity(''))); });
+  f.onsubmit = async e => {
+    e.preventDefault(); $$('[required]', f).forEach(x => x.setCustomValidity('')); if (!f.checkValidity()) { f.reportValidity(); return; }
+    btn.disabled = true; btn.textContent = T.sending; $('#cuErr').hidden = true;
+    try { const d = new FormData(f), r = await fetch(f.action, { method: 'POST', body: d, headers: { 'X-CSRFToken': d.get('csrfmiddlewaretoken') } }); if (!r.ok) throw 0; f.hidden = true; done.hidden = false; done.focus(); ScrollTrigger.refresh(); } catch { $('#cuErr').hidden = false; }
+    btn.disabled = false; btn.innerHTML = label;
+  };
+  $('#cuResend').onclick = () => { f.reset(); own = false; press(chips, null); done.hidden = true; f.hidden = false; ScrollTrigger.refresh(); $('#cuFirst').focus(); };
+
+  // Google Maps only loads after cookie consent (see the cookie banner in layout.html)
+  const box = $('#cuMapConsent'), fr = $('.map iframe'), load = () => { if (!fr.dataset.src) return; fr.src = fr.dataset.src; fr.removeAttribute('data-src'); fr.hidden = false; box.remove(); };
+  if (window.gfConsent.get() === 'accepted') load(); document.addEventListener('gf:consent', e => { if (e.detail === 'accepted') load(); }); $('#cuMapLoad').onclick = () => window.gfConsent.accept();
+}
+
+/* ---------- gallery videos: loaded and played only while on screen ---------- */
+$$('.vids video').forEach(v => new IntersectionObserver(e => { if (still) return; e[0].isIntersecting ? v.play().catch(() => { }) : v.pause(); }, { threshold: .15 }).observe(v));
+
 /* ---------- vision cards ---------- */
 $$('.mini-globe').forEach(cv => {
   const c = cv.getContext('2d'), P = []; for (let i = 0; i < 620; i++) { const y = 1 - i / 619 * 2, r = Math.sqrt(1 - y * y), a = i * 2.39996; P.push([Math.cos(a) * r, y, Math.sin(a) * r]); }
@@ -98,8 +123,8 @@ $$('.bento>*,.lk>*,.qt>*').forEach(e => e.addEventListener('pointermove', v => {
 if (!still) {
   $$('.cut').forEach(c => gsap.from($$('img', c), { y: 110, ease: 'none', scrollTrigger: { trigger: c.closest('section'), start: 'top bottom', end: 'top top', scrub: true } }));
   $$('.hd h2').forEach(h => gsap.from(h, { backgroundPosition: '100% 0', y: 50, opacity: 0, duration: .9, ease: 'power3.out', scrollTrigger: { trigger: h, start: 'top 88%' } }));
-  $$('.bento,.lk,.qt,.rows,.shots,.vids,#read,.vs,.ch4').forEach(p => gsap.from(p.children, { opacity: 0, y: 60, rotateX: -12, transformPerspective: 900, duration: .8, stagger: .08, ease: 'power3.out', clearProps: 'opacity,transform', scrollTrigger: { trigger: p, start: 'top 84%' } }));
-  $$('.proc').forEach(p => { const tl = gsap.timeline({ scrollTrigger: { trigger: p, start: 'top 78%', end: 'bottom 55%', scrub: .5 } }); tl.fromTo(p, { '--w': '0%' }, { '--w': '100%', ease: 'none', duration: 1 }, 0); [...p.children].forEach((c, i) => tl.from(c, { opacity: .12, y: 30, duration: .22 }, i / p.children.length * .85)); });
+  $$('.bento,.lk,.qt,.pj,.rows,.shots,.vids,#read,.vs,.ch4').forEach(p => gsap.from(p.children, { opacity: 0, y: 60, rotateX: -12, transformPerspective: 900, duration: .8, stagger: .08, ease: 'power3.out', clearProps: 'opacity,transform', scrollTrigger: { trigger: p, start: 'top 84%' } }));
+  $$('.proc,.cvt').forEach(p => { const tl = gsap.timeline({ scrollTrigger: { trigger: p, start: 'top 78%', end: 'bottom 55%', scrub: .5 } }); tl.fromTo(p, { '--w': '0%' }, { '--w': '100%', ease: 'none', duration: 1 }, 0); [...p.children].forEach((c, i) => tl.from(c, { opacity: .12, y: 30, duration: .22 }, i / p.children.length * .85)); });
   $$('.stack').forEach(s => { const C = $$('.sc', s); C.forEach((c, i) => { if (i < C.length - 1) gsap.to(c, { scale: 1 - (C.length - 1 - i) * .035, ease: 'none', scrollTrigger: { trigger: C[i + 1], start: 'top bottom', end: 'top 20%', scrub: true } }); }); });
   $$('.vs li').forEach(l => gsap.from(l, { x: l.closest('.vs>div').previousElementSibling ? 40 : -40, opacity: 0, duration: .6, scrollTrigger: { trigger: l, start: 'top 90%' } }));
 }
@@ -111,7 +136,7 @@ if (!still) {
   document.fonts.ready.then(fit); let fw = innerWidth; addEventListener('resize', () => { if (fw !== innerWidth) { fw = innerWidth; fit(); } });
   const F = $('.fly');
   if (F) {
-    const S = $$('.step', F); await document.fonts.load('800 60px Syne'); fit(); F.style.height = 100 + (S.length - 1) * (innerWidth < 900 ? 115 : 135) + 'svh';
+    const S = $$('.step', F); await document.fonts.load('800 60px Syne'); fit(); F.style.height = 100 + (S.length - 1 + (S[0].dataset.from ? .6 : 0)) * (innerWidth < 900 ? 115 : 135) + 'svh';
     await window.FXGL.fly(F, still, gsap).catch(e => { console.error(e); F.classList.add('plain'); F.style.height = 'auto'; });
   }
   await Promise.all($$('.hx').map(h => hx(h, still).catch(e => console.error(h.dataset.h, e))));

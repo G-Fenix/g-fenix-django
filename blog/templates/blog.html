@@ -3,7 +3,7 @@
 {% block title %}{% trans "G-Fenix | Blog" %}{% endblock %}
 
 {% block page %}
-<section class="hx" data-h="mask" style="height:230vh">
+<section class="hx" data-h="mask" data-tone="light" style="height:230vh">
 <div class="v">
 <div class="art" aria-hidden="true"></div>
 <div class="c">
@@ -33,8 +33,8 @@
 
 <section class="band">
 <div class="vids">
-  <figure><video src="{% static 'videos/aihead.mp4' %}" autoplay muted loop playsinline controls preload="metadata"></video><figcaption>{% trans "AI Innovation" %}</figcaption></figure>
-  <figure><video src="{% static 'videos/airobottt.mp4' %}" autoplay muted loop playsinline controls preload="metadata"></video><figcaption>{% trans "Robotics & AI" %}</figcaption></figure>
+  <figure><video src="{% static 'videos/aihead.mp4' %}" poster="{% static 'images/fx/head.webp' %}" muted loop playsinline controls preload="none"></video><figcaption>{% trans "AI Innovation" %}</figcaption></figure>
+  <figure><video src="{% static 'videos/airobottt.mp4' %}" poster="{% static 'images/fx/robot.webp' %}" muted loop playsinline controls preload="none"></video><figcaption>{% trans "Robotics & AI" %}</figcaption></figure>
   <figure><img src="{% static 'images/fx/kart.webp' %}" alt="" loading="lazy"><figcaption>{% trans "Our entry badge" %}</figcaption></figure>
 </div>
 </section>

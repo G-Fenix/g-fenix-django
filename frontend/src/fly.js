@@ -31,7 +31,12 @@ export default async function fly(root, still, gsap) {
   const local = name => {
     if (cache[name]) return cache[name];
     const a = new Float32Array(N * 3), put = (n, x, y, z) => { a[n * 3] = x; a[n * 3 + 1] = y; a[n * 3 + 2] = z; }; let ry = 0, rx = .05;
-    if (name === 'lattice') { ry = -.5; rx = .28; for (let n = 0; n < N; n++) put(n, ((R() * 8 | 0) - 3.5) * .6 + (R() - .5) * .27, ((R() * 7 | 0) - 3) * .6 + (R() - .5) * .27, ((R() * 3 | 0) - 1) * .8 + (R() - .5) * .27); }
+    if (name === 'tangle') { // a ball of tangled threads
+      const K = Array.from({ length: 34 }, () => ({ f: [1, 1, 1].map(() => 1 + (R() * 3 | 0)), o: [R() * TAU, R() * TAU, R() * TAU], r: 1.05 + R() * 1.2, a: R() * TAU, b: R() * TAU })); rx = .2;
+      for (let n = 0; n < N; n++) { if (R() < .1) { const t = R() * TAU, q = Math.acos(2 * R() - 1), r = .4 + R() ** .5 * 2.5; put(n, r * Math.sin(q) * Math.cos(t), r * Math.cos(q), r * Math.sin(q) * Math.sin(t)); continue; }
+        const k = K[n % K.length], t = R() * TAU, v = k.f.map((f, i) => Math.sin(t * f + k.o[i])), l = Math.hypot(...v) || 1, r = k.r * (.72 + .28 * Math.min(1, l)), j = () => (R() - .5) * .05, ca = Math.cos(k.a), sa = Math.sin(k.a), cb = Math.cos(k.b), sb = Math.sin(k.b), x = v[0] * ca - v[1] * sa, y0 = v[0] * sa + v[1] * ca, y = y0 * cb - v[2] * sb, z = y0 * sb + v[2] * cb; put(n, x / l * r + j(), y / l * r + j(), z / l * r + j()); }
+    }
+    else if (name === 'lattice') { ry = -.5; rx = .28; for (let n = 0; n < N; n++) put(n, ((R() * 8 | 0) - 3.5) * .6 + (R() - .5) * .27, ((R() * 7 | 0) - 3) * .6 + (R() - .5) * .27, ((R() * 3 | 0) - 1) * .8 + (R() - .5) * .27); }
     else if (name === 'bars') { ry = -.5; rx = .26; const H = [.8, 1.25, 1, 1.8, 2.2, 2.9, 3.7]; for (let n = 0; n < N; n++) { let b; do b = R() * 7 | 0; while (R() > H[b] / 3.7); const f = R(); let u = R() - .5, v = R() - .5; if (f < .4) v = .5; else if (f < .6) v = -.5; else if (f < .9) u = R() < .5 ? .5 : -.5; put(n, (b - 3) * .74 + u * .5, -1.9 + (f > .9 ? H[b] : R() * H[b]), v * .5); } }
     else {
       const d = name === 'logo' ? { z: .5, ry: -.22, d: c => c.drawImage(im, -190, -190, 380, 380) } : DRAW[name]; ry = d.ry; rx = d.rx || 0;
@@ -42,14 +47,14 @@ export default async function fly(root, still, gsap) {
   };
 
   /* ---------- states in world space ---------- */
-  let states = [];
+  let states = []; const first = steps[0].dataset.from, lead = first ? 1 : 0; // data-from: what the first shape is made out of
   const build = () => {
     const w = innerWidth, h = stage.clientHeight, u = 7.279 / h, half = w * u / 2, mob = w < 900, top = stage.getBoundingClientRect();
-    const shape = el => {
+    const shape = (el, name = el.dataset.shape) => {
       const mid = el.dataset.side === 'c', sc = mob ? Math.min(.56, half / 2.75) : mid ? .62 : Math.min(1, half / 5.82), c = mid ? [0, mob ? 1.35 : 1.35] : mob ? [0, 1.55] : [(el.dataset.side === 'r' ? -1 : 1) * half * .48, 0];
-      const src = local(el.dataset.shape), p = new Float32Array(N * 3), g = new Float32Array(N);
+      const src = local(name), p = new Float32Array(N * 3), g = new Float32Array(N);
       for (let n = 0; n < N; n++) { p[n * 3] = src[n * 3] * sc; p[n * 3 + 1] = src[n * 3 + 1] * sc; p[n * 3 + 2] = src[n * 3 + 2] * sc; g[n] = Math.min(1, Math.max(0, (src[n * 3] + 2.5) / 5)); }
-      return { p, g, c, sway: 1 };
+      return { p, g, c, sway: name === 'tangle' ? 2.4 : 1 };
     };
     const word = el => {
       const hd = el.querySelector('h1,h2'), cs = getComputedStyle(hd), cv = document.createElement('canvas'), k = Math.min(1, 1500 / w); cv.width = w * k; cv.height = h * k;
@@ -61,7 +66,7 @@ export default async function fly(root, still, gsap) {
       for (let n = 0; n < N; n++) { const i = on[R() * on.length | 0], x = (i % W) + R(), y = (i / W | 0) + R(); p[n * 3] = (x / k - w / 2) * u; p[n * 3 + 1] = (h / 2 - y / k) * u; p[n * 3 + 2] = (R() - .5) * .05; g[n] = (x - lo) / (hi - lo || 1); }
       return { p, g, c: [0, 0], sway: 0, word: 1 };
     };
-    states = [shape(steps[0])]; steps.slice(1).forEach(s => states.push(word(s), shape(s)));
+    states = first ? [shape(steps[0], first), shape(steps[0])] : [shape(steps[0])]; steps.slice(1).forEach(s => states.push(word(s), shape(s)));
   };
 
   /* ---------- gl ---------- */
@@ -97,11 +102,12 @@ vec4 q=modelViewMatrix*vec4(v,1.);gl_Position=projectionMatrix*q;gl_PointSize=s*
   steps.slice(1).forEach(s => { gsap.set(s, { autoAlpha: 1 }); gsap.set(s.querySelector('h1,h2'), { clipPath: 'inset(-20% 100% -20% -2%)' }); gsap.set(s.querySelectorAll('.more>*'), { autoAlpha: 0, y: 34 }); });
   if (n) {
     const tl = gsap.timeline({ defaults: { ease: 'none' }, scrollTrigger: { trigger: root, start: 'top top', end: 'bottom bottom', scrub: still ? true : .5 } });
+    if (lead) tl.to(pos, { v: 1, duration: .72 }, .02);
     steps.slice(1).forEach((s, i) => {
-      const at = .12 + i * 1.55;
+      const at = .12 + lead * .95 + i * 1.55;
       tl.to(steps[i], { autoAlpha: 0, duration: .16 }, at)
-        .to(pos, { v: i * 2 + 1, duration: .5 }, at + .04)
-        .to(pos, { v: i * 2 + 2, duration: .5 }, at + .62)
+        .to(pos, { v: lead + i * 2 + 1, duration: .5 }, at + .04)
+        .to(pos, { v: lead + i * 2 + 2, duration: .5 }, at + .62)
         .to(s.querySelector('h1,h2'), { clipPath: 'inset(-20% -2% -20% -2%)', duration: .34 }, at + .6)
         .to(s.querySelectorAll('.more>*'), { autoAlpha: 1, y: 0, duration: .2, stagger: .06 }, at + .78);
     });

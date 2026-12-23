@@ -116,11 +116,11 @@ H.board = K => {
 
 /* ---------- blog: fly through the letters into the show floor ---------- */
 H.mask = K => {
-  K.art.innerHTML = `<video src="${window.FX.video}airobottt.mp4" muted loop playsinline autoplay preload="auto"></video><div class="sh"></div><svg class="mk"><defs><mask id="mk"><rect width="100%" height="100%" fill="#fff"/><g class="mg"><text text-anchor="middle" font-family="Syne" font-weight="800" fill="#000">MWC</text></g></mask></defs><rect width="100%" height="100%" fill="#ffc400" mask="url(#mk)"/></svg>`;
+  K.art.innerHTML = `<video src="${window.FX.video}mwc-hero.mp4" poster="${img('robot.webp')}" muted loop playsinline autoplay preload="auto"></video><div class="sh"></div><svg class="mk"><defs><mask id="mk"><rect width="100%" height="100%" fill="#fff"/><g class="mg"><text text-anchor="middle" font-family="Syne" font-weight="800" fill="#000">MWC</text></g></mask></defs><rect width="100%" height="100%" fill="#ffc400" mask="url(#mk)"/></svg>`;
   const g = $('.mg', K.art), tx = $('text', K.art), sv = $('.mk', K.art), sh = $('.sh', K.art), vd = $('video', K.art); let w, h, ox, oy; if (!K.still) vd.play().catch(() => { });
   return {
     size(a, b) { w = a; h = b; const mob = w < 900; tx.setAttribute('font-size', 100); tx.setAttribute('x', 0); tx.setAttribute('y', 0); const s = w * (mob ? .9 : .92) / tx.getBBox().width * 100, fs = Math.min(s, h * (mob ? .5 : .62) * 1.35); tx.setAttribute('font-size', fs); tx.setAttribute('x', w / 2); const y = h * (mob ? .34 : .56); tx.setAttribute('y', y); const e = tx.getExtentOfChar(1); ox = e.x + e.width * .5; oy = y - fs * .2; if (!mob) { const m = tx.getExtentOfChar(0); ox = m.x + m.width * .13; oy = y - fs * .35; } },
-    tick(t, p) { const k = ss(0, 1, (p - .06) / .44), z = Math.exp(k * k * 5.2); g.setAttribute('transform', `translate(${ox * (1 - z)} ${oy * (1 - z)}) scale(${z})`); sv.style.visibility = k > .995 ? 'hidden' : ''; sh.style.opacity = ss(.45, .6, p); K.root.dataset.light = p < .3 ? 1 : 0; }
+    tick(t, p) { const k = ss(0, 1, (p - .06) / .44), z = Math.exp(k * k * 5.2); g.setAttribute('transform', `translate(${ox * (1 - z)} ${oy * (1 - z)}) scale(${z})`); sv.style.visibility = k > .995 ? 'hidden' : ''; sh.style.opacity = ss(.45, .6, p); K.root.dataset.tone = p < .34 ? 'light' : 'dark'; }
   };
 };
 
@@ -201,6 +201,69 @@ H.path = K => {
     trs.forEach((e, i) => put(e, (i - 1) * (mob ? 112 : 230), 150 * u + (1 - s3) * 90, (mob ? .7 : 1) * (i === 1 ? 1 + .1 * ss(.6, .64, p) : 1), s3 * out(3))); 
     put(tbx, 0, (1 - s4) * 80, mob ? .62 : 1, s4 * mix(1, .3, s5)); tbx.style.setProperty('--in', ss(.68, .76, p)); put(nt, 0, mix(-160, 0, s5), mob ? .74 : 1 + .02 * Math.sin(t * 2), s5);
     const k = cl(p * n / (n - 1) * 1.02) ; line.style.transform = `scaleX(${k})`; nd.forEach((b, i) => b.classList.toggle('on', p >= i / n - .01)); gd.style.transform = `translateX(${-p * 600 - t * 12 % 60}px)`;
+  } };
+};
+
+/* ---------- Jessica: what she works with, as a live graph; on scroll it sorts itself into four columns ---------- */
+H.graph = K => {
+  const N = [[_('Quality'), 0], ['Collibra', 1], [_('Governance'), 0], ['Informatica', 1], ['Azure', 2], ['SQL Server', 2], ['Talend', 1], ['Oracle', 2], ['Power BI', 3], ['Qlik', 3], [_('Strategy'), 0], ['Python', 3]], E = [[0, 1], [1, 2], [2, 10], [0, 3], [3, 5], [4, 5], [5, 7], [5, 8], [8, 9], [8, 11], [10, 8], [6, 5], [6, 4], [2, 11], [0, 7]], col = [LIME, VIO, TEAL, '#ffffff'], grp = [_('Govern'), _('Integrate'), _('Store'), _('Show')];
+  const c = c2d(K), im = el(K.art, `<img class="pt" src="${img('jessica-cut.webp')}" alt="">`), D = N.map(([s, g]) => ({ e: el(K.art, `<span class="nd2" style="--c:${col[g]}">${s}</span>`), g, x: 0, y: 0 })), LB = grp.map(s => el(K.art, `<b class="gl2">${s}</b>`)); let w, h, hold = null;
+  D.forEach(d => { d.e.onpointerdown = e => { hold = d; d.e.setPointerCapture(e.pointerId); }; d.e.onpointermove = e => { if (hold === d) { const r = K.v.getBoundingClientRect(); d.hx = e.clientX - r.left; d.hy = e.clientY - r.top; } }; d.e.onpointerup = d.e.onpointercancel = () => { hold = null; d.hx = null; }; });
+  return {
+    size(a, b) { w = a; h = b; const q = Math.min(devicePixelRatio, 2); c.canvas.width = w * q; c.canvas.height = h * q; c.setTransform(q, 0, 0, q, 0, 0); },
+    tick(t, p) {
+      const mob = K.mob(), cx = mob ? w / 2 : w * .72, cy = h * (mob ? .3 : .52), rx = mob ? w * .37 : Math.min(w * .205, 380), ry = h * (mob ? .17 : .335), e = ss(.38, .72, p), k = K.still ? 1 : ss(.2, 1.6, t), seen = [0, 0, 0, 0], gx = g => mob ? w * (.14 + g * .24) : w * (.1 + g * .125);
+      im.style.opacity = 1 - ss(.34, .5, p); im.style.left = cx + 'px'; im.style.transform = `translate(-50%,${e * 12}%)`; im.style.bottom = mob ? h * .47 + 'px' : 0;
+      D.forEach((d, i) => { const a = i / N.length * 6.283 + t * .07, r = 1 + .1 * Math.sin(t * .6 + i * 2), row = seen[d.g]++; let X = mix(cx, mix(cx + Math.cos(a) * rx * r, gx(d.g), e), k), Y = mix(cy, mix(cy + Math.sin(a) * ry * r, h * (mob ? .2 + row * .085 : .42 + row * .14), e), k); if (d.hx != null) { X = d.hx; Y = d.hy; } d.x += (X - d.x) * (d.x && !K.still ? .14 : 1); d.y += (Y - d.y) * (d.y && !K.still ? .14 : 1); d.e.style.transform = `translate(${d.x}px,${d.y}px) translate(-50%,-50%)`; d.e.style.opacity = k; });
+      LB.forEach((l, g) => { l.style.opacity = e; l.style.transform = `translate(${gx(g)}px,${h * (mob ? .13 : .3)}px) translate(-50%,-50%)`; });
+      c.clearRect(0, 0, w, h); c.lineWidth = 1.5; E.forEach(([a, b], i) => { const A = D[a], B = D[b]; c.strokeStyle = `rgba(255,255,255,${.28 * k})`; c.beginPath(); c.moveTo(A.x, A.y); c.lineTo(B.x, B.y); c.stroke(); const f = (t * .35 + i * .37) % 1; c.fillStyle = col[A.g]; c.beginPath(); c.arc(mix(A.x, B.x, f), mix(A.y, B.y, f), 3.5, 0, 7); c.fill(); });
+    }
+  };
+};
+
+/* ---------- Cengizhan: his tools circle around him, then land one by one on the floors of a website ---------- */
+H.orbit = K => {
+  // icon, name, colour, floor it belongs to
+  const T = [['python', 'Python', '#3673a5', 2], ['database', 'SQL', '#07708a', 1], ['js', 'JavaScript', '#b98a00', 3], ['git-alt', 'Git', '#e2492b', 0], ['', 'Django', '#0c4b33', 2], ['html5', 'HTML5', '#dd4b25', 3], ['github', 'GitHub', '#14161c', 0], ['css3-alt', 'CSS3', '#2060d8', 3]];
+  const F = [_('Server'), _('Database'), 'Django', _('Interface'), _('Your site')], ln = (n, c = '') => `<p class="${c}">${'<i></i>'.repeat(n)}</p>`;
+  const face = [ln(5, 'led') + ln(5, 'led'), ln(4, 'row') + ln(4, 'row') + ln(4, 'row'), ln(1) + ln(1) + ln(1) + ln(1), ln(1, 'wa') + ln(3, 'wb'), ln(4, 'na') + ln(1, 'he') + ln(3, 'ca')];
+  const ring = c => `<svg class="ob ${c}"><path pathLength="100"/><path class="cm" pathLength="100"/><path pathLength="100"/><path class="cm" pathLength="100"/></svg>`;
+  K.art.innerHTML = `${ring('bk2')}<img class="pt" src="${img('cengizhan-cut.webp')}" alt=""><div class="iso">${F.map((f, i) => `<div class="flr f${i}">${face[i]}<b>${f}</b></div>`).join('')}</div>${ring('fr3')}${T.map(([i, n, c]) => `<span class="tk" style="--c:${c}">${i ? `<i class="fa-${i === 'database' ? 'solid' : 'brands'} fa-${i}"></i>` : '<i class="dj">dj</i>'}<b>${n}</b></span>`).join('')}<div class="lv2"><i></i>${_('Live')}</div>`;
+  const im = $('.pt', K.art), iso = $('.iso', K.art), FL = $$('.flr', K.art), tk = $$('.tk', K.art), lv = $('.lv2', K.art), obs = $$('.ob', K.art), TILT = [-.24, .3], seat = T.map((x, i) => T.slice(0, i).filter(y => y[3] === x[3]).length); let w = 0, h = 0, spin = 0, lt = 0, g = {};
+  return {
+    size(a, b) {
+      w = a; h = b; const mob = K.mob(); g = mob ? { cx: w / 2, cy: h * .33, rx: w * .4, ry: h * .062, sx: w * .43, sy: h * .405, s: Math.min(w * .37, h * .168) } : { cx: w * .73, cy: h * .57, rx: Math.min(w * .225, h * .5), ry: h * .125, sx: w * .665, sy: h * .74, s: Math.min(h * .37, w * .205) };
+      K.art.style.setProperty('--s', g.s + 'px'); im.style.left = g.cx + 'px'; im.style.bottom = mob ? h * .47 + 'px' : 0;
+      obs.forEach((o, j) => $$('path', o).forEach((q, i) => { const n = i / 2 | 0, pt = a => { const x = Math.cos(a) * g.rx, y = Math.sin(a) * g.ry, c = Math.cos(TILT[n]), s = Math.sin(TILT[n]); return `${g.cx + x * c - y * s} ${g.cy + x * s + y * c}`; }; q.setAttribute('d', `M${pt(j ? 0 : Math.PI)}A${g.rx} ${g.ry} ${TILT[n] * 57.3} 0 1 ${pt(j ? Math.PI : Math.PI * 2)}`); }));
+    },
+    tick(t, p) {
+      const mob = K.mob(), out = ss(.3, .46, p), on = K.still ? 1 : ss(.1, 1.3, t), base = mob ? 58 : 92, dt = Math.min(.05, t - lt); lt = t; spin += dt * (.34 + out * .5);
+      const at = i => ss(.42 + i * .095, .53 + i * .095, p), gap = g.s * .29, live = ss(.9, .97, p);
+      im.style.opacity = on * (1 - out); im.style.transform = `translate(calc(-50% + ${K.mx * -14}px),${(1 - on) * 14 + out * 26}%)`; obs.forEach(o => { o.style.opacity = on * (1 - ss(.34, .5, p)); });
+      iso.style.transform = `translate(${g.sx + K.mx * 12}px,${g.sy + Math.sin(t) * 3}px) rotateX(60deg) rotateZ(${-45 + K.mx * 8}deg)`;
+      FL.forEach((f, i) => { const k = at(i); f.style.opacity = ss(0, .35, k); f.style.transform = `translate(-50%,-50%) translateZ(${i * gap + (1 - k) * h * .5 + (i === 4 ? live * gap * .35 : 0)}px)`; });
+      tk.forEach((e, i) => {
+        const [, , , f] = T[i], r = i % 2, a = spin + (i >> 1) * Math.PI / 2 + r * Math.PI / 4, x = Math.cos(a) * g.rx, y = Math.sin(a) * g.ry, c = Math.cos(TILT[r]), s = Math.sin(TILT[r]), z = Math.sin(a), k = ss(.42 + f * .095, .55 + f * .095, p);
+        const X = mix(g.cx + x * c - y * s, g.sx + g.s * (mob ? .86 : .92) + seat[i] * (mob ? 22 : 56) + (mob ? 6 : 16), k), Y = mix(g.cy + x * s + y * c + Math.sin(t * 1.3 + i) * 4, g.sy - f * gap * .866 - g.s * .02, k), S = mix(mix(.7, 1.08, (z + 1) / 2) * on, mob ? .56 : .56, k);
+        e.style.transform = `translate(${X}px,${Y - Math.sin(k * 3.14) * 60}px) translate(-50%,-50%) scale(${S})`; e.style.zIndex = k > .02 ? 5 + seat[i] : z > 0 ? 4 : 1; e.style.opacity = on * mix(mix(.72, 1, (z + 1) / 2), 1, k); e.style.setProperty('--b', base + 'px');
+      });
+      lv.style.opacity = live; lv.style.transform = `translate(${g.sx}px,${g.sy - 4.35 * gap * .866 - g.s * (mob ? .62 : .56)}px) translate(-50%,-50%) scale(${mix(.4, 1, live) * (1 + .02 * Math.sin(t * 3))})`;
+    }
+  };
+};
+
+/* ---------- contact: a letter you can write on; it folds, gets a stamp and flies off ---------- */
+H.letter = K => {
+  K.art.removeAttribute('aria-hidden');
+  K.art.innerHTML = `<div class="env"><div class="bk"></div><div class="lt"><label for="ltx">${_('Hello G-Fenix,')}</label><textarea id="ltx" rows="5" maxlength="220"></textarea></div><div class="flp"></div><svg class="fr2" viewBox="0 0 600 380" preserveAspectRatio="none" aria-hidden="true"><path d="M0 6 300 206 600 6V356Q600 380 576 380H24Q0 380 0 356Z" fill="#adff2f"/><path d="M8 372 246 194M592 372 354 194" stroke="#7fc40f" stroke-width="3" fill="none"/></svg><div class="stp" aria-hidden="true"><b>BCN</b><span>G-FENIX</span></div></div>`;
+  const [env, lt, fp, stp, ta] = ['.env', '.lt', '.flp', '.stp', 'textarea'].map(s => $(s, K.art)), S = _('We have three branches and cannot see the sales in one place. Can you fix that?'); let own = false;
+  // What the visitor writes here also lands in the real form below.
+  ta.oninput = () => { own = true; const m = $('#cuMsg'); if (m) m.value = ta.value; }; ta.onfocus = () => { if (!own) { own = true; ta.value = ''; } };
+  return { tick(t, p) {
+    const o = K.still ? 1 : ss(.4, 1.2, t), r = K.still ? 1 : ss(1, 2, t), back = ss(.22, .44, p), shut = ss(.42, .56, p), st = ss(.56, .62, p), go = ss(.74, 1.2, p), up = r * (1 - back), mob = K.mob();
+    fp.style.transform = `rotateX(${mix(0, 180, o * (1 - shut))}deg)`; fp.style.zIndex = o * (1 - shut) > .5 ? 1 : 4; lt.style.transform = `translateY(${-up * (mob ? 66 : 62)}%)`; ta.tabIndex = back > .5 ? -1 : 0; stp.style.opacity = st; stp.style.transform = `rotate(8deg) scale(${mix(2.4, 1, st)})`;
+    env.style.transform = `translate(${go * go * (mob ? 40 : 60)}vw,${Math.sin(t * 1.2) * 6 + (1 - back) * (mob ? 46 : 90) * r - Math.sin(go * 1.6) * (mob ? 160 : 420)}px) rotate(${-3 + K.mx * 4 - go * 22}deg) scale(${1 - go * .45})`;
+    if (!own) { const v = K.still ? S : S.slice(0, Math.max(0, (t - 2.2) * 24)); if (ta.value !== v) ta.value = v; }
   } };
 };
 

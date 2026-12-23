@@ -9,8 +9,10 @@ export default function track(w, still, gsap) {
   P.forEach(p => p.classList.toggle('dk', p.dataset.c === 'dark'));
   if (still) { w.classList.add('plain'); P.forEach(p => { p.style.background = COL[p.dataset.c]; p.style.setProperty('--e', 0); p.style.setProperty('--q', 1); }); cine(P, () => .5); return; }
   const bg = document.createElement('div'); bg.className = 'wk-bg'; bg.innerHTML = P.map(p => `<i class="${p.dataset.c === 'dark' ? 'dk' : ''}" style="background:${COL[p.dataset.c]}"></i>`).join(''); const sky = document.createElement('canvas'); sky.className = 'sky'; v.prepend(bg, sky);
+  // data-split (desktop): the left half drops in from above while the right half slides in from the right
+  const halves = 'split' in w.dataset ? ['hl', 'hr'].map(c => { const d = document.createElement('div'); d.className = c; d.innerHTML = `<div>${bg.innerHTML}</div>`; $$('i', d).forEach((e, i) => e.style.setProperty('--i', i)); bg.after(d); return d.firstChild; }) : null; let split = false;
   const hold = P.map(p => +p.dataset.hold || .6), U = hold.reduce((a, b) => a + b, 0) + n - 1, start = []; hold.reduce((a, h, i) => (start[i] = a, a + h + 1), 0);
-  const per = () => innerWidth < 900 ? 75 : 95; const size = () => { w.style.height = 100 + U * per() + 'svh'; }; size(); let lw = innerWidth; addEventListener('resize', () => { if (lw !== innerWidth) { lw = innerWidth; size(); } });
+  const per = () => innerWidth < 900 ? 75 : 95; const size = () => { split = !!halves && innerWidth >= 900; w.classList.toggle('sp', split); w.style.height = 100 + U * per() + 'svh'; }; size(); let lw = innerWidth; addEventListener('resize', () => { if (lw !== innerWidth) { lw = innerWidth; size(); } });
   const pips = $('.pips', w), B = pips ? $$('button', pips) : []; const go = i => { const H = w.offsetHeight - v.offsetHeight; scrollTo({ top: w.getBoundingClientRect().top + scrollY + (start[i] + hold[i] * .3) / U * H, behavior: 'smooth' }); }; B.forEach((b, i) => { b.onclick = () => go(i); });
   t.addEventListener('focusin', e => { const i = P.indexOf(e.target.closest('.pn')); if (i >= 0 && i !== cur && e.target.matches(':focus-visible')) go(i); v.scrollLeft = 0; });
   let u = 0, x = 0, cur = -1; const q = P.map(() => 0);
@@ -20,7 +22,8 @@ export default function track(w, still, gsap) {
   gsap.ticker.add(() => {
     const r = w.getBoundingClientRect(); if (r.bottom < -50 || r.top > innerHeight + 50) return; const to = cl(-r.top / (r.height - v.offsetHeight)) * U; u += (to - u) * .16; if (Math.abs(to - u) < .0004) u = to;
     x = 0; for (let i = 0; i < n; i++) { q[i] = cl((u - start[i]) / hold[i]); if (i < n - 1) x += ss(0, 1, u - start[i] - hold[i]); }
-    bg.style.transform = t.style.transform = `translate3d(${-x * 100}vw,0,0)`; P.forEach((p, i) => { const e = x - i; if (Math.abs(e) < 1.2) { p.style.setProperty('--e', e.toFixed(4)); p.style.setProperty('--q', q[i].toFixed(4)); } p.classList.toggle('in', Math.abs(e) < .5); });
+    bg.style.transform = `translate3d(${-x * 100}vw,0,0)`; t.style.transform = split ? 'none' : bg.style.transform; if (split) { halves[0].style.transform = `translate3d(0,${x * 100}%,0)`; halves[1].style.transform = `translate3d(${-x * 50}vw,0,0)`; }
+    P.forEach((p, i) => { const e = x - i; if (split || Math.abs(e) < 1.2) { p.style.setProperty('--e', e.toFixed(4)); p.style.setProperty('--q', q[i].toFixed(4)); } p.classList.toggle('in', Math.abs(e) < .5); });
     const k = Math.round(x); if (k !== cur) { cur = k; B.forEach((b, i) => b.setAttribute('aria-current', i === k)); w.classList.toggle('on-dark', P[k].dataset.c === 'dark'); } B.forEach((b, i) => b.style.setProperty('--w', (i < k ? 1 : i === k ? q[i] : 0) * 100 + '%')); film(x);
   });
 }

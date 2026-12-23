@@ -107,7 +107,7 @@ msgstr ""
 "ettiğimiz projeleri ve işinizi nasıl büyütebileceğimizi keşfedin."
 
 msgid "Projects"
-msgstr "Proje"
+msgstr "Projeler"
 
 msgid "Satisfaction"
 msgstr "Memnuniyet"
@@ -420,7 +420,7 @@ msgid "Menus Live"
 msgstr "Canlı Menü"
 
 msgid "Languages"
-msgstr "Dil"
+msgstr "Diller"
 
 msgid "Uptime SLA"
 msgstr "Çalışma Süresi"
@@ -6286,19 +6286,19 @@ msgid "Taekwondo Coach"
 msgstr "Taekwondo Antrenörü"
 
 msgid "Build custom web applications using Python and Django"
-msgstr "Python ve Django kullanarak özel web uygulamaları geliştir"
+msgstr "Python ve Django ile özel web uygulamaları geliştiriyor"
 
 msgid "Develop responsive front-ends with HTML5, CSS3 and JavaScript"
-msgstr "HTML5, CSS3 ve JavaScript ile duyarlı ön yüzler geliştir"
+msgstr "HTML5, CSS3 ve JavaScript ile her ekrana uyan arayüzler yapıyor"
 
 msgid "Design and manage SQL databases for client projects"
-msgstr "Müşteri projeleri için SQL veritabanları tasarla ve yönet"
+msgstr "Müşteri projelerinin SQL veritabanlarını tasarlıyor ve yönetiyor"
 
 msgid "Develop business websites and web-based management systems"
-msgstr "İş web siteleri ve web tabanlı yönetim sistemleri geliştir"
+msgstr "Kurumsal siteler ve web tabanlı yönetim sistemleri kuruyor"
 
 msgid "Maintain and continuously improve existing client projects"
-msgstr "Mevcut müşteri projelerini koru ve sürekli geliştir"
+msgstr "Mevcut müşteri projelerinin bakımını yapıyor, sürekli geliştiriyor"
 
 msgid ""
 "Delivered professional service in a fast-paced international environment"
@@ -6496,7 +6496,7 @@ msgstr ""
 "geliştirilmesi ve yönetiminde iş birliği yapmak için iç veri ekibine katıldı"
 
 msgid "Drive strategic decision-making through data product delivery"
-msgstr "Veri ürünü teslimatı aracılığıyla stratejik karar almayı destekle"
+msgstr "Veri ürünleriyle stratejik kararları destekliyor"
 
 msgid "Turned data into strategic solutions that drive real business impact"
 msgstr "Veriyi gerçek iş etkisi yaratan stratejik çözümlere dönüştürdü"
@@ -9260,6 +9260,216 @@ msgstr "Mart ayında Barselona'daki Mobile World Congress'teydik, dünyanın en 
 msgid "Our entry badge"
 msgstr "Giriş kartımız"
 
+msgid "One line is enough."
+msgstr "Bir satır yeter."
+
+msgid "Your project does not have to be clear yet. Write what is bothering you, right on the letter if you like: it carries over to the form below."
+msgstr "Projenizin net olması gerekmez. Canınızı sıkan şeyi yazın. İsterseniz doğrudan mektubun üstüne yazın, aşağıdaki forma kendisi geçer."
+
+msgid "Write a message"
+msgstr "Mesaj yazın"
+
+msgid "A person reads it."
+msgstr "Onu bir insan okur."
+
+msgid "Not a bot and not a ticket queue. It goes straight to Jessica and Cengizhan."
+msgstr "Bot değil, destek kuyruğu değil. Doğrudan Jessica'ya ve Cengizhan'a gider."
+
+msgid "We answer in your language"
+msgstr "Kendi dilinizde yanıt alırsınız"
+
+msgid "If you do not need us, we say so"
+msgstr "Bize ihtiyacınız yoksa bunu da söyleriz"
+
+msgid "Chatbot"
+msgstr "Chatbot"
+
+msgid "Automation"
+msgstr "Otomasyon"
+
+msgid "Not sure yet"
+msgstr "Emin değilim"
+
+msgid "What shall we talk about?"
+msgstr "Ne konuşalım?"
+
+msgid "What happens after you write?"
+msgstr "Yazdıktan sonra ne oluyor?"
+
+msgid "We read"
+msgstr "Okuyoruz"
+
+msgid "Jessica or Cengizhan reads your message, start to finish."
+msgstr "Mesajınızı baştan sona Jessica ya da Cengizhan okur."
+
+msgid "We talk"
+msgstr "Konuşuyoruz"
+
+msgid "A free consultation in your language, without technical terms."
+msgstr "Kendi dilinizde, teknik terim olmadan ücretsiz bir görüşme."
+
+msgid "We propose"
+msgstr "Öneriyoruz"
+
+msgid "What to do, how long it takes and what it costs, in writing."
+msgstr "Ne yapılır, ne kadar sürer, ne tutar: hepsi yazılı olarak."
+
+msgid "You decide"
+msgstr "Siz karar verirsiniz"
+
+msgid "No pressure. If the answer is no, the proposal still stays with you."
+msgstr "Baskı yok. Cevabınız hayır olsa da öneri sizde kalır."
+
+msgid "Where are we?"
+msgstr "Neredeyiz?"
+
+msgid "In Barcelona, and on screen wherever you are."
+msgstr "Barselona'dayız. Siz neredeyseniz ekranda da oradayız."
+
+msgid "Quality"
+msgstr "Kalite"
+
+msgid "Strategy"
+msgstr "Strateji"
+
+msgid "Govern"
+msgstr "Yönet"
+
+msgid "Integrate"
+msgstr "Birleştir"
+
+msgid "Store"
+msgstr "Sakla"
+
+msgid "Show"
+msgstr "Göster"
+
+msgid "Server"
+msgstr "Sunucu"
+
+msgid "Database"
+msgstr "Veritabanı"
+
+msgid "Interface"
+msgstr "Arayüz"
+
+msgid "Your site"
+msgstr "Siteniz"
+
+msgid "At a glance"
+msgstr "Bir bakışta"
+
+msgid "Where"
+msgstr "Yer"
+
+msgid "Tools"
+msgstr "Araçlar"
+
+msgid "Data and AI specialist. Since 2016, turning complex data into things people understand and use."
+msgstr "Veri ve yapay zeka uzmanı. 2016'dan beri karmaşık veriyi insanların anladığı ve kullandığı şeylere çeviriyor."
+
+msgid "Write to Jessica"
+msgstr "Jessica'ya yazın"
+
+msgid "The question comes first."
+msgstr "Önce soru gelir."
+
+msgid "“Who will open this report, and for which decision?” If there is no answer, there is no report either."
+msgstr "“Bu raporu kim, hangi karar için açacak?” Cevap yoksa rapor da yok."
+
+msgid "Data governance and quality"
+msgstr "Veri yönetişimi ve kalite"
+
+msgid "Master data and integration"
+msgstr "Ana veri ve entegrasyon"
+
+msgid "Management dashboards"
+msgstr "Yönetici panoları"
+
+msgid "Team training and change"
+msgstr "Ekip eğitimi ve değişim"
+
+msgid "Integration"
+msgstr "Entegrasyon"
+
+msgid "Reporting"
+msgstr "Raporlama"
+
+msgid "Platform"
+msgstr "Platform"
+
+msgid "Code"
+msgstr "Kod"
+
+msgid "See the data projects"
+msgstr "Veri projelerini görün"
+
+msgid "Apr 2025 – Present"
+msgstr "Nis 2025 – Günümüz"
+
+msgid "Healthcare"
+msgstr "Sağlık"
+
+msgid "Data modelling"
+msgstr "Veri modelleme"
+
+msgid "Web developer and founder of G-Fenix. A road that leads from sport science, the tatami and hotel lobbies to code."
+msgstr "Web geliştirici ve G-Fenix kurucusu. Spor bilimlerinden, tatamiden ve otel lobilerinden koda uzanan bir yol."
+
+msgid "Write to Cengizhan"
+msgstr "Cengizhan'a yazın"
+
+msgid "No shortcuts."
+msgstr "Kestirme yok."
+
+msgid "What holds in training holds in code: if the foundation is not solid, nothing goes on top of it."
+msgstr "Antrenmanda geçerli olan kodda da geçerli: temel sağlam değilse üstüne kat çıkılmaz."
+
+msgid "Web applications with Python and Django"
+msgstr "Python ve Django ile web uygulamaları"
+
+msgid "Databases that stay in order"
+msgstr "Düzeni bozulmayan veritabanları"
+
+msgid "Interface, animation and mobile"
+msgstr "Arayüz, animasyon ve mobil"
+
+msgid "Chatbots and automation"
+msgstr "Chatbot ve otomasyon"
+
+msgid "Way of working"
+msgstr "Çalışma şekli"
+
+msgid "See the work"
+msgstr "İşleri görün"
+
+msgid "Jan 2025 – Present"
+msgstr "Oca 2025 – Günümüz"
+
+msgid "Hello G-Fenix,"
+msgstr "Merhaba G-Fenix,"
+
+msgid "We have three branches and cannot see the sales in one place. Can you fix that?"
+msgstr "Üç şubemiz var, satışları tek yerde göremiyoruz. Bunu çözebilir misiniz?"
+
+msgid "In Barcelona it is now"
+msgstr "Barselona'da saat şu an"
+
+msgid "We are at work right now."
+msgstr "Şu an iş başındayız."
+
+msgid "We are closed right now. We will read your message on the next working day."
+msgstr "Şu an kapalıyız. Mesajınızı ilk iş gününde okuruz."
+
+msgid "Please fill in this field."
+msgstr "Bu alanı lütfen doldurun."
+
+msgid "Please check the email address."
+msgstr "E-posta adresini kontrol edin."
+
+msgid "Please accept the privacy policy to continue."
+msgstr "Devam etmek için gizlilik politikasını kabul edin."
+
 msgid "(1 square = {n} days)"
 msgstr "(1 kare = {n} gün)"
 
@@ -9670,6 +9880,9 @@ msgstr "Geri kazanabileceğiniz {n} gün"
 
 msgid "{n} working days a year"
 msgstr "Yılda {n} iş günü"
+
+msgid "Bachelor's Degree — Faculty of Sport Sciences"
+msgstr "Lisans, Spor Bilimleri Fakültesi"
 
 msgid "Scope"
 msgstr "Tanıma"

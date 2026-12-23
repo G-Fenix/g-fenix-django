@@ -9530,6 +9530,216 @@ msgstr "En marzo estuvimos en el Mobile World Congress de Barcelona, la mayor fe
 msgid "Our entry badge"
 msgstr "Nuestra acreditación"
 
+msgid "One line is enough."
+msgstr "Con una línea basta."
+
+msgid "Your project does not have to be clear yet. Write what is bothering you, right on the letter if you like: it carries over to the form below."
+msgstr "Tu proyecto no tiene por qué estar claro todavía. Escribe lo que te preocupa, si quieres en la propia carta: pasa solo al formulario de abajo."
+
+msgid "Write a message"
+msgstr "Escribir un mensaje"
+
+msgid "A person reads it."
+msgstr "Lo lee una persona."
+
+msgid "Not a bot and not a ticket queue. It goes straight to Jessica and Cengizhan."
+msgstr "Ni un bot ni una cola de tickets. Llega directamente a Jessica y Cengizhan."
+
+msgid "We answer in your language"
+msgstr "Te respondemos en tu idioma"
+
+msgid "If you do not need us, we say so"
+msgstr "Si no nos necesitas, te lo decimos"
+
+msgid "Chatbot"
+msgstr "Chatbot"
+
+msgid "Automation"
+msgstr "Automatización"
+
+msgid "Not sure yet"
+msgstr "Aún no lo sé"
+
+msgid "What shall we talk about?"
+msgstr "¿De qué hablamos?"
+
+msgid "What happens after you write?"
+msgstr "¿Qué pasa después de escribir?"
+
+msgid "We read"
+msgstr "Leemos"
+
+msgid "Jessica or Cengizhan reads your message, start to finish."
+msgstr "Jessica o Cengizhan lee tu mensaje de principio a fin."
+
+msgid "We talk"
+msgstr "Hablamos"
+
+msgid "A free consultation in your language, without technical terms."
+msgstr "Una consulta gratuita en tu idioma, sin tecnicismos."
+
+msgid "We propose"
+msgstr "Proponemos"
+
+msgid "What to do, how long it takes and what it costs, in writing."
+msgstr "Qué hacer, cuánto se tarda y cuánto cuesta, por escrito."
+
+msgid "You decide"
+msgstr "Tú decides"
+
+msgid "No pressure. If the answer is no, the proposal still stays with you."
+msgstr "Sin presión. Si la respuesta es no, la propuesta se queda contigo igualmente."
+
+msgid "Where are we?"
+msgstr "¿Dónde estamos?"
+
+msgid "In Barcelona, and on screen wherever you are."
+msgstr "En Barcelona, y en pantalla estés donde estés."
+
+msgid "Quality"
+msgstr "Calidad"
+
+msgid "Strategy"
+msgstr "Estrategia"
+
+msgid "Govern"
+msgstr "Gobernar"
+
+msgid "Integrate"
+msgstr "Integrar"
+
+msgid "Store"
+msgstr "Guardar"
+
+msgid "Show"
+msgstr "Mostrar"
+
+msgid "Server"
+msgstr "Servidor"
+
+msgid "Database"
+msgstr "Base de datos"
+
+msgid "Interface"
+msgstr "Interfaz"
+
+msgid "Your site"
+msgstr "Tu web"
+
+msgid "At a glance"
+msgstr "De un vistazo"
+
+msgid "Where"
+msgstr "Dónde"
+
+msgid "Tools"
+msgstr "Herramientas"
+
+msgid "Data and AI specialist. Since 2016, turning complex data into things people understand and use."
+msgstr "Especialista en datos e IA. Desde 2016 convierte datos complejos en cosas que la gente entiende y usa."
+
+msgid "Write to Jessica"
+msgstr "Escribe a Jessica"
+
+msgid "The question comes first."
+msgstr "Primero va la pregunta."
+
+msgid "“Who will open this report, and for which decision?” If there is no answer, there is no report either."
+msgstr "«¿Quién abrirá este informe y para qué decisión?» Si no hay respuesta, tampoco hay informe."
+
+msgid "Data governance and quality"
+msgstr "Gobernanza y calidad de datos"
+
+msgid "Master data and integration"
+msgstr "Datos maestros e integración"
+
+msgid "Management dashboards"
+msgstr "Paneles de dirección"
+
+msgid "Team training and change"
+msgstr "Formación de equipos y cambio"
+
+msgid "Integration"
+msgstr "Integración"
+
+msgid "Reporting"
+msgstr "Informes"
+
+msgid "Platform"
+msgstr "Plataforma"
+
+msgid "Code"
+msgstr "Código"
+
+msgid "See the data projects"
+msgstr "Ver los proyectos de datos"
+
+msgid "Apr 2025 – Present"
+msgstr "Abr 2025 – Presente"
+
+msgid "Healthcare"
+msgstr "Sanidad"
+
+msgid "Data modelling"
+msgstr "Modelado de datos"
+
+msgid "Web developer and founder of G-Fenix. A road that leads from sport science, the tatami and hotel lobbies to code."
+msgstr "Desarrollador web y fundador de G-Fenix. Un camino que va de las ciencias del deporte, el tatami y los hoteles al código."
+
+msgid "Write to Cengizhan"
+msgstr "Escribe a Cengizhan"
+
+msgid "No shortcuts."
+msgstr "Sin atajos."
+
+msgid "What holds in training holds in code: if the foundation is not solid, nothing goes on top of it."
+msgstr "Lo que vale en el entrenamiento vale en el código: si la base no es sólida, no se construye encima."
+
+msgid "Web applications with Python and Django"
+msgstr "Aplicaciones web con Python y Django"
+
+msgid "Databases that stay in order"
+msgstr "Bases de datos siempre en orden"
+
+msgid "Interface, animation and mobile"
+msgstr "Interfaz, animación y móvil"
+
+msgid "Chatbots and automation"
+msgstr "Chatbots y automatización"
+
+msgid "Way of working"
+msgstr "Forma de trabajar"
+
+msgid "See the work"
+msgstr "Ver los trabajos"
+
+msgid "Jan 2025 – Present"
+msgstr "Ene 2025 – Presente"
+
+msgid "Hello G-Fenix,"
+msgstr "Hola, G-Fenix:"
+
+msgid "We have three branches and cannot see the sales in one place. Can you fix that?"
+msgstr "Tenemos tres tiendas y no vemos las ventas en un solo sitio. ¿Podéis arreglarlo?"
+
+msgid "In Barcelona it is now"
+msgstr "En Barcelona son las"
+
+msgid "We are at work right now."
+msgstr "Ahora mismo estamos trabajando."
+
+msgid "We are closed right now. We will read your message on the next working day."
+msgstr "Ahora estamos cerrados. Leeremos tu mensaje el próximo día laborable."
+
+msgid "Please fill in this field."
+msgstr "Por favor, rellena este campo."
+
+msgid "Please check the email address."
+msgstr "Revisa la dirección de correo."
+
+msgid "Please accept the privacy policy to continue."
+msgstr "Acepta la política de privacidad para continuar."
+
 msgid "(1 square = {n} days)"
 msgstr "(1 cuadro = {n} días)"
 
@@ -9940,6 +10150,9 @@ msgstr "{n} días que podrías recuperar"
 
 msgid "{n} working days a year"
 msgstr "{n} días laborables al año"
+
+msgid "Bachelor's Degree — Faculty of Sport Sciences"
+msgstr "Grado, Facultad de Ciencias del Deporte"
 
 msgid "Scope"
 msgstr "Alcance"

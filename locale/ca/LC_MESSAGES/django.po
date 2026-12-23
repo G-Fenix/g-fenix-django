@@ -9519,6 +9519,216 @@ msgstr "Al març vam ser al Mobile World Congress de Barcelona, la fira de tecno
 msgid "Our entry badge"
 msgstr "La nostra acreditació"
 
+msgid "One line is enough."
+msgstr "Amb una línia n'hi ha prou."
+
+msgid "Your project does not have to be clear yet. Write what is bothering you, right on the letter if you like: it carries over to the form below."
+msgstr "El teu projecte encara no cal que sigui clar. Escriu el que et preocupa, si vols a la mateixa carta: passa sola al formulari de sota."
+
+msgid "Write a message"
+msgstr "Escriure un missatge"
+
+msgid "A person reads it."
+msgstr "El llegeix una persona."
+
+msgid "Not a bot and not a ticket queue. It goes straight to Jessica and Cengizhan."
+msgstr "Ni un bot ni una cua de tiquets. Arriba directament a la Jessica i en Cengizhan."
+
+msgid "We answer in your language"
+msgstr "Et responem en el teu idioma"
+
+msgid "If you do not need us, we say so"
+msgstr "Si no ens necessites, t'ho diem"
+
+msgid "Chatbot"
+msgstr "Chatbot"
+
+msgid "Automation"
+msgstr "Automatització"
+
+msgid "Not sure yet"
+msgstr "Encara no ho sé"
+
+msgid "What shall we talk about?"
+msgstr "De què parlem?"
+
+msgid "What happens after you write?"
+msgstr "Què passa després d'escriure?"
+
+msgid "We read"
+msgstr "Llegim"
+
+msgid "Jessica or Cengizhan reads your message, start to finish."
+msgstr "La Jessica o en Cengizhan llegeix el teu missatge de dalt a baix."
+
+msgid "We talk"
+msgstr "Parlem"
+
+msgid "A free consultation in your language, without technical terms."
+msgstr "Una consulta gratuïta en el teu idioma, sense tecnicismes."
+
+msgid "We propose"
+msgstr "Proposem"
+
+msgid "What to do, how long it takes and what it costs, in writing."
+msgstr "Què cal fer, quant es triga i quant costa, per escrit."
+
+msgid "You decide"
+msgstr "Tu decideixes"
+
+msgid "No pressure. If the answer is no, the proposal still stays with you."
+msgstr "Sense pressió. Si la resposta és no, la proposta et queda igualment."
+
+msgid "Where are we?"
+msgstr "On som?"
+
+msgid "In Barcelona, and on screen wherever you are."
+msgstr "A Barcelona, i en pantalla siguis on siguis."
+
+msgid "Quality"
+msgstr "Qualitat"
+
+msgid "Strategy"
+msgstr "Estratègia"
+
+msgid "Govern"
+msgstr "Governar"
+
+msgid "Integrate"
+msgstr "Integrar"
+
+msgid "Store"
+msgstr "Desar"
+
+msgid "Show"
+msgstr "Mostrar"
+
+msgid "Server"
+msgstr "Servidor"
+
+msgid "Database"
+msgstr "Base de dades"
+
+msgid "Interface"
+msgstr "Interfície"
+
+msgid "Your site"
+msgstr "El teu web"
+
+msgid "At a glance"
+msgstr "D'un cop d'ull"
+
+msgid "Where"
+msgstr "On"
+
+msgid "Tools"
+msgstr "Eines"
+
+msgid "Data and AI specialist. Since 2016, turning complex data into things people understand and use."
+msgstr "Especialista en dades i IA. Des del 2016 converteix dades complexes en coses que la gent entén i fa servir."
+
+msgid "Write to Jessica"
+msgstr "Escriu a la Jessica"
+
+msgid "The question comes first."
+msgstr "Primer va la pregunta."
+
+msgid "“Who will open this report, and for which decision?” If there is no answer, there is no report either."
+msgstr "«Qui obrirà aquest informe i per a quina decisió?» Si no hi ha resposta, tampoc hi ha informe."
+
+msgid "Data governance and quality"
+msgstr "Governança i qualitat de dades"
+
+msgid "Master data and integration"
+msgstr "Dades mestres i integració"
+
+msgid "Management dashboards"
+msgstr "Quadres de comandament"
+
+msgid "Team training and change"
+msgstr "Formació d'equips i canvi"
+
+msgid "Integration"
+msgstr "Integració"
+
+msgid "Reporting"
+msgstr "Informes"
+
+msgid "Platform"
+msgstr "Plataforma"
+
+msgid "Code"
+msgstr "Codi"
+
+msgid "See the data projects"
+msgstr "Veure els projectes de dades"
+
+msgid "Apr 2025 – Present"
+msgstr "Abr 2025 – Avui"
+
+msgid "Healthcare"
+msgstr "Sanitat"
+
+msgid "Data modelling"
+msgstr "Modelatge de dades"
+
+msgid "Web developer and founder of G-Fenix. A road that leads from sport science, the tatami and hotel lobbies to code."
+msgstr "Desenvolupador web i fundador de G-Fenix. Un camí que va de les ciències de l'esport, el tatami i els hotels al codi."
+
+msgid "Write to Cengizhan"
+msgstr "Escriu a en Cengizhan"
+
+msgid "No shortcuts."
+msgstr "Sense dreceres."
+
+msgid "What holds in training holds in code: if the foundation is not solid, nothing goes on top of it."
+msgstr "El que val a l'entrenament val al codi: si la base no és sòlida, no s'hi construeix a sobre."
+
+msgid "Web applications with Python and Django"
+msgstr "Aplicacions web amb Python i Django"
+
+msgid "Databases that stay in order"
+msgstr "Bases de dades sempre en ordre"
+
+msgid "Interface, animation and mobile"
+msgstr "Interfície, animació i mòbil"
+
+msgid "Chatbots and automation"
+msgstr "Chatbots i automatització"
+
+msgid "Way of working"
+msgstr "Manera de treballar"
+
+msgid "See the work"
+msgstr "Veure els treballs"
+
+msgid "Jan 2025 – Present"
+msgstr "Gen 2025 – Avui"
+
+msgid "Hello G-Fenix,"
+msgstr "Hola, G-Fenix:"
+
+msgid "We have three branches and cannot see the sales in one place. Can you fix that?"
+msgstr "Tenim tres botigues i no veiem les vendes en un sol lloc. Ho podeu arreglar?"
+
+msgid "In Barcelona it is now"
+msgstr "A Barcelona són les"
+
+msgid "We are at work right now."
+msgstr "Ara mateix estem treballant."
+
+msgid "We are closed right now. We will read your message on the next working day."
+msgstr "Ara estem tancats. Llegirem el teu missatge el proper dia laborable."
+
+msgid "Please fill in this field."
+msgstr "Si us plau, omple aquest camp."
+
+msgid "Please check the email address."
+msgstr "Revisa l'adreça de correu."
+
+msgid "Please accept the privacy policy to continue."
+msgstr "Accepta la política de privadesa per continuar."
+
 msgid "(1 square = {n} days)"
 msgstr "(1 quadre = {n} dies)"
 
@@ -9929,6 +10139,9 @@ msgstr "{n} dies que podries recuperar"
 
 msgid "{n} working days a year"
 msgstr "{n} dies laborables l'any"
+
+msgid "Bachelor's Degree — Faculty of Sport Sciences"
+msgstr "Grau, Facultat de Ciències de l'Esport"
 
 msgid "Scope"
 msgstr "Abast"
