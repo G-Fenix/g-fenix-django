@@ -1042,10 +1042,9 @@ window.addEventListener('load', function() {
   let frame = 0;
   function tintNav() {
     if (frame++ % 4 || nav.classList.contains('is-hidden')) return;
-    const mega = !!nav.querySelector('.gf-mega-panel.is-open'), y = nav.offsetHeight / 2;
-    nav.classList.toggle('mega-open', mega);
-    nav.classList.toggle('on-light', !mega && window.gfLightAt(W / 2, y));
-    const hits = navItems.map(e => { const r = e.getBoundingClientRect(); return !mega && r.width > 0 && window.gfLightAt(r.left + r.width / 2, y); });
+    const y = nav.offsetHeight / 2;
+    nav.classList.toggle('on-light', window.gfLightAt(W / 2, y));
+    const hits = navItems.map(e => { const r = e.getBoundingClientRect(); return r.width > 0 && window.gfLightAt(r.left + r.width / 2, y); });
     navItems.forEach((e, i) => e.classList.toggle('on-light', hits[i]));
   }
   (function draw() {
@@ -1081,6 +1080,7 @@ window.addEventListener('load', function() {
   if (window.matchMedia('(hover: none)').matches) return;
   const dot  = document.getElementById('gf-cursor-dot');
   const ring = document.getElementById('gf-cursor-ring');
+  let onDark = false;
   if (!dot || !ring) return;
 
   let rx = -999, ry = -999, dx = -999, dy = -999, seen = false;
@@ -1100,11 +1100,12 @@ window.addEventListener('load', function() {
     ring.style.setProperty('--r', Math.atan2(vy, vx) + 'rad');
     ring.style.setProperty('--sx', 1 + v);
     ring.style.setProperty('--sy', 1 - v * .6);
-    if (seen && window.gfLightAt) document.body.classList.toggle('gf-on-light', window.gfLightAt(dx, dy));
+    if (seen && window.gfLightAt) document.body.classList.toggle('gf-on-light', !onDark && window.gfLightAt(dx, dy));
     requestAnimationFrame(animRing);
   })();
 
   const hot = 'a,button,input,textarea,label,summary,[role="button"]';
+  document.addEventListener('mouseover', e => { onDark = !!(e.target.closest && e.target.closest('.who,.gf-mega-panel')); });
   document.addEventListener('mouseover', e => document.body.classList.toggle('gf-hovering', !!(e.target.closest && e.target.closest(hot))));
   document.addEventListener('mousedown', () => document.body.classList.add('gf-press'));
   document.addEventListener('mouseup', () => document.body.classList.remove('gf-press'));

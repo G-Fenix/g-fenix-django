@@ -100,7 +100,7 @@ if ($('#cuForm')) {
 
   // Google Maps only loads after cookie consent (see the cookie banner in layout.html)
   const box = $('#cuMapConsent'), fr = $('.map iframe'), load = () => { if (!fr.dataset.src) return; fr.src = fr.dataset.src; fr.removeAttribute('data-src'); fr.hidden = false; box.remove(); };
-  if (window.gfConsent.get() === 'accepted') load(); document.addEventListener('gf:consent', e => { if (e.detail === 'accepted') load(); }); $('#cuMapLoad').onclick = () => window.gfConsent.accept();
+  $('#cuMapLoad').onclick = () => window.gfConsent.accept(); document.addEventListener('gf:consent', e => { if (e.detail === 'accepted') load(); }); if (window.gfConsent.get() === 'accepted') load();
 }
 
 /* ---------- gallery videos: loaded and played only while on screen ---------- */
@@ -119,7 +119,7 @@ $$('.mini-globe').forEach(cv => {
 $$('.tune').forEach(t => { const s = $('.tp', t); $$('button', t).forEach(b => b.onclick = () => { const v = b.getAttribute('aria-pressed') !== 'true'; b.setAttribute('aria-pressed', v); s.classList.toggle(b.dataset.u, v); }); });
 
 /* ---------- entrances ---------- */
-$$('.bento>*,.lk>*,.qt>*').forEach(e => e.addEventListener('pointermove', v => { const r = e.getBoundingClientRect(); e.style.setProperty('--x', v.clientX - r.left + 'px'); e.style.setProperty('--y', v.clientY - r.top + 'px'); }));
+$$('.bento>*,.lk>*,.qt>*,.who').forEach(e => e.addEventListener('pointermove', v => { const r = e.getBoundingClientRect(); e.style.setProperty('--x', v.clientX - r.left + 'px'); e.style.setProperty('--y', v.clientY - r.top + 'px'); }));
 if (!still) {
   $$('.cut').forEach(c => gsap.from($$('img', c), { y: 110, ease: 'none', scrollTrigger: { trigger: c.closest('section'), start: 'top bottom', end: 'top top', scrub: true } }));
   $$('.hd h2').forEach(h => gsap.from(h, { backgroundPosition: '100% 0', y: 50, opacity: 0, duration: .9, ease: 'power3.out', scrollTrigger: { trigger: h, start: 'top 88%' } }));

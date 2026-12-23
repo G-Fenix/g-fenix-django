@@ -88,7 +88,6 @@ img { max-width: 100%; display: block; }
   -webkit-backdrop-filter: blur(18px) saturate(1.7);
 }
 .gf-navbar.is-scrolled.on-light { background: rgba(255,255,255,.38); }
-.gf-navbar.mega-open { background: rgba(8,10,15,.96); }
 .gf-navbar.is-hidden { transform: translateY(-100%); }
 
 .gf-nav-inner {
@@ -385,7 +384,7 @@ img { max-width: 100%; display: block; }
 /* Ã¢â€â‚¬Ã¢â€â‚¬ Overlay Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬ */
 .gf-overlay {
   position: fixed;
-  inset: 0;
+  inset: var(--nav-h) 0 0; /* the bar itself keeps its colour while a menu is open */
   z-index: 700;
   background: rgba(0,0,0,.5);
   backdrop-filter: blur(2px);

@@ -31,10 +31,14 @@ H.web = K => {
 /* ---------- chatbot: one night of messages, 23:40 to 08:00 ---------- */
 H.night = K => {
   const Q = [['23:41', _('Do you have a table for 4 tomorrow?'), _('Yes: 19:30 or 21:00. Which one shall I hold?')], ['00:15', _('Where is my parcel?'), _('On its way. It will be with you tomorrow afternoon.')], ['02:30', lang === 'en' ? '¿Habláis español?' : 'Do you speak English?', lang === 'en' ? 'Claro. ¿En qué puedo ayudarte?' : 'Of course. How can I help?'], ['05:05', _('How do I return something?'), _('I have sent the label to your email. Just stick it on the box.')], ['06:50', _('Is there a discount for bulk orders?'), _('The team should answer that one. I have noted your number and they will call you.')]];
-  let sky = ''; for (let i = 0, x = 0; x < 1500; i++) { const w = 60 + rnd(i) * 90, h = 70 + rnd(i + 50) * 190; sky += `<rect x="${x}" y="${300 - h}" width="${w}" height="${h}" fill="#070917"/>`; for (let a = x + 12; a < x + w - 14; a += 20) for (let b = 300 - h + 14; b < 286; b += 24) sky += `<rect class="wi" x="${a}" y="${b}" width="9" height="12"/>`; x += w + 4; }
+  let sky = ''; for (let i = 0, x = 0; x < 1500; i++) { const w = 60 + rnd(i) * 90, h = 70 + rnd(i + 50) * 190; sky += `<g class="bg1"><rect x="${x}" y="${300 - h}" width="${w}" height="${h}" fill="#070917"/>`; for (let a = x + 12; a < x + w - 14; a += 20) for (let b = 300 - h + 14; b < 286; b += 24) sky += `<rect class="wi" x="${a}" y="${b}" width="9" height="12"/>`; sky += '</g>'; x += w + 4; }
   K.art.innerHTML = `<div class="dawn"></div><div class="stars"></div><div class="sun"></div><svg class="city" viewBox="0 0 1500 300" preserveAspectRatio="xMidYMax slice">${sky}</svg><div class="clk">23:40</div><div class="msgs">${Q.map(([h, q, a]) => `<div class="pr"><small>${h}</small><p>${q}</p><p class="a">${a}</p></div>`).join('')}</div>`;
-  const W = $$('.wi', K.art).map((e, i) => [e, rnd(i + 7), rnd(i + 91)]), P = $$('.pr', K.art), clk = $('.clk', K.art), dawn = $('.dawn', K.art), sun = $('.sun', K.art), st = $('.stars', K.art); let lw = -1;
-  return { tick(t, p) {
+  const W = $$('.wi', K.art).map((e, i) => [e, rnd(i + 7), rnd(i + 91)]), P = $$('.pr', K.art), clk = $('.clk', K.art), dawn = $('.dawn', K.art), sun = $('.sun', K.art), st = $('.stars', K.art), city = $('.city', K.art), G = $$('.bg1', K.art), caps = $$('.c', K.root); let lw = -1;
+  return { size() {
+    // houses behind the caption stay lower than its last line
+    G.forEach(g => g.removeAttribute('transform')); if (K.mob()) return; const v = K.v.getBoundingClientRect(), k = city.getScreenCTM().a, end = Math.max(...caps.map(c => c.offsetLeft + c.offsetWidth)) + 20, low = Math.max(...caps.map(c => c.offsetTop + c.offsetHeight / 2)) + 26;
+    G.forEach(g => { const r = g.getBoundingClientRect(), d = low - (r.top - v.top); if (r.left - v.left < end && d > 0) g.setAttribute('transform', `translate(0 ${d / k})`); });
+  }, tick(t, p) {
     const min = (23 * 60 + 40 + Math.round(p * 500)) % 1440; clk.textContent = String(min / 60 | 0).padStart(2, '0') + ':' + String(min % 60).padStart(2, '0');
     const n = Math.max(K.still ? 2 : Math.min(2, (t - .6) / 1.7), .4 + p * 5.2); P.forEach((e, i) => { e.classList.toggle('q', n > i); e.classList.toggle('r', n > i + .45); });
     dawn.style.opacity = ss(.35, 1, p); st.style.opacity = 1 - ss(.4, .9, p); sun.style.transform = `translateY(${mix(60, 0, ss(.6, 1, p))}vh)`;
@@ -102,10 +106,12 @@ H.wall = K => {
 
 /* ---------- use cases: a departures board ---------- */
 H.board = K => {
-  const A = ' \'’AÀÂBCÇDEÉÈFGĞHIİÍÏJKLMNÑOÖÓÒPQRSŞTUÜÚVWXYZ0123456789-,?·&', mob = K.mob(), N = mob ? 17 : 36, up = s => s.toLocaleUpperCase(lang);
+  const mob = K.mob(), up = s => s.toLocaleUpperCase(lang);
   const F = [[[_('Retail'), _('Stock is off')], [_('Factory'), _('Stops not logged')], [_('Logistics'), _('KPIs come late')], [_('Clinic'), _('Reports by hand')], [_('Finance'), _('Closing drags on')]], [[_('HR'), _('Loose files')], [_('Hotel'), _('Tills don’t talk')], [_('Agency'), _('Margin unknown')], [_('E-shop'), _('Who drives sales')], [_('Services'), _('Three totals')]], [[_('First'), _('Urgent reports')], [_('Then'), _('One data model')], [_('Later'), _('Forecasting')], ['', ''], ['', _('No more guessing')]]];
-  const fit = r => mob ? up(r[1]).slice(0, N).padEnd(N) : (up(r[0]).padEnd(13) + up(r[1])).slice(0, N).padEnd(N), T3 = F.map(f => f.map(fit));
-  K.art.innerHTML = `<div class="bdh">${mob ? '' : `<span>${_('Sector')}</span>`}<span>${_('Problem')}</span></div>${T3[0].map(() => `<div class="fr" style="--n:${N}">${'<i> </i>'.repeat(N)}</div>`).join('')}`;
+  const G = Math.max(13, ...F.flat().map(r => up(r[0]).length + 1)); // width of the first column
+  const N = Math.max(mob ? 17 : 36, (mob ? 0 : G) + Math.max(...F.flat().map(r => r[1].length)));
+  const fit = r => mob ? up(r[1]).slice(0, N).padEnd(N) : (up(r[0]).padEnd(G) + up(r[1])).slice(0, N).padEnd(N), T3 = F.map(f => f.map(fit)), A = [...new Set(' ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789-,?' + T3.flat().join(''))];
+  K.art.innerHTML = `<div class="bdh"${mob ? '' : ` style="grid-template-columns:${G}fr ${N - G}fr"`}>${mob ? '' : `<span>${_('Sector')}</span>`}<span>${_('Problem')}</span></div>${T3[0].map(() => `<div class="fr" style="--n:${N}">${'<i> </i>'.repeat(N)}</div>`).join('')}`;
   const C = $$('.fr', K.art).map(r => [...r.children].map(e => ({ e, a: 0, n: 0 }))), hd = $('.bdh', K.art); let cur = -1, acc = 0, lt = 0;
   return { tick(t, p) {
     const w = p > .46 ? 2 : Math.floor(Math.max(0, t) / 7) % 2; if (w !== cur) { cur = w; C.forEach((r, y) => r.forEach((c, x) => { c.g = Math.max(0, A.indexOf(T3[w][y][x])); c.n = K.still ? 1 : 3 + (rnd(x * 7 + y * 31 + w) * 7 | 0) + (x * .35 | 0) + y; })); const s = $$('span', hd); if (s[1]) { s[0].textContent = w === 2 ? _('When') : _('Sector'); s[1].textContent = w === 2 ? _('What happens') : _('Problem'); } }
@@ -268,16 +274,19 @@ H.letter = K => {
 };
 
 /* ---------- shared runner ---------- */
+// Phones: where each drawing ends (share of the screen height). When a caption needs more room, the drawing shrinks to end above it.
+const LOW = { web: .575, cells: .55, sketch: .5, duo: .56, panel: .56, qr: .5, rings: .49, graph: .54, orbit: .54, letter: .56 };
 export default async function hx(root, still) {
   const v = $('.v', root), art = $('.art', root), caps = $$('.c', root), n = caps.length, K = { root, v, art, still, gsap, mx: 0, my: 0, steps: n, mob: () => innerWidth < 900 };
   await Promise.race([Promise.all(['800 60px Syne', '500 20px "DM Sans"', '700 30px Caveat', '400 15px "JetBrains Mono"'].map(f => document.fonts.load(f, 'ağşñç'))), new Promise(r => setTimeout(r, 2500))]);
-  const fx = await (H[root.dataset.h] || window.FXGL.scenes[root.dataset.h])(K); let tp = 0, p = 0, t0 = null, lw = 0, lh = 0;
-  const size = () => { const w = v.clientWidth, h = v.clientHeight; if (w === lw && (w < 900 || h === lh)) return; lw = w; lh = h; fx.size?.(w, h); }; size(); addEventListener('resize', size);
+  const fx = await (H[root.dataset.h] || window.FXGL.scenes[root.dataset.h])(K); let tp = 0, p = 0, t0 = null, lw = 0, lh = 0, room = [], z = 1; const low = LOW[root.dataset.h]; art.style.transformOrigin = '50% 74px';
+  const size = () => { const w = v.clientWidth, h = v.clientHeight; if (w === lw && (w < 900 || h === lh)) return; lw = w; lh = h; fx.size?.(w, h); room = caps.map(c => low && w < 900 ? cl((c.offsetTop - 84) / (h * low - 74), .5, 1) : 1); }; size(); addEventListener('resize', size);
   addEventListener('pointermove', e => { if (e.pointerType !== 'touch') { K.mx = e.clientX / innerWidth - .5; K.my = e.clientY / innerHeight - .5; } });
   ScrollTrigger.create({ trigger: root, start: 'top top', end: 'bottom bottom', onUpdate: s => { tp = s.progress; }, onRefresh: s => { tp = s.progress; } });
   gsap.ticker.add(t => {
     const r = root.getBoundingClientRect(); if (r.bottom < 0 || r.top > innerHeight) return; t0 ??= t; p += (tp - p) * (still ? 1 : .14); if (Math.abs(tp - p) < 1e-4) p = tp;
-    const f = Math.min(.09, .3 / n); caps.forEach((c, i) => { const a = i ? ss(i / n, i / n + f, p) : 1, b = i < n - 1 ? 1 - ss((i + 1) / n - f, (i + 1) / n - .01, p) : 1; c.style.opacity = a * b; c.style.visibility = a * b < .01 ? 'hidden' : 'visible'; c.style.setProperty('--dy', (1 - a) * 46 - (1 - b) * 46 + 'px'); });
+    const f = Math.min(.09, .3 / n); let sum = 0, fits = 0; caps.forEach((c, i) => { const a = i ? ss(i / n, i / n + f, p) : 1, b = i < n - 1 ? 1 - ss((i + 1) / n - f, (i + 1) / n - .01, p) : 1; sum += a * b; fits += a * b * room[i]; c.style.opacity = a * b; c.style.visibility = a * b < .01 ? 'hidden' : 'visible'; c.style.setProperty('--dy', (1 - a) * 46 - (1 - b) * 46 + 'px'); });
+    if (low) { if (sum > .1) z += (fits / sum - z) * (still || t === t0 ? 1 : .12); art.style.transform = z > .998 ? '' : `scale(${z})`; }
     fx.tick(still ? 60 : t - t0, p);
   });
 }

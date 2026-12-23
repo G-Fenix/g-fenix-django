@@ -302,11 +302,11 @@ input[type=range]::-moz-range-thumb { width:22px;height:22px;border-radius:50%;b
 .sk text { font-family:Caveat;font-weight:700;stroke:none;fill:var(--k) }
 .sk text.ac { fill:#fff;stroke:none }
 [data-h=line] { --hb:#e6ebf5 }
-[data-h=line] .c { left:50%;top:13vh;width:min(86vw,1080px);text-align:center;transform:translate(-50%,var(--dy,0px)) }
+[data-h=line] .c { left:50%;top:max(11vh,92px);width:min(88vw,1240px);text-align:center;transform:translate(-50%,var(--dy,0px)) }
 [data-h=line] .c>p { margin-inline:auto }
 [data-h=line] .c .btns { justify-content:center;margin-top:20px }
-[data-h=line] h1 { font-size:clamp(32px,3.9vw,68px) }
-[data-h=line] .c>p { margin-top:16px;max-width:42em }
+[data-h=line] h1 { font-size:clamp(32px,min(3.5vw,6.4svh),64px) }
+[data-h=line] .c>p { margin-top:14px;max-width:46em }
 [data-h=line] .c ul { display:flex;justify-content:center;flex-wrap:wrap;gap:6px 34px }
 [data-h=line] .c li { border:0;padding-block:6px }
 [data-h=line] .c li:before { top:16px }

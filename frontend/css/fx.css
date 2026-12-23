@@ -19,7 +19,19 @@ body { background:none;overflow-x:clip }
   & figure { margin:0 }
   & small { font-size:15px }
   & a:hover { color:inherit }
-  & a.who:hover { color:#fff }
+  & a.who, & a.who:hover { color:#fff }
+  & .who { isolation:isolate;transition:transform .5s cubic-bezier(.2,1.5,.4,1),box-shadow .4s }
+  & .who:before, & .who:after { content:"";position:absolute;inset:0;border-radius:inherit;opacity:0;transition:opacity .35s;pointer-events:none }
+  & .who:before { z-index:-1;background:radial-gradient(circle,rgba(255,255,255,.5) 1.3px,transparent 1.6px) 0 0/15px 15px,linear-gradient(120deg,rgba(173,255,47,.4),rgba(34,211,238,.4),rgba(169,139,255,.5));-webkit-mask-image:radial-gradient(190px circle at var(--x,80%) var(--y,20%),#000,transparent);mask-image:radial-gradient(190px circle at var(--x,80%) var(--y,20%),#000,transparent) }
+  & .who:after { padding:3px;background:linear-gradient(100deg,var(--lime),var(--teal),var(--violet),var(--lime)) 0 0/300% 100%;-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;animation:whoRing 3s linear infinite }
+  & .who b { width:fit-content;color:transparent;background:linear-gradient(90deg,#fff 0 40%,var(--lime) 60%,var(--teal) 80%,#c9b8ff 100%) 0 0/250% 100%;-webkit-background-clip:text;background-clip:text;transition:background-position .6s,letter-spacing .4s }
+  & .who u:after { content:"\2192";display:inline-block;margin-left:8px;opacity:0;transform:translateX(-10px);transition:.35s }
+  & .who:is(:hover,:focus-visible) { transform:translateY(-8px) rotate(-1.2deg) scale(1.04);box-shadow:0 30px 50px -20px rgba(10,12,16,.65) }
+  & .who:is(:hover,:focus-visible):before, & .who:is(:hover,:focus-visible):after { opacity:1 }
+  & .who:is(:hover,:focus-visible) b { background-position:100% 0;letter-spacing:.02em }
+  & .who:is(:hover,:focus-visible) u:after { opacity:1;transform:none }
+  & .team .cut img { transition:scale .7s cubic-bezier(.2,.8,.3,1);transform-origin:50% 100% }
+  & .half:has(.who:hover) .cut img { scale:1.035 }
   & .b { white-space:nowrap }
   & .b.k:hover, & .b.k { color:#fff }
   & .b:not(.o,.k) { color:var(--k) }
@@ -472,6 +484,7 @@ body { background:none;overflow-x:clip }
   & [data-h=letter] .art { perspective:1600px;overflow:hidden }
   & .env { position:absolute;right:7vw;top:36vh;width:min(42vw,600px);aspect-ratio:600/380;transform-style:preserve-3d }
   & .env>* { position:absolute }
+  & .env>:not(.lt) { pointer-events:none }
   & .bk { inset:0;background:#79bd0c;border-radius:24px }
   & .lt { left:5%;right:5%;top:9%;height:86%;background:#fff;border-radius:12px;padding:26px 30px;z-index:2;box-shadow:0 10px 30px rgba(10,12,16,.2) }
   & .lt label { font:700 32px Caveat;display:block }
@@ -768,6 +781,9 @@ body { background:none;overflow-x:clip }
     & .val>* { padding:26px 24px;grid-template-columns:minmax(0,1fr);gap:16px }
     & .val i { width:62px;height:62px;border-radius:19px;font-size:25px }
 
+    & .hx .c .btns { gap:8px }
+    & .hx .c .btns .b { padding:0 17px;font-size:15px;min-height:48px }
+
     /* profile pages */
     & [data-h=graph] .pt { height:38svh }
     & [data-h=orbit] .pt { height:41svh }
@@ -776,7 +792,7 @@ body { background:none;overflow-x:clip }
     & [data-h=graph] .c, & [data-h=orbit] .c, & [data-h=graph] .c+.c { width:auto;left:20px;right:20px }
     & [data-h=graph] .v:after { content:"";position:absolute;inset:53% 0 0;background:#0c0f18;z-index:1 }
     & .nd2 { font-size:13px;padding:6px 11px }
-    & .gl2 { font-size:14px }
+    & .gl2 { font-size:12px }
     & .tk { border-radius:26% }
     & .tk b { font-size:9px }
     & .flr { border-radius:10px }
@@ -802,4 +818,5 @@ body { background:none;overflow-x:clip }
 @keyframes orbt { from { transform:rotate(calc(var(--n)*60deg)) translateX(104px) rotate(calc(var(--n)*-60deg)) } to { transform:rotate(calc(var(--n)*60deg + 360deg)) translateX(104px) rotate(calc(var(--n)*-60deg - 360deg)) } }
 
 @keyframes gfPin { 50% { transform:translateY(-10px) } }
+@keyframes whoRing { to { background-position:300% 0 } }
 @keyframes orb { from { stroke-dashoffset:0 } to { stroke-dashoffset:-200 } }
