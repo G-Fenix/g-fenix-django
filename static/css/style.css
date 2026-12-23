@@ -759,10 +759,9 @@ body.gf-nav-open { overflow: hidden !important; }
 
 .gf-footer-grid {
   display: grid;
-  grid-template-columns: 2fr 1fr 1fr 1fr;
+  grid-template-columns: 1.7fr 1.1fr .8fr .9fr 1.3fr;
   gap: 40px;
   padding-bottom: 48px;
-  border-bottom: 1px solid var(--border);
 }
 
 .gf-footer-brand p {
@@ -806,7 +805,7 @@ body.gf-nav-open { overflow: hidden !important; }
   color: var(--text-muted);
   margin-bottom: 14px;
 }
-.gf-footer-col ul { list-style: none; display: flex; flex-direction: column; gap: 8px; }
+.gf-footer-col ul { list-style: none; padding: 0; display: flex; flex-direction: column; gap: 8px; }
 .gf-footer-col ul a {
   font-size: .85rem;
   color: var(--text-secondary);
@@ -814,6 +813,42 @@ body.gf-nav-open { overflow: hidden !important; }
   display: inline-block;
 }
 .gf-footer-col ul a:hover { color: var(--accent); }
+
+/* Contact column: icon + text rows */
+.gf-footer-contact ul { gap: 12px; }
+.gf-footer-contact ul a,
+.gf-footer-contact ul div {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: .85rem;
+  line-height: 1.5;
+  color: var(--text-secondary);
+}
+.gf-footer-contact ul i {
+  flex: 0 0 16px;
+  line-height: inherit;
+  text-align: center;
+  color: var(--accent);
+}
+
+/* Giant faded wordmark: the gradient fades the letters into the background */
+.gf-footer-wordmark {
+  font-family: 'Syne', sans-serif;
+  font-weight: 800;
+  font-size: min(14.5vw, 13.5rem);
+  line-height: .85;
+  letter-spacing: -.04em;
+  text-align: center;
+  white-space: nowrap;
+  color: transparent;
+  background: linear-gradient(180deg, rgba(173,255,47,.42) 12%, rgba(173,255,47,0) 88%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  border-bottom: 1px solid var(--border);
+  user-select: none;
+  pointer-events: none;
+}
 
 /* Ã¢â€â‚¬Ã¢â€â‚¬ Bottom Bar Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬ */
 .gf-footer-bottom {
@@ -844,6 +879,8 @@ body.gf-nav-open { overflow: hidden !important; }
 @media (max-width: 1100px) {
   .gf-mega-featured { width: 220px; padding: 20px; }
   .gf-fcta-form { width: 360px; }
+  .gf-footer-grid { grid-template-columns: repeat(4, 1fr); }
+  .gf-footer-brand { grid-column: 1 / -1; }
 }
 
 @media (max-width: 991px) {
@@ -4021,6 +4058,12 @@ body.gf-hovering #gf-cursor-ring { width: 44px; height: 44px; border-color: rgba
 /* Newsletter: required + optional consent checkboxes */
 .gf-fcta-consents { display: flex; flex-direction: column; gap: 6px; flex: 1; min-width: 0; }
 .gf-fcta-consent--optional { white-space: normal; align-items: flex-start; }
+/* Narrow form: button goes below the consents instead of covering them */
+@media (max-width: 1100px) {
+  .gf-fcta-bottom { flex-direction: column; align-items: stretch; }
+  .gf-fcta-consents, .gf-fcta-bottom .gf-nl-success { flex: none; }
+  .gf-fcta-btn { width: 100%; justify-content: center; }
+}
 
 /* Cookie consent banner */
 .gf-cookie {
