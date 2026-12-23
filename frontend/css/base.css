@@ -234,6 +234,8 @@ input[type=range]::-moz-range-thumb { width:22px;height:22px;border-radius:50%;b
 .hx .c { position:absolute;z-index:5;left:var(--g);top:50%;width:min(41vw,640px);transform:translateY(calc(-50% + var(--dy,0px))) }
 .hx h1 { font-size:clamp(32px,min(4.4vw,7svh),78px) }
 .hx .c h2 { font-size:clamp(38px,5.2vw,92px) }
+/* later captions stay hidden until the scene runs, so they never overlap the first one */
+.hx .c+.c { visibility:hidden }
 .hx .c>p { margin-top:22px;font-size:20px;max-width:32em;color:var(--hs,var(--soft)) }
 .hx .c .btns { margin-top:30px }
 .hx .c ul { margin-top:18px }

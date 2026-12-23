@@ -277,7 +277,7 @@ export default async function hx(root, still) {
   ScrollTrigger.create({ trigger: root, start: 'top top', end: 'bottom bottom', onUpdate: s => { tp = s.progress; }, onRefresh: s => { tp = s.progress; } });
   gsap.ticker.add(t => {
     const r = root.getBoundingClientRect(); if (r.bottom < 0 || r.top > innerHeight) return; t0 ??= t; p += (tp - p) * (still ? 1 : .14); if (Math.abs(tp - p) < 1e-4) p = tp;
-    const f = Math.min(.09, .3 / n); caps.forEach((c, i) => { const a = i ? ss(i / n, i / n + f, p) : 1, b = i < n - 1 ? 1 - ss((i + 1) / n - f, (i + 1) / n - .01, p) : 1; c.style.opacity = a * b; c.style.visibility = a * b < .01 ? 'hidden' : ''; c.style.setProperty('--dy', (1 - a) * 46 - (1 - b) * 46 + 'px'); });
+    const f = Math.min(.09, .3 / n); caps.forEach((c, i) => { const a = i ? ss(i / n, i / n + f, p) : 1, b = i < n - 1 ? 1 - ss((i + 1) / n - f, (i + 1) / n - .01, p) : 1; c.style.opacity = a * b; c.style.visibility = a * b < .01 ? 'hidden' : 'visible'; c.style.setProperty('--dy', (1 - a) * 46 - (1 - b) * 46 + 'px'); });
     fx.tick(still ? 60 : t - t0, p);
   });
 }
