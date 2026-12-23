@@ -732,7 +732,7 @@ AOS.init({ once: false, duration: 800, offset: 60, easing: 'ease-out-quart' });
 
 /* Input */
 #gf-chat-input-row { display:flex; align-items:center; gap:8px; padding:10px 12px; border-top:1px solid rgba(255,255,255,.06); background:rgba(0,0,0,.2); }
-#gf-chat-input { flex:1; background:rgba(255,255,255,.04); border:1px solid rgba(255,255,255,.09); border-radius:8px; padding:8px 11px; color:#e2e8f0; font-size:.81rem; outline:none; transition:border-color .2s; }
+#gf-chat-input { flex:1; min-width:0; background:rgba(255,255,255,.04); border:1px solid rgba(255,255,255,.09); border-radius:8px; padding:8px 11px; color:#e2e8f0; font-size:.81rem; outline:none; transition:border-color .2s; }
 #gf-chat-input:focus { border-color:rgba(173,255,47,.3); }
 #gf-chat-input::placeholder { color:#3a4255; }
 #gf-chat-send { width:32px; height:32px; border-radius:8px; background:rgba(173,255,47,.08); border:1px solid rgba(173,255,47,.2); color:var(--accent); cursor:pointer; display:flex; align-items:center; justify-content:center; font-size:.78rem; transition:background .2s, border-color .2s; flex-shrink:0; }
@@ -747,6 +747,8 @@ AOS.init({ once: false, duration: 800, offset: 60, easing: 'ease-out-quart' });
   .gf-bot { width:58px; margin-left:-29px; bottom:5px; }
   #gf-chat-panel { width:calc(100vw - 2rem); max-width:340px; max-height:55svh; }
 }
+/* iOS zooms the page into any field under 16px */
+@media(max-width:767px), (pointer:coarse){ #gf-chat-input { font-size:16px; } }
 @media(prefers-reduced-motion:reduce){ .gf-fab, .gf-fab::before, .gf-fab * { animation:none !important; } }
 </style>
 
@@ -783,7 +785,8 @@ AOS.init({ once: false, duration: 800, offset: 60, easing: 'ease-out-quart' });
   function toggleChat(open){
     widget.classList.toggle('gf-chat-open', open);
     panel.setAttribute('aria-hidden', String(!open));
-    if(open){ input.focus(); scrollMsgs(); }
+    /* on touch screens the keyboard waits until the visitor taps the field */
+    if(open){ if(!matchMedia('(pointer:coarse)').matches) input.focus(); scrollMsgs(); }
     if(!open){ widget.style.bottom = ''; }
   }
 

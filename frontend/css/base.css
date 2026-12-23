@@ -448,7 +448,8 @@ input[type=range]::-moz-range-thumb { width:22px;height:22px;border-radius:50%;b
 .bo{left:20px;right:20px;width:auto;top:104px;height:40svh;border-radius:20px}
 .pc{border-radius:11px}
 .p1, .p2, .p4{padding-inline:13px}
-.p1{font-size:14px}
+.p1{font-size:13px;gap:8px}
+.p1 b{font-size:14px;white-space:nowrap}
 .p2 small{font-size:13px}
 .p3{padding:11px;gap:5px}
 .p4 u{height:8px}
