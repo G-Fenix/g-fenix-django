@@ -8568,3 +8568,1412 @@ msgstr "Ubicació de G-Fenix"
 msgid "Message sent successfully!"
 msgstr "Missatge enviat correctament!"
 
+msgid "A black belt and a data architect walk into a studio"
+msgstr "Un cinturó negre i una arquitecta de dades entren en un estudi"
+
+msgid "Meet Jessica"
+msgstr "Coneix la Jessica"
+
+msgid "Meet Cengizhan"
+msgstr "Coneix en Cengizhan"
+
+msgid "We are a data, AI and web studio of two people in Barcelona. We listen first, build what you need and explain it in plain language, because you are the one who owns it."
+msgstr "Som un estudi de dades, IA i web de dues persones a Barcelona. Primer escoltem, construïm el que necessites i ho expliquem amb paraules senzilles, perquè és teu."
+
+msgid "Knowledge."
+msgstr "Saber."
+
+msgid "We know both sides of the job: the data behind a business and the screen in front of it."
+msgstr "Coneixem els dos costats de la feina: les dades que hi ha darrere d'un negoci i la pantalla que té al davant."
+
+msgid "Data, AI and web in the same studio"
+msgstr "Dades, IA i web al mateix estudi"
+
+msgid "Every decision explained without jargon"
+msgstr "Cada decisió, explicada sense tecnicismes"
+
+msgid "When we finish, you know how your system works"
+msgstr "Quan acabem, saps com funciona el teu sistema"
+
+msgid "Experience."
+msgstr "Experiència."
+
+msgid "Jessica has worked with data since 2016. Cengizhan designs, writes and ships what you see on screen."
+msgstr "La Jessica treballa amb dades des del 2016. En Cengizhan dissenya, programa i publica tot el que veus a la pantalla."
+
+msgid "13 data projects in different sectors"
+msgstr "13 projectes de dades en diferents sectors"
+
+msgid "Online stores, stock panels and QR menus already live"
+msgstr "Botigues en línia, panells d'estoc i menús QR ja publicats"
+
+msgid "The problem you have today is probably one we have already met"
+msgstr "El problema que tens avui probablement ja l'hem vist abans"
+
+msgid "On time."
+msgstr "Puntualitat."
+
+msgid "We set the date together, and then we keep it."
+msgstr "Fixem la data plegats i després la complim."
+
+msgid "A written plan before the work starts"
+msgstr "Un pla per escrit abans de començar"
+
+msgid "At every step you see something that works"
+msgstr "A cada pas veus alguna cosa que ja funciona"
+
+msgid "If something changes, you hear it from us first"
+msgstr "Si alguna cosa canvia, te n'assabentes primer per nosaltres"
+
+msgid "Result."
+msgstr "Resultat."
+
+msgid "A good presentation is not a result. Something your team opens every day is."
+msgstr "Una bona presentació no és un resultat. Una cosa que el teu equip obre cada dia, sí."
+
+msgid "We write down the goal on the first day"
+msgstr "Escrivim l'objectiu des del primer dia"
+
+msgid "Training and documents come with the work"
+msgstr "La formació i la documentació van incloses"
+
+msgid "The code and the data are yours"
+msgstr "El codi i les dades són teus"
+
+msgid "We don't start from zero. We rebuild what you already have, only better."
+msgstr "No comencem de zero. Reconstruïm el que ja tens, però millor."
+
+msgid "From a company site to an online store, we design it, build it and put it live. You run it from your own panel, in as many languages as your customers speak."
+msgstr "D'un web corporatiu a una botiga en línia: el dissenyem, el construïm i el publiquem. Tu el gestiones des del teu propi panell, en tots els idiomes que parlin els teus clients."
+
+msgid "Company sites, stores, panels"
+msgstr "Webs corporatius, botigues, panells"
+
+msgid "Designed on the phone first"
+msgstr "Dissenyat primer per al mòbil"
+
+msgid "Explore web development"
+msgstr "Veure desenvolupament web"
+
+msgid "Hello!"
+msgstr "Hola!"
+
+msgid "Guests point their phone at the table and your menu opens in their language. When a price changes you update it yourself, nothing goes back to the printer."
+msgstr "El client apunta el mòbil a la taula i la teva carta s'obre en el seu idioma. Si canvia un preu l'actualitzes tu, sense tornar a la impremta."
+
+msgid "For restaurants, bars and hotels"
+msgstr "Per a restaurants, bars i hotels"
+
+msgid "Photos, allergens and prices in one place"
+msgstr "Fotos, al·lèrgens i preus en un mateix lloc"
+
+msgid "Explore QR menus"
+msgstr "Veure menús QR"
+
+msgid "Your customer writes, the assistant answers: it books, replies to common questions and passes the serious ones to you. When it does not know something, it asks a person."
+msgstr "El teu client escriu i l'assistent respon: reserva, contesta les preguntes habituals i et passa les importants. Si no sap una cosa, pregunta a una persona."
+
+msgid "On your site, WhatsApp, Instagram and Telegram"
+msgstr "Al teu web, WhatsApp, Instagram i Telegram"
+
+msgid "Also at night and on holidays"
+msgstr "També de nit i en festius"
+
+msgid "Explore chatbots"
+msgstr "Veure chatbots"
+
+msgid "Are you open on Sunday?"
+msgstr "Obriu diumenge?"
+
+msgid "Yes, from 10:00 to 16:00. Shall I book a table?"
+msgstr "Sí, de 10:00 a 16:00. Et reservo taula?"
+
+msgid "Table booked"
+msgstr "Taula reservada"
+
+msgid "Sales say one number, accounting says another. We find out why, bring your sources together and leave you with reports that everybody trusts and opens."
+msgstr "Vendes diu una xifra i comptabilitat en diu una altra. Esbrinem per què, unim les teves fonts i et deixem informes en què tothom confia i que tothom obre."
+
+msgid "One definition for every number"
+msgstr "Una sola definició per a cada xifra"
+
+msgid "Power BI, Qlik or what you already have"
+msgstr "Power BI, Qlik o el que ja tinguis"
+
+msgid "Explore data consultancy"
+msgstr "Veure consultoria de dades"
+
+msgid "Sales, all channels"
+msgstr "Vendes, tots els canals"
+
+msgid "Same number for everyone"
+msgstr "La mateixa xifra per a tothom"
+
+msgid "We teach your team to read a chart, question a number and use AI without fear. We work on the files they open every day, not on generic slides."
+msgstr "Ensenyem el teu equip a llegir un gràfic, qüestionar una xifra i fer servir la IA sense por. Treballem amb els fitxers que obren cada dia, no amb diapositives genèriques."
+
+msgid "For people who are not technical"
+msgstr "Per a persones que no són tècniques"
+
+msgid "On-site or remote, in English or Spanish"
+msgstr "Presencial o en remot, en anglès o castellà"
+
+msgid "Explore training"
+msgstr "Veure formació"
+
+msgid "Read the chart"
+msgstr "Llegeix el gràfic"
+
+msgid "Ask the right question"
+msgstr "Fes la pregunta correcta"
+
+msgid "Let AI do the draft"
+msgstr "Deixa l'esborrany a la IA"
+
+msgid "Now I get it!"
+msgstr "Ara ho entenc!"
+
+msgid "If somebody copies the same data from one tool to another every week, a machine should do it. We connect your tools, and AI only comes in where it really helps."
+msgstr "Si algú copia cada setmana les mateixes dades d'una eina a una altra, ho hauria de fer una màquina. Connectem les teves eines i la IA entra només on ajuda de veritat."
+
+msgid "Invoices, reports, reminders"
+msgstr "Factures, informes, recordatoris"
+
+msgid "It stops and asks you when in doubt"
+msgstr "Si dubta, s'atura i et pregunta"
+
+msgid "Explore automation"
+msgstr "Veure automatització"
+
+msgid "0 clicks"
+msgstr "0 clics"
+
+msgid "What does manual work cost you in a year?"
+msgstr "Quant et costa l'any la feina manual?"
+
+msgid "Copying reports, typing in invoices, writing the same email again. Put in your own numbers."
+msgstr "Copiar informes, introduir factures, escriure un altre cop el mateix correu. Posa-hi els teus números."
+
+msgid "People doing this work"
+msgstr "Persones que fan aquesta feina"
+
+msgid "Hours a week per person"
+msgstr "Hores a la setmana per persona"
+
+msgid "Cost per hour"
+msgstr "Cost per hora"
+
+msgid "Part that can be automated"
+msgstr "Part que es pot automatitzar"
+
+msgid "Cost per year"
+msgstr "Cost a l'any"
+
+msgid "See how we automate it"
+msgstr "Mira com ho automatitzem"
+
+msgid "Based on 46 working weeks a year and 8 hours a day. The starting values are only an example."
+msgstr "Calculat amb 46 setmanes laborables l'any i 8 hores al dia. Els valors inicials són només un exemple."
+
+msgid "Company site"
+msgstr "Web corporatiu"
+
+msgid "A site that speaks for you"
+msgstr "Un web que parla per tu"
+
+msgid "Who you are, what you do and why people should call you, clear in the first screen. Visitors read it in their own language, and every language has its own address in search engines."
+msgstr "Qui ets, què fas i per què t'han de trucar, clar des de la primera pantalla. Cada visitant llegeix en el seu idioma i cada idioma té la seva pròpia adreça als cercadors."
+
+msgid "Online store"
+msgstr "Botiga en línia"
+
+msgid "From the window to the checkout"
+msgstr "De l'aparador al pagament"
+
+msgid "A Shopify store or one built from scratch with Django. Products, filters, cart and payment work as one, and you see where a customer gives up."
+msgstr "Una botiga a Shopify o feta a mida amb Django. Productes, filtres, cistella i pagament funcionen com un tot, i veus en quin punt abandona un client."
+
+msgid "3D cinematic"
+msgstr "3D cinematogràfic"
+
+msgid "3D cinematic sites"
+msgstr "Webs 3D cinematogràfics"
+
+msgid "The visitor scrolls and your product comes alive."
+msgstr "El visitant es desplaça i el teu producte cobra vida."
+
+msgid "It starts whole."
+msgstr "Comença sencer."
+
+msgid "A single product on the screen. No crowd, no menu, just the thing you sell."
+msgstr "Un sol producte a la pantalla. Sense soroll ni menús, només el que vens."
+
+msgid "Then it opens up."
+msgstr "Després s'obre."
+
+msgid "With every scroll a part comes out, so people understand what is inside and what they are paying for."
+msgstr "Amb cada desplaçament surt una peça, i s'entén què hi ha a dins i per què es paga."
+
+msgid "And it comes back together."
+msgstr "I es torna a unir."
+
+msgid "The film ends where you want: on the order button, the form or the next chapter."
+msgstr "La pel·lícula acaba on vulguis: al botó de compra, al formulari o al capítol següent."
+
+msgid "A computer comes apart and goes back together as you scroll"
+msgstr "Un ordinador es desmunta i es torna a muntar mentre et desplaces"
+
+msgid "What is in the warehouse, on one screen"
+msgstr "Què hi ha al magatzem, en una pantalla"
+
+msgid "What came in, what went out and what is running low, on the same panel. Your team works from the browser, and each person sees only what they need."
+msgstr "Què ha entrat, què ha sortit i què s'està acabant, al mateix panell. El teu equip treballa des del navegador i cada persona veu només el que necessita."
+
+msgid "SaaS and company software"
+msgstr "SaaS i programari d'empresa"
+
+msgid "Your own software, in the browser"
+msgstr "El teu propi programari, al navegador"
+
+msgid "Subscriptions, teams, permissions, invoices, reports. If the ready-made package does not fit how you work, we build the one that does, in more than one language if you need it."
+msgstr "Subscripcions, equips, permisos, factures, informes. Si el paquet estàndard no encaixa amb la teva manera de treballar, creem el que sí que hi encaixa, i en diversos idiomes si cal."
+
+msgid "Members, roles and permissions"
+msgstr "Membres, rols i permisos"
+
+msgid "Payments and invoices"
+msgstr "Pagaments i factures"
+
+msgid "Connected to the tools you already use"
+msgstr "Connectat a les eines que ja fas servir"
+
+msgid "Overview"
+msgstr "Resum"
+
+msgid "Members"
+msgstr "Membres"
+
+msgid "Active members"
+msgstr "Membres actius"
+
+msgid "This month"
+msgstr "Aquest mes"
+
+msgid "Teams"
+msgstr "Equips"
+
+msgid "Admin"
+msgstr "Admin"
+
+msgid "Editor"
+msgstr "Editor"
+
+msgid "Websites that carry your business"
+msgstr "Webs que fan avançar el teu negoci"
+
+msgid "From a company site to a stock app, from a multilingual platform to a store. We plan, design and build; you run it from the panel."
+msgstr "D'un web corporatiu a una app d'estoc, d'una plataforma multilingüe a una botiga. Nosaltres planifiquem, dissenyem i construïm; tu el gestiones des del panell."
+
+msgid "On the phone first."
+msgstr "Primer, al mòbil."
+
+msgid "We start the design on the small screen. Whatever does not fit there was not needed anyway."
+msgstr "Comencem el disseny per la pantalla petita. El que no hi cap, no calia."
+
+msgid "Tested on phone, tablet and computer"
+msgstr "Provat en mòbil, tauleta i ordinador"
+
+msgid "Compressed images, light pages"
+msgstr "Imatges comprimides, pàgines lleugeres"
+
+msgid "Works with a keyboard and a screen reader too"
+msgstr "També funciona amb teclat i lector de pantalla"
+
+msgid "Solid behind the scenes."
+msgstr "Sòlid per dins."
+
+msgid "The part nobody sees is as much a part of the job as the part everybody sees."
+msgstr "La part que ningú no veu és tan important com la que veu tothom."
+
+msgid "Django and PostgreSQL: well known and easy to maintain"
+msgstr "Django i PostgreSQL: coneguts i fàcils de mantenir"
+
+msgid "Clean addresses, hreflang and a site map for search engines"
+msgstr "Adreces netes, hreflang i mapa del lloc per als cercadors"
+
+msgid "Scan, choose, order."
+msgstr "Escaneja, tria, demana."
+
+msgid "QR menus for restaurants, hotels and bars. The guest points the phone at the table and your menu opens in their language. When a price changes, nothing goes back to the printer."
+msgstr "Menús QR per a restaurants, hotels i bars. El client apunta el mòbil a la taula i la teva carta s'obre en el seu idioma. Si canvia un preu, no cal tornar a la impremta."
+
+msgid "Try the menu"
+msgstr "Prova el menú"
+
+msgid "No app needed."
+msgstr "Sense aplicació."
+
+msgid "Nothing to download, no account, no waiting. The camera is enough."
+msgstr "Sense descàrregues, sense registres, sense esperes. N'hi ha prou amb la càmera."
+
+msgid "Photo, description and price on the same screen"
+msgstr "Foto, descripció i preu a la mateixa pantalla"
+
+msgid "The language follows the phone and changes with one tap"
+msgstr "L'idioma es detecta del mòbil i es canvia amb un toc"
+
+msgid "Allergens and diet notes on every dish"
+msgstr "Al·lèrgens i dieta a cada plat"
+
+msgid "Change the price, watch the phone"
+msgstr "Canvia el preu i mira el mòbil"
+
+msgid "Your panel is on one side, the guest's phone on the other. Raise a price or mark a dish as sold out."
+msgstr "A un costat el teu panell, a l'altre el mòbil del client. Apuja un preu o marca un plat com a esgotat."
+
+msgid "Kitchen"
+msgstr "Cuina"
+
+msgid "Bar"
+msgstr "Bar"
+
+msgid "Sample menu and prices."
+msgstr "Menú i preus d'exemple."
+
+msgid "Vegetarian only"
+msgstr "Només vegetarià"
+
+msgid "Did your number change? Correct it once, and people who scanned the card before see the new one too. CV, portfolio, app link or booking page, all in one code."
+msgstr "Ha canviat el teu número? Corregeix-lo una vegada i qui ja va escanejar la targeta també veurà el nou. CV, portafoli, enllaç a la teva app o pàgina de reserves, tot en un codi."
+
+msgid "One tap"
+msgstr "Un toc"
+
+msgid "Site, map, social media"
+msgstr "Web, mapa, xarxes socials"
+
+msgid "Open the card"
+msgstr "Obrir la targeta"
+
+msgid "On the table in four steps"
+msgstr "A la taula en quatre passos"
+
+msgid "Your customer asked. The answer is ready."
+msgstr "El teu client ha preguntat. La resposta està a punt."
+
+msgid "We build assistants that book appointments, answer questions and pass the serious requests to you. They work on your site, WhatsApp, Instagram and Telegram."
+msgstr "Creem assistents que reserven cites, responen preguntes i et passen les consultes importants. Funcionen al teu web, WhatsApp, Instagram i Telegram."
+
+msgid "Try it live"
+msgstr "Prova-ho en directe"
+
+msgid "While you sleep."
+msgstr "Mentre dorms."
+
+msgid "The message comes at 23:40. If it waits until morning, the customer writes to somebody else."
+msgstr "El missatge arriba a les 23:40. Si espera fins al matí, el client escriu a un altre."
+
+msgid "An immediate reply to common questions"
+msgstr "Resposta immediata a les preguntes habituals"
+
+msgid "Number and request saved, your list ready in the morning"
+msgstr "Número i consulta desats, la teva llista a punt al matí"
+
+msgid "It does not make things up, it hands over to you"
+msgstr "No s'inventa res, t'ho passa a tu"
+
+msgid "Pick a scenario and watch"
+msgstr "Tria un cas i mira"
+
+msgid "We write the bot around the way you work. See how the same bot does three different jobs."
+msgstr "Escrivim el bot segons la teva manera de treballar. Mira com el mateix bot fa tres feines diferents."
+
+msgid "Asking about an order"
+msgstr "Pregunta per una comanda"
+
+msgid "“Where is my parcel?”"
+msgstr "“On és el meu paquet?”"
+
+msgid "Asking for a quote"
+msgstr "Demana un pressupost"
+
+msgid "“I need a new website.”"
+msgstr "“Necessito un web nou.”"
+
+msgid "Writing at night"
+msgstr "Escriu de nit"
+
+msgid "“Is anybody there?”"
+msgstr "“Que hi ha algú?”"
+
+msgid "Sample conversations."
+msgstr "Converses d'exemple."
+
+msgid "online"
+msgstr "en línia"
+
+msgid "Is this still available?"
+msgstr "Encara està disponible?"
+
+msgid "Yes! Shall I put one aside for you?"
+msgstr "Sí! Te'n reservo un?"
+
+msgid "Here is this week's report."
+msgstr "Aquí tens l'informe d'aquesta setmana."
+
+msgid "The team only takes the hard questions"
+msgstr "L'equip només atén les preguntes difícils"
+
+msgid "🔥 Perfect fit! I am passing this to the team. What's your email?"
+msgstr "🔥 Encaixa perfecte! Ho passo a l'equip. Quin és el teu correu?"
+
+msgid "Is anybody there?"
+msgstr "Que hi ha algú?"
+
+msgid "Got it! Leave your number and I will add it to the morning list 📞"
+msgstr "Fet! Deixa'm el teu número i l'afegeixo a la llista del matí 📞"
+
+msgid "✅ Saved! The team will see it first thing. Sleep well! 😴"
+msgstr "✅ Desat! L'equip ho veurà a primera hora. Que descansis! 😴"
+
+msgid "We map what you already have, agree on one source of truth and turn it into reports people actually use. No jargon, and nothing you have gets thrown away."
+msgstr "Fem un mapa del que ja tens, acordem una única font fiable i la convertim en informes que la gent fa servir de veritat. Sense tecnicismes i sense llençar res del que tens."
+
+msgid "See the example"
+msgstr "Veure l'exemple"
+
+msgid "Which number is right?"
+msgstr "Quina xifra és la correcta?"
+
+msgid "Most businesses do not have a data problem. They have this problem:"
+msgstr "La majoria de les empreses no té un problema de dades. Té aquest problema:"
+
+msgid "“My table says something else.”"
+msgstr "“A la meva taula surt una altra cosa.”"
+
+msgid "“The report will be ready on Friday.”"
+msgstr "“L'informe estarà divendres.”"
+
+msgid "“There is a dashboard, but nobody opens it.”"
+msgstr "“Hi ha un panell, però ningú no l'obre.”"
+
+msgid "One source."
+msgstr "Una sola font."
+
+msgid "We start from your questions, not from a new platform."
+msgstr "Comencem per les teves preguntes, no per una plataforma nova."
+
+msgid "Sources, owners and gaps written down"
+msgstr "Fonts, responsables i buits per escrit"
+
+msgid "The report refreshes itself"
+msgstr "L'informe s'actualitza sol"
+
+msgid "Sales team"
+msgstr "Equip de vendes"
+
+msgid "Returns (5,200 €) and cancellations (3,300 €) not deducted"
+msgstr "Sense descomptar devolucions (5.200 €) ni cancel·lacions (3.300 €)"
+
+msgid "Accounting"
+msgstr "Comptabilitat"
+
+msgid "Returns and cancellations deducted, shipping left out"
+msgstr "Devolucions i cancel·lacions descomptades, sense enviaments"
+
+msgid "Store panel"
+msgstr "Panell de la botiga"
+
+msgid "Shipping fees (4,750 €) counted as sales"
+msgstr "Despeses d'enviament (4.750 €) comptades com a vendes"
+
+msgid "Three reports, three totals. Why?"
+msgstr "Tres informes, tres totals. Per què?"
+
+msgid "Same month, same company. Press the button and see where the difference comes from."
+msgstr "El mateix mes, la mateixa empresa. Prem el botó i mira d'on surt la diferència."
+
+msgid "One definition: returns and cancellations deducted, shipping left out"
+msgstr "Una sola definició: devolucions i cancel·lacions descomptades, sense enviaments"
+
+msgid "Sample figures."
+msgstr "Xifres d'exemple."
+
+msgid "If one of these sounds like you, we should talk."
+msgstr "Si alguna cosa d'això et sona, hem de parlar."
+
+msgid "From the mess you have to decisions you trust, in four steps"
+msgstr "Del caos a decisions en què confies, en quatre passos"
+
+msgid "The hard part is rarely the technology. It is that nobody explains it clearly. We teach your team to read data and use AI with confidence, on their own work."
+msgstr "El difícil gairebé mai és la tecnologia, sinó que ningú no l'explica amb claredat. Ensenyem el teu equip a llegir dades i a fer servir la IA amb confiança, amb la seva pròpia feina."
+
+msgid "With your own data."
+msgstr "Amb les teves pròpies dades."
+
+msgid "People forget a textbook example. They do not forget the file they open on Monday."
+msgstr "Un exemple de llibre s'oblida. El fitxer que obren dilluns, no."
+
+msgid "First we learn your team's level and tools"
+msgstr "Primer coneixem el nivell i les eines de l'equip"
+
+msgid "The exercises come from your own tables"
+msgstr "Els exercicis surten de les teves pròpies taules"
+
+msgid "They do it themselves, we do not just talk"
+msgstr "Ho fan ells, nosaltres no només parlem"
+
+msgid "Build your session"
+msgstr "Munta la teva sessió"
+
+msgid "What should it be about?"
+msgstr "Sobre quin tema?"
+
+msgid "How much time do you have?"
+msgstr "Quant de temps tens?"
+
+msgid "90 minutes"
+msgstr "90 minuts"
+
+msgid "Half a day"
+msgstr "Mig dia"
+
+msgid "A full day"
+msgstr "Un dia sencer"
+
+msgid "Where?"
+msgstr "On?"
+
+msgid "On-site"
+msgstr "Presencial"
+
+msgid "For teams who feel left behind by their own tools"
+msgstr "Per a equips que se senten superats per les seves pròpies eines"
+
+msgid "Training that sticks, because it is built on your work"
+msgstr "Formació que es queda, perquè parteix de la teva feina"
+
+msgid "What people ask before booking"
+msgstr "El que ens pregunten abans de reservar"
+
+msgid "Training makes everything else work"
+msgstr "Amb formació, tota la resta funciona"
+
+msgid "If your team copies data between tools every week, a machine should do it. We find those steps, connect your tools and add AI only where it genuinely helps."
+msgstr "Si el teu equip copia dades entre eines cada setmana, ho hauria de fer una màquina. Trobem aquests passos, connectem les teves eines i afegim IA només on ajuda de veritat."
+
+msgid "Watch the flow"
+msgstr "Veure el flux"
+
+msgid "One trigger is enough."
+msgstr "N'hi ha prou amb un activador."
+
+msgid "An email comes in and the rest runs on its own."
+msgstr "Arriba un correu i la resta va sola."
+
+msgid "Your tools talk to each other"
+msgstr "Les teves eines es parlen entre si"
+
+msgid "How to switch it off is written down too"
+msgstr "També queda escrit com apagar-ho"
+
+msgid "The email arrives"
+msgstr "Arriba el correu"
+
+msgid "The supplier sends the invoice as usual. Nobody has to open it."
+msgstr "El proveïdor envia la factura com sempre. Ningú no l'ha d'obrir."
+
+msgid "The document is read"
+msgstr "Es llegeix el document"
+
+msgid "Supplier, date and total are picked out of the page."
+msgstr "S'extreuen de la pàgina el proveïdor, la data i el total."
+
+msgid "AI finds out what it is"
+msgstr "La IA esbrina què és"
+
+msgid "An order, a contract or an expense? If it is not sure, it asks a person."
+msgstr "Una comanda, un contracte o una despesa? Si no n'està segura, pregunta a una persona."
+
+msgid "It goes to the right desk"
+msgstr "Va a la taula correcta"
+
+msgid "An expense invoice belongs to accounting, so that is where it goes."
+msgstr "Una factura de despesa és cosa de comptabilitat, així que va allà."
+
+msgid "The record is written"
+msgstr "Es desa el registre"
+
+msgid "A new line appears in the table, without typing and without typos."
+msgstr "Apareix una línia nova a la taula, sense teclejar i sense errades."
+
+msgid "The team is told"
+msgstr "S'avisa l'equip"
+
+msgid "One short message, and everybody goes on with their real work."
+msgstr "Un missatge curt i cadascú continua amb la seva feina de veritat."
+
+msgid "When an invoice arrives"
+msgstr "Quan arriba una factura"
+
+msgid "For teams losing hours to work a machine could do"
+msgstr "Per a equips que perden hores en el que podria fer una màquina"
+
+msgid "Less busywork, more done, and no black boxes"
+msgstr "Menys feina repetitiva, més resultats i sense caixes negres"
+
+msgid "What do we automate, and what do we leave alone?"
+msgstr "Què automatitzem i què deixem com està?"
+
+msgid "Not everything should be automatic. We tell you from the start what is not worth it."
+msgstr "No tot ha de ser automàtic. Et diem des del principi el que no compensa."
+
+msgid "Leave it to people"
+msgstr "Millor en mans de persones"
+
+msgid "Difficult talks with customers"
+msgstr "Converses difícils amb clients"
+
+msgid "Jobs done twice a year"
+msgstr "Feines que es fan dues vegades l'any"
+
+msgid "Rules that change every time"
+msgstr "Regles que canvien cada vegada"
+
+msgid "Approvals that need someone responsible"
+msgstr "Aprovacions que exigeixen un responsable"
+
+msgid "A good candidate"
+msgstr "Bon candidat"
+
+msgid "Done the same way every week"
+msgstr "Es fa igual cada setmana"
+
+msgid "Many items, few decisions"
+msgstr "Moltes unitats, poques decisions"
+
+msgid "A typo costs real money"
+msgstr "Una errada surt cara"
+
+msgid "Two programs that do not talk"
+msgstr "Dos programes que no es parlen"
+
+msgid "We automate what pays off, not what is in fashion"
+msgstr "Automatitzem el que compensa, no el que està de moda"
+
+msgid "Straight answers on AI and automation"
+msgstr "Respostes clares sobre IA i automatització"
+
+msgid "Automation works better on a clean foundation"
+msgstr "L'automatització funciona millor sobre una base neta"
+
+msgid "Work we built and put live"
+msgstr "Feines que hem creat i publicat"
+
+msgid "From a store to a stock panel, from a community site to a QR menu. Six projects are live, and thirteen data projects stand behind us."
+msgstr "D'una botiga a un panell d'estoc, d'un web comunitari a un menú QR. Sis projectes publicats i tretze projectes de dades al darrere."
+
+msgid "See the projects"
+msgstr "Veure els projectes"
+
+msgid "Data experience"
+msgstr "Experiència en dades"
+
+msgid "All of it is live."
+msgstr "Tot està publicat."
+
+msgid "Not drafts or slides: things people use."
+msgstr "No són esborranys ni diapositives: són coses que la gent fa servir."
+
+msgid "We do not name clients without permission"
+msgstr "No anomenem clients sense permís"
+
+msgid "Names are hidden in the screenshots"
+msgstr "Els noms estan ocults a les captures"
+
+msgid "We can show them live when we talk"
+msgstr "Podem ensenyar-los en directe quan parlem"
+
+msgid "Built on"
+msgstr "Base"
+
+msgid "A store that works from window to checkout"
+msgstr "Una botiga que funciona de l'aparador al pagament"
+
+msgid "QR menu"
+msgstr "Menú QR"
+
+msgid "The menu that opens from the table"
+msgstr "La carta que s'obre des de la taula"
+
+msgid "Stock panel"
+msgstr "Panell d'estoc"
+
+msgid "Web app"
+msgstr "Aplicació web"
+
+msgid "And three more"
+msgstr "I tres més"
+
+msgid "13 data projects, from 2016 to today"
+msgstr "13 projectes de dades, del 2016 a avui"
+
+msgid "The studio is young, the experience behind it is not. Every bar is a real project Jessica worked on."
+msgstr "L'estudi és jove, l'experiència que hi ha al darrere no. Cada barra és un projecte real en què va treballar la Jessica."
+
+msgid "Professional services"
+msgstr "Serveis professionals"
+
+msgid "Retail and e-commerce"
+msgstr "Comerç i e-commerce"
+
+msgid "Manufacturing"
+msgstr "Fabricació"
+
+msgid "Logistics and distribution"
+msgstr "Logística i distribució"
+
+msgid "Clinics and healthcare"
+msgstr "Clíniques i salut"
+
+msgid "Online marketing"
+msgstr "Màrqueting en línia"
+
+msgid "Finance and SaaS"
+msgstr "Finances i SaaS"
+
+msgid "Human resources"
+msgstr "Recursos humans"
+
+msgid "Hotels and restaurants"
+msgstr "Hotels i restaurants"
+
+msgid "Agencies"
+msgstr "Agències"
+
+msgid "The situation today"
+msgstr "La situació avui"
+
+msgid "How we solve it"
+msgstr "Com ho resolem"
+
+msgid "What you see in the first 90 days"
+msgstr "Què veus en els primers 90 dies"
+
+msgid "Next: 3 to 6 months"
+msgstr "Després: de 3 a 6 mesos"
+
+msgid "Later: 6 to 18 months"
+msgstr "Més endavant: de 6 a 18 mesos"
+
+msgid "Does this problem sound familiar?"
+msgstr "Et sona aquest problema?"
+
+msgid "Ten real problems companies meet when data piles up, and how we solve each one. Choose your sector and see what happens in the first 90 days."
+msgstr "Deu problemes reals que apareixen quan les dades s'acumulen, i com resolem cadascun. Tria el teu sector i mira què passa en els primers 90 dies."
+
+msgid "Find your case"
+msgstr "Troba el teu cas"
+
+msgid "Ask us"
+msgstr "Pregunta'ns"
+
+msgid "Quick wins first."
+msgstr "Primer, resultats ràpids."
+
+msgid "You see something useful before the big project. First the three most urgent reports, then one data model, and the forecasts last."
+msgstr "Veus alguna cosa útil abans del gran projecte. Primer els tres informes més urgents, després un model de dades únic i, al final, les previsions."
+
+msgid "Building smarter digital experiences, together."
+msgstr "Experiències digitals més intel·ligents, plegats."
+
+msgid "There are two of us. The person who sells you the project is the person who does it. While one questions the numbers, the other builds the screen."
+msgstr "Som dos. Qui et ven el projecte és qui el fa. Mentre una qüestiona els números, l'altre construeix la pantalla."
+
+msgid "You have the last word."
+msgstr "Tu tens l'última paraula."
+
+msgid "We explain every step in plain language. We do not hand over anything you do not understand, and nothing goes live until you approve it."
+msgstr "Expliquem cada pas amb paraules senzilles. No lliurem res que no entenguis i res no es publica fins que ho aproves."
+
+msgid "Who does what?"
+msgstr "Qui fa què?"
+
+msgid "We are both involved in most projects."
+msgstr "En la majoria dels projectes hi participem tots dos."
+
+msgid "The data side: Jessica"
+msgstr "El costat de les dades: Jessica"
+
+msgid "Mapping, governance, reports, training. She asks the questions in the first meeting."
+msgstr "Mapes de dades, governança, informes, formació. És qui fa les preguntes a la primera reunió."
+
+msgid "The web side: Cengizhan"
+msgstr "El costat web: Cengizhan"
+
+msgid "Sites, apps, chatbots, automation. The one who puts it live at night."
+msgstr "Webs, aplicacions, chatbots, automatització. És qui ho publica de nit."
+
+msgid "What we share"
+msgstr "El que compartim"
+
+msgid "What one builds, the other tests. If one of us does not understand it, you never receive it."
+msgstr "El que un construeix, l'altre ho prova. Si un dels dos no ho entén, no t'arriba."
+
+msgid "Technology that works for people"
+msgstr "Tecnologia que treballa per a les persones"
+
+msgid "If technology does not make work easier, it is just more work. We are here to build what helps, not what looks impressive."
+msgstr "Si la tecnologia no facilita la feina, és només més feina. Som aquí per crear el que ajuda, no el que impressiona."
+
+msgid "Meet the team"
+msgstr "Coneix l'equip"
+
+msgid "Most make you choose."
+msgstr "La majoria et fa triar."
+
+msgid "We stand right in the middle."
+msgstr "Nosaltres som just al mig."
+
+msgid "From Barcelona, in every language"
+msgstr "Des de Barcelona, en tots els idiomes"
+
+msgid "We want a future where AI is within reach of small businesses too, and where it is honest and easy to explain. We get there one product at a time."
+msgstr "Volem un futur en què la IA també sigui a l'abast dels petits negocis, sigui honesta i fàcil d'explicar. Hi anem producte a producte."
+
+msgid "People decide."
+msgstr "Decideixen les persones."
+
+msgid "AI helps, it does not replace judgement."
+msgstr "La IA ajuda, no substitueix el criteri."
+
+msgid "Tools that can explain why they said something"
+msgstr "Eines que expliquen per què diuen el que diuen"
+
+msgid "The final approval always belongs to a person"
+msgstr "L'aprovació final sempre és d'una persona"
+
+msgid "Your data with your permission, and only as much as needed"
+msgstr "Les teves dades amb el teu permís, i només les necessàries"
+
+msgid "Where did we come from?"
+msgstr "D'on venim?"
+
+msgid "The studio was founded in 2025. The story started earlier."
+msgstr "L'estudi va néixer el 2025. La història va començar abans."
+
+msgid "Jessica enters the world of data as a business intelligence consultant."
+msgstr "La Jessica entra al món de les dades com a consultora d'intel·ligència de negoci."
+
+msgid "She builds a data department from zero in a multinational company."
+msgstr "Crea des de zero un departament de dades en una multinacional."
+
+msgid "G-Fenix is founded in Barcelona. In March we are at MWC."
+msgstr "Neix G-Fenix a Barcelona. Al març som al MWC."
+
+msgid "Today"
+msgstr "Avui"
+
+msgid "Websites, menus, chatbots and data projects, in four languages."
+msgstr "Webs, menús, chatbots i projectes de dades, en quatre idiomes."
+
+msgid "Your order is on its way"
+msgstr "La teva comanda està en camí"
+
+msgid "It arrives on Friday."
+msgstr "Arriba divendres."
+
+msgid "The estimated delivery window is subject to carrier availability."
+msgstr "La franja estimada de lliurament depèn de la disponibilitat del transportista."
+
+msgid "Bigger text"
+msgstr "Text gran"
+
+msgid "Contrast"
+msgstr "Contrast"
+
+msgid "Simpler"
+msgstr "Més simple"
+
+msgid "Where are we going?"
+msgstr "Cap on anem?"
+
+msgid "What we saw, what we read"
+msgstr "El que vam veure, el que llegim"
+
+msgid "Notes from MWC Barcelona and the sources our team really reads."
+msgstr "Notes del MWC Barcelona i les fonts que el nostre equip llegeix de veritat."
+
+msgid "MWC notes"
+msgstr "Notes del MWC"
+
+msgid "What did we see inside?"
+msgstr "Què vam veure a dins?"
+
+msgid "Humanoid robots, stands with AI and a very big crowd. Our notes and videos are below."
+msgstr "Robots humanoides, estands amb IA i moltíssima gent. Les nostres notes i vídeos són més avall."
+
+msgid "In March we were at the Mobile World Congress in Barcelona, the largest mobile technology fair in the world. We looked closely at AI products, 5G, smart city systems and digital health applications."
+msgstr "Al març vam ser al Mobile World Congress de Barcelona, la fira de tecnologia mòbil més gran del món. Vam veure de prop productes amb IA, 5G, sistemes per a ciutats intel·ligents i aplicacions de salut digital."
+
+msgid "Our entry badge"
+msgstr "La nostra acreditació"
+
+msgid "(1 square = {n} days)"
+msgstr "(1 quadre = {n} dies)"
+
+msgid "250 g, root vegetables"
+msgstr "250 g, verdures"
+
+msgid "AI for non-technical people"
+msgstr "IA per a persones no tècniques"
+
+msgid "Accessibility"
+msgstr "Accessibilitat"
+
+msgid "All browsers"
+msgstr "Tots els navegadors"
+
+msgid "Approve"
+msgstr "Aprovar"
+
+msgid "Approved"
+msgstr "Aprovat"
+
+msgid "Asking the right question"
+msgstr "Fer la pregunta correcta"
+
+msgid "Audience"
+msgstr "Públic"
+
+msgid "Bagel"
+msgstr "Bagel"
+
+msgid "Branch sales"
+msgstr "Vendes per botiga"
+
+msgid "Budget"
+msgstr "Pressupost"
+
+msgid "Building your first dashboard from scratch"
+msgstr "Crear el teu primer panell des de zero"
+
+msgid "Burrata and rocket"
+msgstr "Burrata i ruca"
+
+msgid "Checking the output"
+msgstr "Revisar el resultat"
+
+msgid "Client panel"
+msgstr "Panell del client"
+
+msgid "Clinic"
+msgstr "Clínica"
+
+msgid "Closing drags on"
+msgstr "Tancament etern"
+
+msgid "Cold"
+msgstr "Fred"
+
+msgid "Content"
+msgstr "Contingut"
+
+msgid "Contract"
+msgstr "Contracte"
+
+msgid "Croissant"
+msgstr "Croissant"
+
+msgid "Data literacy basics"
+msgstr "Bases de l'alfabetització en dades"
+
+msgid "Date"
+msgstr "Data"
+
+msgid "Details"
+msgstr "Detalls"
+
+msgid "Do you have a table for 4 tomorrow?"
+msgstr "Teniu taula per a 4 demà?"
+
+msgid "Does this match accounting?"
+msgstr "Quadra amb comptabilitat?"
+
+msgid "E-shop"
+msgstr "E-commerce"
+
+msgid "Egg, guanciale"
+msgstr "Ou, guanciale"
+
+msgid "English or Spanish"
+msgstr "Anglès o castellà"
+
+msgid "Expense"
+msgstr "Despesa"
+
+msgid "Expense invoice"
+msgstr "Factura de despesa"
+
+msgid "Factory"
+msgstr "Fàbrica"
+
+msgid "February"
+msgstr "Febrer"
+
+msgid "Finance"
+msgstr "Finances"
+
+msgid "First"
+msgstr "Primer"
+
+msgid "Five common mistakes"
+msgstr "Cinc errors freqüents"
+
+msgid "Forecasting"
+msgstr "Previsió"
+
+msgid "Format"
+msgstr "Format"
+
+msgid "Forms"
+msgstr "Formularis"
+
+msgid "Full day, 6 hours"
+msgstr "Dia complet, 6 hores"
+
+msgid "Goal"
+msgstr "Objectiu"
+
+msgid "Grilled tenderloin"
+msgstr "Filet a la brasa"
+
+msgid "HR"
+msgstr "RRHH"
+
+msgid "Half day, 3–4 hours"
+msgstr "Mig dia, 3–4 hores"
+
+msgid "Hotel"
+msgstr "Hotel"
+
+msgid "How do I return something?"
+msgstr "Com torno un producte?"
+
+msgid "I have sent the label to your email. Just stick it on the box."
+msgstr "T'he enviat l'etiqueta per correu. Només l'has d'enganxar a la caixa."
+
+msgid "INVOICE"
+msgstr "FACTURA"
+
+msgid "In stock"
+msgstr "Disponible"
+
+msgid "Invoice saved"
+msgstr "Factura desada"
+
+msgid "Is there a discount for bulk orders?"
+msgstr "Hi ha descompte per quantitat?"
+
+msgid "January"
+msgstr "Gener"
+
+msgid "KPIs come late"
+msgstr "KPI amb retard"
+
+msgid "Later"
+msgstr "Més tard"
+
+msgid "Lemon, capers"
+msgstr "Llimona, tàperes"
+
+msgid "Length"
+msgstr "Durada"
+
+msgid "Live:"
+msgstr "Publicat:"
+
+msgid "Logistics"
+msgstr "Logística"
+
+msgid "Loose files"
+msgstr "Fitxers solts"
+
+msgid "Lower the price"
+msgstr "Abaixar el preu"
+
+msgid "Make the numbers agree"
+msgstr "Fes que les xifres coincideixin"
+
+msgid "Margin unknown"
+msgstr "Marge incert"
+
+msgid "Menu"
+msgstr "Menú"
+
+msgid "No more guessing"
+msgstr "Sense suposicions"
+
+msgid "Nobody had to click anything."
+msgstr "Ningú no ha hagut de fer clic."
+
+msgid "Nova Bakery"
+msgstr "Forn Nova"
+
+msgid "Nova Flour"
+msgstr "Farines Nova"
+
+msgid "Now I get it."
+msgstr "Ara ho entenc."
+
+msgid "On its way. It will be with you tomorrow afternoon."
+msgstr "En camí. El tindràs demà a la tarda."
+
+msgid "On-site, Barcelona area"
+msgstr "Presencial, zona de Barcelona"
+
+msgid "One data model"
+msgstr "Un model de dades"
+
+msgid "Ongoing"
+msgstr "En curs"
+
+msgid "Orange, prosecco"
+msgstr "Taronja, prosecco"
+
+msgid "Order"
+msgstr "Comanda"
+
+msgid "Order now"
+msgstr "Demana ara"
+
+msgid "Our suggestion"
+msgstr "La nostra proposta"
+
+msgid "Photo"
+msgstr "Foto"
+
+msgid "Power BI and dashboards"
+msgstr "Power BI i panells"
+
+msgid "Practice with your own data"
+msgstr "Pràctica amb les teves pròpies dades"
+
+msgid "Problem"
+msgstr "Problema"
+
+msgid "Products"
+msgstr "Productes"
+
+msgid "Raise the price"
+msgstr "Apujar el preu"
+
+msgid "Reading charts and spotting traps"
+msgstr "Llegir gràfics i detectar trampes"
+
+msgid "Reading your own report together"
+msgstr "Llegir plegats el teu propi informe"
+
+msgid "Reads"
+msgstr "Llegeix"
+
+msgid "Remote, live"
+msgstr "En remot, en directe"
+
+msgid "Reports by hand"
+msgstr "Informes a mà"
+
+msgid "Sales"
+msgstr "Vendes"
+
+msgid "Sea bass fillet"
+msgstr "Filet de llobarro"
+
+msgid "Sector"
+msgstr "Sector"
+
+msgid "Sends"
+msgstr "Envia"
+
+msgid "Shallow"
+msgstr "Superficial"
+
+msgid "Sharing the dashboard with the team"
+msgstr "Compartir el panell amb l'equip"
+
+msgid "Shop"
+msgstr "Botiga"
+
+msgid "Sold out"
+msgstr "Esgotat"
+
+msgid "Sorts"
+msgstr "Classifica"
+
+msgid "Sourdough"
+msgstr "Massa mare"
+
+msgid "Start"
+msgstr "Comença"
+
+msgid "Start over"
+msgstr "Tornar a començar"
+
+msgid "Stock is off"
+msgstr "Estoc no quadra"
+
+msgid "Stops not logged"
+msgstr "Parades sense nota"
+
+msgid "Supplier"
+msgstr "Proveïdor"
+
+msgid "Table"
+msgstr "Taula"
+
+msgid "Tap a project: the problem and the solution open right below it."
+msgstr "Toca un projecte: el problema i la solució s'obren just a sota."
+
+msgid "Telling a number in one sentence"
+msgstr "Explicar una xifra en una frase"
+
+msgid "That is all."
+msgstr "Això és tot."
+
+msgid "The team should answer that one. I have noted your number and they will call you."
+msgstr "Això ho ha de respondre l'equip. He apuntat el teu número i et trucaran."
+
+msgid "Then"
+msgstr "Després"
+
+msgid "Three totals"
+msgstr "Tres totals"
+
+msgid "Tills don’t talk"
+msgstr "Caixes aïllades"
+
+msgid "Tomato, basil"
+msgstr "Tomàquet, alfàbrega"
+
+msgid "Total revenue"
+msgstr "Ingressos totals"
+
+msgid "Urgent reports"
+msgstr "Informes urgents"
+
+msgid "Vanilla"
+msgstr "Vainilla"
+
+msgid "Warm bread, every morning"
+msgstr "Pa calent cada matí"
+
+msgid "What happened here?"
+msgstr "Què va passar aquí?"
+
+msgid "What happens"
+msgstr "Què passa"
+
+msgid "What never to paste: privacy"
+msgstr "Què no enganxar mai: privacitat"
+
+msgid "When"
+msgstr "Quan"
+
+msgid "Where is my parcel?"
+msgstr "On és el meu paquet?"
+
+msgid "Who drives sales"
+msgstr "Què porta vendes"
+
+msgid "Writing prompts for your own work"
+msgstr "Escriure instruccions per a la teva pròpia feina"
+
+msgid "Yes, I checked every line."
+msgstr "Sí, he revisat cada línia."
+
+msgid "Yes, one button."
+msgstr "Sí, un sol botó."
+
+msgid "Yes: 19:30 or 21:00. Which one shall I hold?"
+msgstr "Sí: 19:30 o 21:00. Quina et guardo?"
+
+msgid "You"
+msgstr "Tu"
+
+msgid "Your own small assistant"
+msgstr "El teu propi petit assistent"
+
+msgid "answer"
+msgstr "resposta"
+
+msgid "campaign!"
+msgstr "campanya!"
+
+msgid "hours"
+msgstr "hores"
+
+msgid "returns"
+msgstr "devolucions"
+
+msgid "why did it grow?"
+msgstr "per què va créixer?"
+
+msgid "your own table"
+msgstr "la teva pròpia taula"
+
+msgid "yoursite.com"
+msgstr "elteuweb.cat"
+
+msgid "{n} days you could get back"
+msgstr "{n} dies que podries recuperar"
+
+msgid "{n} working days a year"
+msgstr "{n} dies laborables l'any"
+
+msgid "Scope"
+msgstr "Abast"
+
+msgid "AI &amp; Automation"
+msgstr "IA i Automatització"
+
+msgid "Chatbots & AI Agents"
+msgstr "Chatbots i agents d'IA"
+
+msgid "AI and process automation by G-Fenix. Smart workflows, AI agents and automated pipelines to reduce manual work and scale your business operations."
+msgstr "Automatització de processos i IA de G-Fenix. Fluxos intel·ligents, agents d'IA i processos automàtics per reduir la feina manual i fer créixer el teu negoci."
+
+msgid "AI-powered chatbots and virtual agents by G-Fenix. Automate customer support, lead capture and FAQs with smart conversational AI — multilingual and ready to deploy."
+msgstr "Chatbots i agents virtuals amb IA de G-Fenix. Automatitza l'atenció al client, la captació i les preguntes freqüents en diversos idiomes."
+
+msgid "Data Expert Consultancy by G-Fenix. Strategy, governance, BI dashboards and analytics solutions — turn your raw data into strategic decisions."
+msgstr "Consultoria de dades de G-Fenix. Estratègia, governança, panells de BI i analítica: converteix les teves dades en decisions."
+
+msgid "Data and AI training by G-Fenix. Expert-led courses on data analytics, Power BI, machine learning and AI — for teams and individuals."
+msgstr "Formació en dades i IA de G-Fenix. Analítica, Power BI, aprenentatge automàtic i IA, per a equips i particulars."
+
+msgid "G-Fenix builds modern, fast and multilingual websites. Custom web development in Django, full SEO setup and live deployment — based in Barcelona."
+msgstr "G-Fenix crea webs moderns, ràpids i multilingües. Desenvolupament a mida en Django, SEO complet i publicació, des de Barcelona."
+
+msgid "QR Menu and digital card solutions by G-Fenix. Multilingual, always up-to-date menus for restaurants and hotels — no printing, instant updates."
+msgstr "Menús QR i targetes digitals de G-Fenix. Cartes multilingües i sempre al dia per a restaurants i hotels, sense imprimir."
+
+msgid "DEV Community"
+msgstr "DEV Community"
+
+msgid "Google Cloud AI & Data Blog"
+msgstr "Google Cloud AI & Data Blog"
+
+msgid "Microsoft Azure AI Blog"
+msgstr "Microsoft Azure AI Blog"
+
+msgid "OpenAI Blog"
+msgstr "OpenAI Blog"
+
+msgid "Real Python: Learn by Doing"
+msgstr "Real Python: Learn by Doing"
+
+msgid "Telegram"
+msgstr "Telegram"
+
+msgid "Towards Data Science"
+msgstr "Towards Data Science"

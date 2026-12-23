@@ -90,7 +90,7 @@ def compile_po(po_path, mo_path):
 
     return n
 
-base = r'c:\Users\cengi\Desktop\gfenixfinal\locale'
+base = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'locale')
 for lang in ['tr', 'es', 'ca']:
     po = os.path.join(base, lang, 'LC_MESSAGES', 'django.po')
     mo = os.path.join(base, lang, 'LC_MESSAGES', 'django.mo')

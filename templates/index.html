@@ -1,240 +1,257 @@
-{% extends "layout.html" %}
+{% extends "fx/base.html" %}
 {% load static i18n %}
 {% block title %}G-Fenix | {% trans "Data · AI · Web Studio" %}{% endblock %}
 
+{% block page %}
+<section class="fly">
+<div class="stage">
+<canvas aria-hidden="true"></canvas>
+<div class="step" data-shape="logo" data-side="l">
+<h1>{% trans "Technical doesn't" %} {% trans "have to be cold." %}</h1>
+<div class="more">
+<p>{% trans "We are a data, AI and web studio of two people in Barcelona. We listen first, build what you need and explain it in plain language, because you are the one who owns it." %}</p>
+<div class="btns">
+  <a class="b" href="/contact-us">{% trans "Start a project" %}</a>
+  <a class="b o" href="#services">{% trans "See what we build" %}</a>
+</div>
+</div>
+</div>
+<div class="step" data-shape="bulb" data-side="r">
+<h2>{% trans "Knowledge." %}</h2>
+<div class="more">
+<p>{% trans "We know both sides of the job: the data behind a business and the screen in front of it." %}</p>
+<ul>
+  <li>{% trans "Data, AI and web in the same studio" %}</li>
+  <li>{% trans "Every decision explained without jargon" %}</li>
+  <li>{% trans "When we finish, you know how your system works" %}</li>
+</ul>
+</div>
+</div>
+<div class="step" data-shape="lattice" data-side="l">
+<h2>{% trans "Experience." %}</h2>
+<div class="more">
+<p>{% trans "Jessica has worked with data since 2016. Cengizhan designs, writes and ships what you see on screen." %}</p>
+<ul>
+  <li>{% trans "13 data projects in different sectors" %}</li>
+  <li>{% trans "Online stores, stock panels and QR menus already live" %}</li>
+  <li>{% trans "The problem you have today is probably one we have already met" %}</li>
+</ul>
+</div>
+</div>
+<div class="step" data-shape="clock" data-side="r">
+<h2>{% trans "On time." %}</h2>
+<div class="more">
+<p>{% trans "We set the date together, and then we keep it." %}</p>
+<ul>
+  <li>{% trans "A written plan before the work starts" %}</li>
+  <li>{% trans "At every step you see something that works" %}</li>
+  <li>{% trans "If something changes, you hear it from us first" %}</li>
+</ul>
+</div>
+</div>
+<div class="step" data-shape="bars" data-side="l">
+<h2>{% trans "Result." %}</h2>
+<div class="more">
+<p>{% trans "A good presentation is not a result. Something your team opens every day is." %}</p>
+<ul>
+  <li>{% trans "We write down the goal on the first day" %}</li>
+  <li>{% trans "Training and documents come with the work" %}</li>
+  <li>{% trans "The code and the data are yours" %}</li>
+</ul>
+</div>
+</div>
+<div class="step" data-shape="logo" data-side="c">
+<h2>{% trans "We don't start from zero. We rebuild what you already have, only better." %}</h2>
+<div class="more">
 
-{% block content %}
-
-<!-- ═══════════════════════ HERO ═══════════════════════ -->
-<section class="gf-hero2">
-  <div class="container">
-    <div class="gf-hero2-inner">
-
-      <div class="gf-hero2-eyebrow" data-aos="fade-up">
-        {% trans "DATA" %} · {% trans "AI" %} · {% trans "WEB" %}
-      </div>
-
-      <h1 class="gf-hero2-title" data-aos="fade-up" data-aos-delay="80">
-        <span class="gf-h2-white">{% trans "Technical doesn't" %}<br>{% trans "have to be cold." %}</span>
-        <span class="gf-h2-grad">{% trans "Human doesn't" %}<br>{% trans "have to be shallow." %}</span>
-      </h1>
-
-      <p class="gf-hero2-sub" data-aos="fade-up" data-aos-delay="160">
-        {% trans "We're a data, AI and web studio for businesses that want to modernize — without the jargon, the hype, or the corporate distance. Real technical depth, explained in plain language." %}
-      </p>
-
-      <div class="gf-hero2-actions" data-aos="fade-up" data-aos-delay="240">
-        <a href="/contact-us" class="gf-btn-primary">{% trans "Start a project" %} →</a>
-        <a href="/portfolio/references" class="gf-btn-outline">{% trans "See what we build" %}</a>
-      </div>
-
-      <div class="gf-stats2-bar" data-aos="fade-up" data-aos-delay="320">
-        <div class="gf-stat2">
-          <div class="gf-stat2-num">10+</div>
-          <div class="gf-stat2-lbl">{% trans "YEARS IN DATA" %}</div>
-        </div>
-        <div class="gf-stat2">
-          <div class="gf-stat2-num">100%</div>
-          <div class="gf-stat2-lbl">{% trans "DELIVERED ON TIME" %}</div>
-        </div>
-        <div class="gf-stat2">
-          <div class="gf-stat2-num">4</div>
-          <div class="gf-stat2-lbl">{% trans "LANGUAGES" %}</div>
-        </div>
-        <div class="gf-stat2">
-          <div class="gf-stat2-num">BCN</div>
-          <div class="gf-stat2-lbl">{% trans "BUILT IN BARCELONA" %}</div>
-        </div>
-      </div>
-
-    </div>
-  </div>
+</div>
+</div>
+</div>
 </section>
 
-<!-- ═══════════════════════ SVG LOGO TICKER ═══════════════════════ -->
-<div class="gf-logo-ticker">
-  <div class="strip-mask">
-    <div class="tech-track">
-      <div class="tech-item"><img src="{% static 'images/logos/Python.svg' %}" alt="Python"></div>
-      <div class="tech-item"><img src="{% static 'images/logos/Django.svg' %}" alt="Django"></div>
-      <div class="tech-item"><img src="{% static 'images/logos/azure-svgrepo-com.svg' %}" alt="Azure"></div>
-      <div class="tech-item"><img src="{% static 'images/logos/databricks-svgrepo-com.svg' %}" alt="Databricks"></div>
-      <div class="tech-item"><img src="{% static 'images/logos/PostgresSQL.svg' %}" alt="PostgreSQL"></div>
-      <div class="tech-item"><img src="{% static 'images/logos/MySQL.svg' %}" alt="MySQL"></div>
-      <div class="tech-item"><img src="{% static 'images/logos/Docker.svg' %}" alt="Docker"></div>
-      <div class="tech-item"><img src="{% static 'images/logos/GitHub.svg' %}" alt="GitHub"></div>
-      <div class="tech-item"><img src="{% static 'images/logos/JavaScript.svg' %}" alt="JavaScript"></div>
-      <div class="tech-item"><img src="{% static 'images/logos/FastAPI.svg' %}" alt="FastAPI"></div>
-      <div class="tech-item"><img src="{% static 'images/logos/SQLDeveloper.svg' %}" alt="SQL Server"></div>
-      <div class="tech-item"><img src="{% static 'images/logos/Bootstrap.svg' %}" alt="Bootstrap"></div>
-      <div class="tech-item"><img src="{% static 'images/logos/Pandas.svg' %}" alt="Pandas"></div>
-      <div class="tech-item"><img src="{% static 'images/logos/Selenium.svg' %}" alt="Selenium"></div>
-      <div class="tech-item"><img src="{% static 'images/logos/VSCode.svg' %}" alt="VS Code"></div>
-      <!-- duplicate for seamless loop -->
-      <div class="tech-item"><img src="{% static 'images/logos/Python.svg' %}" alt="Python"></div>
-      <div class="tech-item"><img src="{% static 'images/logos/Django.svg' %}" alt="Django"></div>
-      <div class="tech-item"><img src="{% static 'images/logos/azure-svgrepo-com.svg' %}" alt="Azure"></div>
-      <div class="tech-item"><img src="{% static 'images/logos/databricks-svgrepo-com.svg' %}" alt="Databricks"></div>
-      <div class="tech-item"><img src="{% static 'images/logos/PostgresSQL.svg' %}" alt="PostgreSQL"></div>
-      <div class="tech-item"><img src="{% static 'images/logos/MySQL.svg' %}" alt="MySQL"></div>
-      <div class="tech-item"><img src="{% static 'images/logos/Docker.svg' %}" alt="Docker"></div>
-      <div class="tech-item"><img src="{% static 'images/logos/GitHub.svg' %}" alt="GitHub"></div>
-      <div class="tech-item"><img src="{% static 'images/logos/JavaScript.svg' %}" alt="JavaScript"></div>
-      <div class="tech-item"><img src="{% static 'images/logos/FastAPI.svg' %}" alt="FastAPI"></div>
-      <div class="tech-item"><img src="{% static 'images/logos/SQLDeveloper.svg' %}" alt="SQL Server"></div>
-      <div class="tech-item"><img src="{% static 'images/logos/Bootstrap.svg' %}" alt="Bootstrap"></div>
-      <div class="tech-item"><img src="{% static 'images/logos/Pandas.svg' %}" alt="Pandas"></div>
-      <div class="tech-item"><img src="{% static 'images/logos/Selenium.svg' %}" alt="Selenium"></div>
-      <div class="tech-item"><img src="{% static 'images/logos/VSCode.svg' %}" alt="VS Code"></div>
-    </div>
+<section class="tech">
+<div class="mq">
+  <span><i><img src="{% static 'images/logos/Python.svg' %}" alt=""></i>Python</span>
+  <span><i><img src="{% static 'images/logos/Django.svg' %}" alt=""></i>Django</span>
+  <span><i><img src="{% static 'images/logos/azure-svgrepo-com.svg' %}" alt=""></i>Azure</span>
+  <span><i><img src="{% static 'images/logos/databricks-svgrepo-com.svg' %}" alt=""></i>Databricks</span>
+  <span><i><img src="{% static 'images/logos/PostgresSQL.svg' %}" alt=""></i>PostgreSQL</span>
+  <span><i><img src="{% static 'images/logos/MySQL.svg' %}" alt=""></i>MySQL</span>
+  <span><i><img src="{% static 'images/logos/Docker.svg' %}" alt=""></i>Docker</span>
+  <span><i><img src="{% static 'images/logos/GitHub.svg' %}" alt=""></i>GitHub</span>
+  <div aria-hidden="true" style="display:contents">
+  <span><i><img src="{% static 'images/logos/Python.svg' %}" alt=""></i>Python</span>
+  <span><i><img src="{% static 'images/logos/Django.svg' %}" alt=""></i>Django</span>
+  <span><i><img src="{% static 'images/logos/azure-svgrepo-com.svg' %}" alt=""></i>Azure</span>
+  <span><i><img src="{% static 'images/logos/databricks-svgrepo-com.svg' %}" alt=""></i>Databricks</span>
+  <span><i><img src="{% static 'images/logos/PostgresSQL.svg' %}" alt=""></i>PostgreSQL</span>
+  <span><i><img src="{% static 'images/logos/MySQL.svg' %}" alt=""></i>MySQL</span>
+  <span><i><img src="{% static 'images/logos/Docker.svg' %}" alt=""></i>Docker</span>
+  <span><i><img src="{% static 'images/logos/GitHub.svg' %}" alt=""></i>GitHub</span>
   </div>
 </div>
-
-<!-- ═══════════════════════ WHAT WE DO ═══════════════════════ -->
-<section class="gf-services2 section-bg"
-         style="--section-bg: url('{% static 'images/aiweb.jpg' %}'); --section-bg-opacity:.07;">
-  <div class="container">
-    <div class="gf-services2-head" data-aos="fade-up">
-      <div class="gf-sec-label">{% trans "WHAT WE DO" %}</div>
-      <h2 class="gf-sec-title2">
-        {% trans "Two worlds," %} <span class="gf-t-grad">{% trans "one" %}</span><br>
-        <span class="gf-t-teal">{% trans "studio" %}</span>
-      </h2>
-      <p class="gf-sec-sub2">
-        {% trans "We build the thing, and we make sense of your data. Then we explain both so you stay in control." %}
-      </p>
-    </div>
-
-    <div class="gf-services2-grid">
-      <a href="/services/build/web-development" class="gf-svc-card" data-aos="fade-up" data-aos-delay="60">
-        <div class="gf-svc-icon" style="background:linear-gradient(135deg,#22d3ee,#06b6d4);">
-          <i class="fa-solid fa-globe"></i>
-        </div>
-        <div class="gf-svc-title">{% trans "Web development" %}</div>
-        <div class="gf-svc-desc">{% trans "Modern, fast, responsive sites built to convert." %}</div>
-      </a>
-      <a href="/services/build/qr-menu" class="gf-svc-card" data-aos="fade-up" data-aos-delay="120">
-        <div class="gf-svc-icon" style="background:linear-gradient(135deg,#22d3ee,#0ea5e9);">
-          <i class="fa-solid fa-qrcode"></i>
-        </div>
-        <div class="gf-svc-title">{% trans "QR menu solutions" %}</div>
-        <div class="gf-svc-desc">{% trans "Restaurants & hotels, multilingual CMS." %}</div>
-      </a>
-      <a href="/services/build/chatbots" class="gf-svc-card" data-aos="fade-up" data-aos-delay="180">
-        <div class="gf-svc-icon" style="background:linear-gradient(135deg,#22d3ee,#8b5cf6);">
-          <i class="fa-solid fa-robot"></i>
-        </div>
-        <div class="gf-svc-title">{% trans "Chatbots & AI agents" %}</div>
-        <div class="gf-svc-desc">{% trans "AI chat widgets that actually help." %}</div>
-      </a>
-      <a href="/services/data/data-expert-consultancy" class="gf-svc-card" data-aos="fade-up" data-aos-delay="60">
-        <div class="gf-svc-icon" style="background:linear-gradient(135deg,#8b5cf6,#6d28d9);">
-          <i class="fa-solid fa-magnifying-glass-chart"></i>
-        </div>
-        <div class="gf-svc-title">{% trans "Data consultancy" %}</div>
-        <div class="gf-svc-desc">{% trans "Turn raw data into decisions." %}</div>
-      </a>
-      <a href="/services/data/data-expert-consultancy" class="gf-svc-card" data-aos="fade-up" data-aos-delay="120">
-        <div class="gf-svc-icon" style="background:linear-gradient(135deg,#8b5cf6,#a78bfa);">
-          <i class="fa-solid fa-brain"></i>
-        </div>
-        <div class="gf-svc-title">{% trans "Data & AI Training" %}</div>
-        <div class="gf-svc-desc">{% trans "Upskill your team on data tools and AI workflows." %}</div>
-      </a>
-      <a href="/services/data/automation-ai" class="gf-svc-card" data-aos="fade-up" data-aos-delay="180">
-        <div class="gf-svc-icon" style="background:linear-gradient(135deg,#4f46e5,#818cf8);">
-          <i class="fa-solid fa-bolt"></i>
-        </div>
-        <div class="gf-svc-title">{% trans "Automation & AI" %}</div>
-        <div class="gf-svc-desc">{% trans "Smart workflows and AI-powered automation for your business." %}</div>
-      </a>
-    </div>
+<div class="mq rv">
+  <span><i><img src="{% static 'images/logos/GitHub.svg' %}" alt=""></i>GitHub</span>
+  <span><i><img src="{% static 'images/logos/JavaScript.svg' %}" alt=""></i>JavaScript</span>
+  <span><i><img src="{% static 'images/logos/FastAPI.svg' %}" alt=""></i>FastAPI</span>
+  <span><i><img src="{% static 'images/logos/SQLDeveloper.svg' %}" alt=""></i>SQL Server</span>
+  <span><i><img src="{% static 'images/logos/Bootstrap.svg' %}" alt=""></i>Bootstrap</span>
+  <span><i><img src="{% static 'images/logos/Pandas.svg' %}" alt=""></i>Pandas</span>
+  <span><i><img src="{% static 'images/logos/Selenium.svg' %}" alt=""></i>Selenium</span>
+  <span><i><img src="{% static 'images/logos/VSCode.svg' %}" alt=""></i>VS Code</span>
+  <span><i><img src="{% static 'images/logos/Python.svg' %}" alt=""></i>Python</span>
+  <div aria-hidden="true" style="display:contents">
+  <span><i><img src="{% static 'images/logos/GitHub.svg' %}" alt=""></i>GitHub</span>
+  <span><i><img src="{% static 'images/logos/JavaScript.svg' %}" alt=""></i>JavaScript</span>
+  <span><i><img src="{% static 'images/logos/FastAPI.svg' %}" alt=""></i>FastAPI</span>
+  <span><i><img src="{% static 'images/logos/SQLDeveloper.svg' %}" alt=""></i>SQL Server</span>
+  <span><i><img src="{% static 'images/logos/Bootstrap.svg' %}" alt=""></i>Bootstrap</span>
+  <span><i><img src="{% static 'images/logos/Pandas.svg' %}" alt=""></i>Pandas</span>
+  <span><i><img src="{% static 'images/logos/Selenium.svg' %}" alt=""></i>Selenium</span>
+  <span><i><img src="{% static 'images/logos/VSCode.svg' %}" alt=""></i>VS Code</span>
+  <span><i><img src="{% static 'images/logos/Python.svg' %}" alt=""></i>Python</span>
   </div>
+</div>
 </section>
 
-<!-- ═══════════════════════ WHY FÉNIX ═══════════════════════ -->
-<section class="gf-why-fenix">
-  <div class="container">
-    <div class="gf-sec-label" style="justify-content:center;" data-aos="fade-up">{% trans "WHY FÉNIX" %}</div>
-    <h2 class="gf-why-fenix-title" data-aos="fade-up" data-aos-delay="80">
-      {% trans "We don't start from" %} <span class="gf-t-teal">{% trans "zero." %}</span> {% trans "We" %} <span class="gf-t-grad">{% trans "rebuild" %}</span><br>
-      <span class="gf-t-teal">{% trans "what" %}</span><br>
-      <span class="gf-t-teal">{% trans "you already have" %}</span> –<br>
-      {% trans "better." %}
-    </h2>
-  </div>
+<section class="wk" id="services">
+<div class="wk-v">
+<div class="wk-t">
+<article class="pn" data-c="lime" data-hold="0.55">
+<div class="tx">
+<h2>{% trans "Web development" %}</h2>
+<p>{% trans "From a company site to an online store, we design it, build it and put it live. You run it from your own panel, in as many languages as your customers speak." %}</p>
+<ul class="dots">
+  <li>{% trans "Company sites, stores, panels" %}</li>
+  <li>{% trans "Designed on the phone first" %}</li>
+</ul>
+<a class="b" href="/services/build/web-development">{% trans "Explore web development" %} <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+</div>
+<div class="pv">
+<img src="{% static 'images/fx/ph-web.webp' %}" alt="" loading="lazy">
+<div class="fl dkk f-code"><div>&lt;<u>h1</u>&gt;<i>{% trans "Hello!" %}</i>&lt;/<u>h1</u>&gt;<br>&lt;<u>a</u> href=<i>"/shop"</i>&gt;</div></div>
+<div class="fl f-lang"><div><b>EN</b><b>TR</b><b>ES</b><b>CA</b></div></div>
+</div>
+</article>
+<article class="pn" data-c="violet" data-hold="0.55">
+<div class="tx">
+<h2>{% trans "QR menu solutions" %}</h2>
+<p>{% trans "Guests point their phone at the table and your menu opens in their language. When a price changes you update it yourself, nothing goes back to the printer." %}</p>
+<ul class="dots">
+  <li>{% trans "For restaurants, bars and hotels" %}</li>
+  <li>{% trans "Photos, allergens and prices in one place" %}</li>
+</ul>
+<a class="b" href="/services/build/qr-menu">{% trans "Explore QR menus" %} <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+</div>
+<div class="pv">
+<img src="{% static 'images/fx/ph-qr.webp' %}" alt="" loading="lazy">
+<div class="fl f-qr"><img src="{% static 'images/fx/qr.svg' %}" alt=""></div>
+<div class="fl f-menu"><div><p><b>Mojito</b><span>€ 12</span></p><p><b>Aperol Spritz</b><span>€ 11</span></p><p><b>Negroni</b><span>€ 13</span></p></div></div>
+</div>
+</article>
+<article class="pn dk" data-c="dark" data-hold="0.55">
+<div class="tx">
+<h2>{% trans "Chatbots & AI agents" %}</h2>
+<p>{% trans "Your customer writes, the assistant answers: it books, replies to common questions and passes the serious ones to you. When it does not know something, it asks a person." %}</p>
+<ul class="dots">
+  <li>{% trans "On your site, WhatsApp, Instagram and Telegram" %}</li>
+  <li>{% trans "Also at night and on holidays" %}</li>
+</ul>
+<a class="b" href="/services/build/chatbots">{% trans "Explore chatbots" %} <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+</div>
+<div class="pv">
+<img src="{% static 'images/fx/ph-chat.webp' %}" alt="" loading="lazy">
+<div class="fl f-ms"><p>{% trans "Are you open on Sunday?" %}</p><p class="bt">{% trans "Yes, from 10:00 to 16:00. Shall I book a table?" %}</p></div>
+<div class="fl f-tag dkk"><div><i class="fa-solid fa-check" aria-hidden="true"></i>{% trans "Table booked" %}</div></div>
+</div>
+</article>
+<article class="pn" data-c="teal" data-hold="0.55">
+<div class="tx">
+<h2>{% trans "Data consultancy" %}</h2>
+<p>{% trans "Sales say one number, accounting says another. We find out why, bring your sources together and leave you with reports that everybody trusts and opens." %}</p>
+<ul class="dots">
+  <li>{% trans "One definition for every number" %}</li>
+  <li>{% trans "Power BI, Qlik or what you already have" %}</li>
+</ul>
+<a class="b" href="/services/data/data-expert-consultancy">{% trans "Explore data consultancy" %} <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+</div>
+<div class="pv">
+<img src="{% static 'images/fx/ph-data.webp' %}" alt="" loading="lazy">
+<div class="fl f-bars"><div><i style="--h:34%"></i><i style="--h:48%"></i><i style="--h:42%"></i><i style="--h:66%"></i><i style="--h:80%"></i><i style="--h:100%"></i></div><b>{% trans "Sales, all channels" %}</b></div>
+<div class="fl f-tag"><div><i class="fa-solid fa-circle-check" aria-hidden="true"></i>{% trans "Same number for everyone" %}</div></div>
+</div>
+</article>
+<article class="pn" data-c="white" data-hold="0.55">
+<div class="tx">
+<h2>{% trans "Data & AI Training" %}</h2>
+<p>{% trans "We teach your team to read a chart, question a number and use AI without fear. We work on the files they open every day, not on generic slides." %}</p>
+<ul class="dots">
+  <li>{% trans "For people who are not technical" %}</li>
+  <li>{% trans "On-site or remote, in English or Spanish" %}</li>
+</ul>
+<a class="b" href="/services/data/training">{% trans "Explore training" %} <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+</div>
+<div class="pv">
+<img src="{% static 'images/fx/ph-plan.webp' %}" alt="" loading="lazy">
+<div class="fl f-list"><ul><li><i class="fa-solid fa-chart-column" aria-hidden="true"></i>{% trans "Read the chart" %}</li><li><i class="fa-solid fa-circle-question" aria-hidden="true"></i>{% trans "Ask the right question" %}</li><li><i class="fa-solid fa-robot" aria-hidden="true"></i>{% trans "Let AI do the draft" %}</li></ul></div>
+<div class="fl f-note"><div>{% trans "Now I get it!" %}</div></div>
+</div>
+</article>
+<article class="pn" data-c="lime" data-hold="0.55">
+<div class="tx">
+<h2>{% trans "Automation & AI" %}</h2>
+<p>{% trans "If somebody copies the same data from one tool to another every week, a machine should do it. We connect your tools, and AI only comes in where it really helps." %}</p>
+<ul class="dots">
+  <li>{% trans "Invoices, reports, reminders" %}</li>
+  <li>{% trans "It stops and asks you when in doubt" %}</li>
+</ul>
+<a class="b" href="/services/data/automation-ai">{% trans "Explore automation" %} <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+</div>
+<div class="pv">
+<img src="{% static 'images/fx/ph-auto.webp' %}" alt="" loading="lazy">
+<div class="fl f-flow"><div><i class="fa-solid fa-envelope" aria-hidden="true"></i><u></u><i class="fa-solid fa-brain" aria-hidden="true"></i><u></u><i class="fa-solid fa-database" aria-hidden="true"></i></div></div>
+<div class="fl f-lang"><div><b>{% trans "0 clicks" %}</b></div></div>
+</div>
+</article>
+</div>
+<div class="pips">
+  <button type="button">{% trans "Web development" %}</button>
+  <button type="button">{% trans "QR menu solutions" %}</button>
+  <button type="button">{% trans "Chatbots & AI agents" %}</button>
+  <button type="button">{% trans "Data consultancy" %}</button>
+  <button type="button">{% trans "Data & AI Training" %}</button>
+  <button type="button">{% trans "Automation & AI" %}</button>
+</div>
+</div>
 </section>
 
-
-<!-- ═══════════════════════ WHY US ═══════════════════════ -->
-<section class="gf-why-us">
-  <div class="container">
-    <div class="gf-sec-label" data-aos="fade-up">{% trans "WHY US" %}</div>
-    <h2 class="gf-why-us-title" data-aos="fade-up" data-aos-delay="60">
-      {% trans "Technical" %} <span class="gf-t-teal">+</span><br>
-      {% trans "human. Both." %}<br>
-      {% trans "Always." %}
-    </h2>
-    <p class="gf-why-us-sub" data-aos="fade-up" data-aos-delay="120">
-      {% trans "Most studios make you choose: technical but cold, or friendly but hollow. We exist so you don't have to." %}
-    </p>
-
-    <div class="gf-compare-grid" data-aos="fade-up" data-aos-delay="180">
-      <div class="gf-compare-card">
-        <div class="gf-compare-label" style="color:#8b5cf6;">{% trans "THE COLD ONES" %}</div>
-        <div class="gf-compare-title">{% trans "All slides, zero warmth" %}</div>
-        <p>{% trans "Deeply technical, but they speak a language you don't. You end up with data nobody reads." %}</p>
-      </div>
-      <div class="gf-compare-card">
-        <div class="gf-compare-label" style="color:#f59e0b;">{% trans "THE SHALLOW ONES" %}</div>
-        <div class="gf-compare-title">{% trans "Pretty sites, no spine" %}</div>
-        <p>{% trans "Friendly and polished, but no technical muscle to hold a real project together." %}</p>
-      </div>
-    </div>
-
-    <div class="gf-middle-card" data-aos="fade-up" data-aos-delay="240">
-      <h3>{% trans "We sit in the" %} <span class="gf-t-grad">{% trans "gap in the middle." %}</span></h3>
-      <p>{% trans "The depth of a serious consultancy, told so you actually understand it — with people who genuinely care." %}</p>
-    </div>
-  </div>
+<section class="band w calc" data-tone="light">
+<div class="two">
+<div>
+<h2>{% trans "What does manual work cost you in a year?" %}</h2>
+<p class="lead">{% trans "Copying reports, typing in invoices, writing the same email again. Put in your own numbers." %}</p>
+<label><span>{% trans "People doing this work" %} <b id="o1"></b></span><input id="i1" type="range" min="1" max="20" value="3"></label>
+<label><span>{% trans "Hours a week per person" %} <b id="o2"></b></span><input id="i2" type="range" min="1" max="20" value="4"></label>
+<label><span>{% trans "Cost per hour" %} <b id="o3"></b></span><input id="i3" type="range" min="10" max="80" value="22"></label>
+<label><span>{% trans "Part that can be automated" %} <b id="o4"></b></span><input id="i4" type="range" min="10" max="90" value="50" step="5"></label>
+</div>
+<div class="res">
+<p>{% trans "Cost per year" %}</p>
+<div class="d" id="tot"></div>
+<div class="days" aria-hidden="true"></div>
+<div class="key"><span style="--c:#0a0c10" id="k1"></span><span style="--c:#fff" id="k2"></span></div>
+<a class="b k" href="/services/data/automation-ai">{% trans "See how we automate it" %}</a>
+<p style="margin-top:18px;font-size:15px">{% trans "Based on 46 working weeks a year and 8 hours a day. The starting values are only an example." %}</p>
+</div>
+</div>
 </section>
 
-<!-- ═══════════════════════ TEAM ═══════════════════════ -->
-<section class="gf-team2">
-  <div class="container">
-    <div class="gf-sec-label" data-aos="fade-up">{% trans "THE TEAM" %}</div>
-    <h2 class="gf-team2-title" data-aos="fade-up" data-aos-delay="60">
-      {% trans "A black belt and" %}<br>{% trans "a data architect" %}<br>
-      <span class="gf-t-grad">{% trans "walk into a" %}</span><br>
-      <span class="gf-t-teal" style="background:linear-gradient(90deg,#22d3ee,#8b5cf6);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;">{% trans "studio" %}</span>
-    </h2>
-    <p class="gf-team2-sub" data-aos="fade-up" data-aos-delay="120">{% trans "Not the start of a joke. It's G·Fénix." %}</p>
-
-    <div class="gf-team2-grid" data-aos="fade-up" data-aos-delay="180">
-      <a href="{% url 'jessica_profile' %}" class="gf-team2-card" style="text-decoration:none;color:inherit;cursor:pointer;">
-        <img class="gf-team-avatar" src="{% static 'images/jessicaa.jpeg' %}" alt="Jessica Fénix Perez">
-        <div>
-          <div class="gf-team2-tags">{% trans "DATA · AI · STRATEGY" %}</div>
-          <div class="gf-team2-name">Jessica Fénix</div>
-          <p>{% trans "She lands the technology. 10+ years turning complexity into something people understand and use." %}</p>
-        </div>
-      </a>
-      <a href="{% url 'cengizhan_profile' %}" class="gf-team2-card" style="text-decoration:none;color:inherit;cursor:pointer;">
-        <img class="gf-team-avatar" src="{% static 'images/cengizhann.jpeg' %}" alt="Cengizhan Genç">
-        <div>
-          <div class="gf-team2-tags">{% trans "DEVELOPMENT · WEB" %}</div>
-          <div class="gf-team2-name">Cengizhan Genç</div>
-          <p>{% trans "Discipline made product. From the tatami to the codebase — clean, demanding, no shortcuts." %}</p>
-        </div>
-      </a>
-    </div>
-  </div>
-</section>
-
-
+{% include "fx/_team.html" %}
 {% endblock %}
 
-{% block extra_js %}
+{% block fx_gl %}<script src="{% static 'js/fx-gl.js' %}"></script>{% endblock %}
+
+{% block page_js %}
 <script>
 /* Business-card QR helper: only runs if the URL has ?vcard=name — does nothing otherwise. */
 (function () {
@@ -253,5 +270,3 @@
 })();
 </script>
 {% endblock %}
-
-

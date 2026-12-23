@@ -31,3 +31,6 @@ Thumbs.db
 
 # Scratchpad
 scratchpad/
+
+# Frontend sources
+frontend/node_modules/

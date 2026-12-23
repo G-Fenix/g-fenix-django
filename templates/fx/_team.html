@@ -1,0 +1,12 @@
+{% load static i18n %}
+<section class="team" id="team" data-tone="light">
+  <h2>{% trans "A black belt and a data architect walk into a studio" %}</h2>
+  <div class="half r1">
+    <div class="im cut"><img src="{% static 'images/fx/jessica.webp' %}" alt=""><img src="{% static 'images/fx/jessica-cut.webp' %}" alt="Jessica Fénix"></div>
+    <a class="who" href="{% url 'jessica_profile' %}"><b>Jessica Fénix</b>{% trans "She lands the technology. 10+ years turning complexity into something people understand and use." %}<br><u>{% trans "Meet Jessica" %}</u></a>
+  </div>
+  <div class="half r2">
+    <div class="im cut"><img src="{% static 'images/fx/cengizhan.webp' %}" alt=""><img src="{% static 'images/fx/cengizhan-cut.webp' %}" alt="Cengizhan Genç"></div>
+    <a class="who" href="{% url 'cengizhan_profile' %}"><b>Cengizhan Genç</b>{% trans "Discipline made product. From the tatami to the codebase — clean, demanding, no shortcuts." %}<br><u>{% trans "Meet Cengizhan" %}</u></a>
+  </div>
+</section>

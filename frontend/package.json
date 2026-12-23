@@ -1,0 +1,8 @@
+{
+  "name": "g-fenix-frontend",
+  "private": true,
+  "description": "Source of static/js/fx*.js and static/css/fx.css. Run `npm install` once, then `npm run build`.",
+  "scripts": { "build": "node build.mjs" },
+  "dependencies": { "gsap": "^3.15.1", "three": "^0.188.0" },
+  "devDependencies": { "esbuild": "^0.28.2" }
+}

@@ -576,30 +576,41 @@ AOS.init({ once: false, duration: 800, offset: 60, easing: 'ease-out-quart' });
 })();
 </script>
 
-<!-- Scroll to top -->
-<button id="gf-scroll-top" aria-label="Scroll to top" title="{% trans "Scroll to top" %}">
+<!-- Scroll to top (the ring shows how far down the page you are) -->
+<button id="gf-scroll-top" class="gf-fab" aria-label="Scroll to top" title="{% trans "Scroll to top" %}">
+  <svg class="gf-stt-ring" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30"/><circle cx="32" cy="32" r="30" pathLength="100"/></svg>
   <i class="fa-solid fa-arrow-up gf-stt-arrow"></i>
-  <span class="gf-stt-label">{% trans "TOP" %}</span>
+  <span class="gf-fab-label">{% trans "TOP" %}</span>
 </button>
+
+<!-- WhatsApp -->
+<a id="gf-wa" class="gf-fab" href="https://wa.me/34630176674" target="_blank" rel="noopener" aria-label="WhatsApp" title="WhatsApp">
+  <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+</a>
 
 <!-- ══ CHAT WIDGET ══ -->
 <div id="gf-chat-widget">
-  <span class="gf-chat-antenna"></span>
-
-  <button id="gf-chat-btn" aria-label="Chat">
-    <div class="gf-robot-face" id="gf-chat-icon-open">
-      <div class="gf-robot-scan"></div>
-      <div class="gf-robot-visor"></div>
-      <div class="gf-robot-eyes">
-        <span class="gf-robot-eye gf-eye-l"></span>
-        <span class="gf-robot-eye gf-eye-r"></span>
-      </div>
-      <div class="gf-robot-mouth">
-        <span></span><span></span><span></span><span></span><span></span>
-      </div>
-    </div>
+  <button id="gf-chat-btn" class="gf-fab" aria-label="Chat">
+    <svg id="gf-chat-icon-open" class="gf-bot" viewBox="0 0 96 96" aria-hidden="true">
+      <defs>
+        <linearGradient id="gfBotShell" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ffffff"/><stop offset=".62" stop-color="#e8ecfb"/><stop offset="1" stop-color="#b9c0e4"/></linearGradient>
+        <linearGradient id="gfBotVisor" x1="0" y1="0" x2=".4" y2="1"><stop stop-color="#2b3260"/><stop offset="1" stop-color="#0a0c18"/></linearGradient>
+        <linearGradient id="gfBotEye" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d6ff8a"/><stop offset=".5" stop-color="#adff2f"/><stop offset="1" stop-color="#22d3ee"/></linearGradient>
+        <linearGradient id="gfBotEar" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#22d3ee"/><stop offset="1" stop-color="#8b5cf6"/></linearGradient>
+      </defs>
+      <g class="gf-bot-body"><path d="M27 84c2-12 11-17 21-17s19 5 21 17z" fill="url(#gfBotShell)"/><circle cx="48" cy="77" r="4" fill="#adff2f"/></g>
+      <g class="gf-bot-head">
+        <path d="M48 20v-9" stroke="#c9cfea" stroke-width="3.5" stroke-linecap="round"/><circle class="gf-bot-tip" cx="48" cy="8.5" r="5" fill="#adff2f"/>
+        <rect x="9" y="35" width="11" height="20" rx="5.5" fill="url(#gfBotEar)"/><rect x="76" y="35" width="11" height="20" rx="5.5" fill="url(#gfBotEar)"/>
+        <rect x="15" y="18" width="66" height="53" rx="25" fill="url(#gfBotShell)"/>
+        <rect x="22" y="27" width="52" height="35" rx="16.5" fill="url(#gfBotVisor)"/>
+        <path d="M29 34c4-4 10-5 16-5" stroke="#fff" stroke-opacity=".35" stroke-width="3" stroke-linecap="round" fill="none"/>
+        <g class="gf-bot-eyes"><rect x="33" y="37" width="8" height="12" rx="4" fill="url(#gfBotEye)"/><rect x="55" y="37" width="8" height="12" rx="4" fill="url(#gfBotEye)"/></g>
+        <path d="M42.500 53.500c3 3.200 8 3.200 11 0" stroke="#adff2f" stroke-width="2.800" stroke-linecap="round" fill="none"/>
+      </g>
+    </svg>
     <i class="fa-solid fa-xmark" id="gf-chat-icon-close"></i>
-    <span class="gf-chat-btn-label">G-Chat</span>
+    <span class="gf-fab-label">G-Chat</span>
   </button>
 
   <div id="gf-chat-panel" aria-hidden="true">
@@ -635,189 +646,67 @@ AOS.init({ once: false, duration: 800, offset: 60, easing: 'ease-out-quart' });
 </div>
 
 <style>
-@property --gf-stt-angle { syntax:'<angle>'; initial-value:0deg; inherits:false; }
-@keyframes gf-stt-spin { to { --gf-stt-angle:360deg; } }
-@keyframes gf-stt-jump {
-  0%,100%{ transform:translateY(0); opacity:1; }
-  45%    { transform:translateY(-7px); opacity:.6; }
-  60%    { transform:translateY(-7px); opacity:.6; }
-}
-#gf-scroll-top {
-  position:fixed; bottom:2rem; right:calc(2rem + 58px + 20px); z-index:9999;
-  display:flex; flex-direction:column; align-items:center; justify-content:center; gap:4px;
-  width:58px; height:64px;
-  background:rgba(10,12,20,.96); border:none; outline:none;
-  border-radius:14px 14px 10px 10px;
-  cursor:pointer;
-  backdrop-filter:blur(14px); -webkit-backdrop-filter:blur(14px);
-  box-shadow:0 4px 24px rgba(0,0,0,.5);
-  opacity:0; transform:translateY(20px) scale(.9); pointer-events:none;
-  transition:opacity .35s ease, transform .35s ease, box-shadow .25s;
-  isolation:isolate; overflow:hidden;
-}
-#gf-scroll-top::before {
-  content:''; position:absolute; inset:-1.5px;
-  border-radius:16px 16px 12px 12px;
-  background:conic-gradient(from var(--gf-stt-angle),#adff2f 0%,#22d3ee 30%,#a855f7 60%,#adff2f 100%);
-  animation:gf-stt-spin 3s linear infinite;
-  z-index:-1;
-}
-#gf-scroll-top::after {
-  content:''; position:absolute; inset:1.5px;
-  border-radius:13px 13px 9px 9px;
-  background:rgba(10,12,20,.96); z-index:-1;
-}
-#gf-scroll-top.gf-stt-visible { opacity:1; transform:translateY(0) scale(1); pointer-events:auto; }
-#gf-scroll-top:hover { transform:translateY(-2px); box-shadow:0 8px 32px rgba(0,0,0,.6),0 0 24px rgba(34,211,238,.12); }
-.gf-stt-arrow { font-size:15px; color:#c8d0e0; position:relative; z-index:1; animation:gf-stt-jump 1.6s ease-in-out infinite; }
-#gf-scroll-top .gf-stt-label {
-  font-family:'Syne',sans-serif; font-size:9px; font-weight:800; letter-spacing:.5px;
-  background:linear-gradient(90deg,#adff2f,#22d3ee);
-  -webkit-background-clip:text; -webkit-text-fill-color:transparent; background-clip:text;
-  position:relative; z-index:1; white-space:nowrap;
-}
-@media(max-width:576px){ #gf-scroll-top{ bottom:1.25rem; right:calc(1.25rem + 58px + 16px); } }
-</style>
-
-<style>
-/* ── Chat Widget ── */
-@property --gf-chat-angle { syntax:'<angle>'; initial-value:0deg; inherits:false; }
-@keyframes gf-chat-spin { to { --gf-chat-angle: 360deg; } }
+/* ── Floating buttons: G-Chat, WhatsApp, back to top ── */
+@property --gf-fab-angle { syntax:'<angle>'; initial-value:0deg; inherits:false; }
+@keyframes gf-fab-spin { to { --gf-fab-angle:360deg; } }
 @keyframes gf-pulse { 0%,100%{opacity:1} 50%{opacity:.4} }
 @keyframes gf-tdot { 0%,80%,100%{transform:scale(.8);opacity:.35} 40%{transform:scale(1.15);opacity:1} }
+@keyframes gf-stt-jump { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-5px)} }
+@keyframes gf-wa-ping { 0%{transform:scale(1);opacity:.55} 70%,100%{transform:scale(1.55);opacity:0} }
+@keyframes gf-bot-bob { 0%,100%{transform:translateY(0) rotate(0)} 30%{transform:translateY(-2px) rotate(-3deg)} 70%{transform:translateY(1px) rotate(3deg)} }
+@keyframes gf-bot-blink { 0%,90%,100%{transform:scaleY(1)} 94%{transform:scaleY(.1)} }
+@keyframes gf-bot-tip { 0%,100%{fill:#adff2f} 50%{fill:#22d3ee} }
 
-#gf-chat-widget {
-  position:fixed;
-  bottom:2rem;
-  right:2rem;
-  z-index:9998;
+.gf-fab {
+  --s:64px;
+  position:fixed; bottom:2rem; z-index:9998; width:var(--s); height:var(--s);
+  display:grid; place-items:center; border:0; outline-offset:4px; border-radius:50%; cursor:pointer;
+  color:#fff; background:#10131f; box-shadow:0 14px 30px -8px rgba(0,0,0,.6);
+  transition:transform .3s cubic-bezier(.2,1.4,.4,1), opacity .35s, box-shadow .3s; isolation:isolate;
+}
+.gf-fab:hover { transform:translateY(-5px) scale(1.05); color:#fff; }
+.gf-fab-label {
+  position:absolute; left:50%; bottom:-9px; transform:translateX(-50%); z-index:3; padding:2px 9px 3px; border-radius:99px;
+  background:#10131f; color:#fff; font:700 11px/1.35 'DM Sans',sans-serif; white-space:nowrap; box-shadow:0 0 0 1.5px rgba(255,255,255,.22);
 }
 
-/* Toggle button */
-#gf-chat-btn {
-  position:relative;
-  display:flex; flex-direction:column; align-items:center; justify-content:center; gap:5px;
-  width:58px; height:64px; border-radius:14px 14px 10px 10px;
-  border:none; outline:none;
-  background:rgba(11,13,21,.96);
-  cursor:pointer;
-  backdrop-filter:blur(14px); -webkit-backdrop-filter:blur(14px);
-  box-shadow:0 4px 24px rgba(0,0,0,.5);
-  transition:transform .2s, box-shadow .25s;
-  overflow:visible;
-  isolation:isolate;
-}
+/* back to top */
+#gf-scroll-top { right:calc(2rem + 156px); z-index:9999; opacity:0; transform:translateY(20px) scale(.85); pointer-events:none; }
+#gf-scroll-top.gf-stt-visible { opacity:1; transform:none; pointer-events:auto; }
+#gf-scroll-top.gf-stt-visible:hover { transform:translateY(-5px) scale(1.05); }
+.gf-stt-ring { position:absolute; inset:0; transform:rotate(-90deg); fill:none; stroke-width:4; }
+.gf-stt-ring circle:first-child { stroke:rgba(255,255,255,.14); }
+.gf-stt-ring circle:last-child { stroke:#adff2f; stroke-linecap:round; stroke-dasharray:var(--gf-p,0) 100; }
+.gf-stt-arrow { font-size:20px; animation:gf-stt-jump 1.8s ease-in-out infinite; }
+
+/* whatsapp */
+#gf-wa { right:calc(2rem + 78px); background:linear-gradient(160deg,#5ff08a,#25d366 45%,#0fa958); }
+#gf-wa i { font-size:36px; }
+#gf-wa::before { content:''; position:absolute; inset:0; border-radius:50%; background:#25d366; z-index:-1; animation:gf-wa-ping 2.8s ease-out infinite; }
+#gf-wa::after { content:''; position:absolute; inset:0; border-radius:50%; background:linear-gradient(160deg,#5ff08a,#25d366 45%,#0fa958); z-index:-1; }
+
+/* g-chat */
+#gf-chat-widget { position:fixed; bottom:2rem; right:2rem; z-index:9998; }
+#gf-chat-btn { position:relative; bottom:auto; background:none; }
 #gf-chat-btn::before {
-  content:''; position:absolute; inset:-1.5px;
-  border-radius:16px 16px 12px 12px;
-  background:conic-gradient(from var(--gf-chat-angle),#adff2f 0%,#22d3ee 30%,#a855f7 60%,#adff2f 100%);
-  animation:gf-chat-spin 3s linear infinite; z-index:-1;
+  content:''; position:absolute; inset:0; border-radius:50%; z-index:-1;
+  background:conic-gradient(from var(--gf-fab-angle),#adff2f,#22d3ee,#8b5cf6,#adff2f); animation:gf-fab-spin 5s linear infinite;
 }
-#gf-chat-btn::after {
-  content:''; position:absolute; inset:1.5px;
-  border-radius:13px 13px 9px 9px;
-  background:rgba(11,13,21,.96); z-index:-1;
-}
-#gf-chat-btn:hover { transform:translateY(-2px); box-shadow:0 8px 32px rgba(0,0,0,.6),0 0 24px rgba(34,211,238,.12); }
-#gf-chat-btn i { font-size:16px; position:relative; z-index:1; color:#a0aec0; }
+#gf-chat-btn::after { content:''; position:absolute; inset:4px; border-radius:50%; z-index:-1; background:radial-gradient(circle at 50% 20%,#4a3fa0,#171a30 75%); }
+#gf-chat-btn > i { font-size:22px; }
 #gf-chat-icon-close { display:none; }
 #gf-chat-widget.gf-chat-open #gf-chat-icon-open  { display:none; }
 #gf-chat-widget.gf-chat-open #gf-chat-icon-close { display:block; }
-.gf-chat-btn-label {
-  font-family:'Syne',sans-serif; font-size:9px; font-weight:800; letter-spacing:.5px;
-  background:linear-gradient(90deg,#adff2f,#22d3ee);
-  -webkit-background-clip:text; -webkit-text-fill-color:transparent; background-clip:text;
-  position:relative; z-index:1; white-space:nowrap;
-}
-
-/* ── Antenna ── */
-.gf-chat-antenna {
-  position:absolute;
-  bottom:100%; left:50%; transform:translateX(-50%);
-  width:2.5px; height:14px;
-  background:linear-gradient(to top,#22d3ee,transparent);
-  border-radius:2px; z-index:2;
-}
-.gf-chat-antenna::before {
-  content:''; position:absolute;
-  top:-7px; left:50%; transform:translateX(-50%);
-  width:8px; height:8px; border-radius:50%;
-  background:#22d3ee;
-  box-shadow:0 0 10px #22d3ee,0 0 20px rgba(34,211,238,.5);
-  animation:gf-ant-pulse 1.4s ease-in-out infinite;
-}
-@keyframes gf-ant-pulse { 0%,100%{opacity:1;transform:translateX(-50%) scale(1)} 50%{opacity:.3;transform:translateX(-50%) scale(.6)} }
-
-/* ── Robot face (faceplate) ── */
-.gf-robot-face {
-  position:relative; z-index:1;
-  display:flex; flex-direction:column; align-items:center; gap:5px;
-  padding:5px 7px 4px;
-  background:rgba(34,211,238,.04);
-  border:1px solid rgba(34,211,238,.18);
-  border-radius:7px;
-  box-shadow:0 0 10px rgba(34,211,238,.07) inset;
-  overflow:hidden;
-}
-/* side ear panels */
-.gf-robot-face::before {
-  content:''; position:absolute;
-  top:20%; bottom:20%; left:-4px; right:-4px;
-  border-left:2px solid rgba(173,255,47,.35);
-  border-right:2px solid rgba(168,85,247,.35);
-  border-radius:3px; pointer-events:none;
-}
-/* scan line */
-.gf-robot-scan {
-  position:absolute; left:0; right:0; height:35%;
-  background:linear-gradient(transparent,rgba(34,211,238,.07),transparent);
-  animation:gf-scan 2.2s ease-in-out infinite; pointer-events:none; z-index:0;
-}
-@keyframes gf-scan { 0%{top:-35%} 100%{top:130%} }
-
-/* visor line above eyes */
-.gf-robot-visor {
-  width:100%; height:2px;
-  background:linear-gradient(90deg,transparent,rgba(34,211,238,.4),rgba(173,255,47,.3),transparent);
-  border-radius:1px; position:relative; z-index:1;
-}
-
-/* eyes */
-.gf-robot-eyes { display:flex; gap:9px; position:relative; z-index:1; }
-.gf-robot-eye {
-  width:10px; height:10px; border-radius:2px;
-  animation:gf-eye-blink 3.8s ease-in-out infinite;
-}
-.gf-eye-l {
-  background:linear-gradient(135deg,#adff2f,#22d3ee);
-  box-shadow:0 0 8px rgba(34,211,238,1),0 0 4px rgba(173,255,47,.8),0 0 16px rgba(34,211,238,.4);
-}
-.gf-eye-r {
-  background:linear-gradient(135deg,#22d3ee,#a855f7);
-  box-shadow:0 0 8px rgba(168,85,247,1),0 0 4px rgba(34,211,238,.7),0 0 16px rgba(168,85,247,.4);
-  animation-delay:.08s;
-}
-@keyframes gf-eye-blink {
-  0%,85%,100%{transform:scaleY(1)} 88%,94%{transform:scaleY(0.08)}
-}
-
-/* equalizer mouth */
-.gf-robot-mouth { display:flex; gap:2.5px; align-items:flex-end; position:relative; z-index:1; }
-.gf-robot-mouth span {
-  width:4px; min-height:2px; border-radius:1.5px 1.5px 0 0;
-  animation:gf-eq .7s ease-in-out infinite alternate;
-}
-.gf-robot-mouth span:nth-child(1){background:rgba(173,255,47,.5); height:3px;animation-delay:0s}
-.gf-robot-mouth span:nth-child(2){background:rgba(34,211,238,.65); height:6px;animation-delay:.12s}
-.gf-robot-mouth span:nth-child(3){background:rgba(168,85,247,.55); height:4px;animation-delay:.24s}
-.gf-robot-mouth span:nth-child(4){background:rgba(34,211,238,.5); height:7px;animation-delay:.08s}
-.gf-robot-mouth span:nth-child(5){background:rgba(173,255,47,.4); height:2px;animation-delay:.18s}
-@keyframes gf-eq { from{transform:scaleY(.3)} to{transform:scaleY(1)} }
+.gf-bot { position:absolute; left:50%; bottom:6px; width:70px; margin-left:-35px; overflow:visible; filter:drop-shadow(0 5px 6px rgba(0,0,0,.4)); }
+.gf-bot-head { transform-box:fill-box; transform-origin:50% 90%; animation:gf-bot-bob 5s ease-in-out infinite; }
+.gf-bot-eyes { transform:translate(var(--ex,0px),var(--ey,0px)); }
+.gf-bot-eyes rect { transform-box:fill-box; transform-origin:center; animation:gf-bot-blink 4.2s infinite; }
+.gf-bot-tip { animation:gf-bot-tip 1.8s ease-in-out infinite; }
 
 /* Panel — absolutely positioned above button, doesn't affect button layout */
 #gf-chat-panel {
   position:absolute;
-  bottom:calc(100% + 12px);
+  bottom:calc(100% + 26px);
   right:0;
   width:320px; border-radius:16px; overflow:hidden;
   border:1px solid rgba(255,255,255,.09);
@@ -870,9 +759,14 @@ AOS.init({ once: false, duration: 800, offset: 60, easing: 'ease-out-quart' });
 
 /* Mobile */
 @media(max-width:767px){
-  #gf-chat-widget { right:1.25rem; bottom:1.25rem; }
-  #gf-chat-panel { width:calc(100vw - 2.5rem); max-width:340px; max-height:55svh; }
+  .gf-fab { --s:54px; bottom:1.35rem; }
+  #gf-chat-widget { right:1rem; bottom:1.35rem; }
+  #gf-wa { right:calc(1rem + 66px); } #gf-wa i { font-size:31px; }
+  #gf-scroll-top { right:calc(1rem + 132px); }
+  .gf-bot { width:58px; margin-left:-29px; bottom:5px; }
+  #gf-chat-panel { width:calc(100vw - 2rem); max-width:340px; max-height:55svh; }
 }
+@media(prefers-reduced-motion:reduce){ .gf-fab, .gf-fab::before, .gf-fab * { animation:none !important; } }
 </style>
 
 <script>
@@ -1000,6 +894,8 @@ AOS.init({ once: false, duration: 800, offset: 60, easing: 'ease-out-quart' });
   window.addEventListener('scroll',()=>{
     const pct=window.scrollY/(document.body.scrollHeight-window.innerHeight)*100;
     bar.style.width=Math.min(pct,100)+'%';
+    const up=document.getElementById('gf-scroll-top');
+    if(up) up.style.setProperty('--gf-p',Math.min(pct,100).toFixed(1));
   },{passive:true});
 })();
 </script>
@@ -1094,9 +990,9 @@ window.addEventListener('load', function() {
 (function () {
   const cv = document.getElementById('gf-star-canvas');
   if (!cv) return;
-  const ctx = cv.getContext('2d');
+  const calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   let W, H, mx = -9999, my = -9999;
-  function resize() { W = cv.width = window.innerWidth; H = cv.height = window.innerHeight; }
+  function resize() { W = window.innerWidth; H = window.innerHeight; }
   resize();
   window.addEventListener('resize', resize);
   const stars = Array.from({ length: 200 }, () => ({
@@ -1106,27 +1002,46 @@ window.addEventListener('load', function() {
     twinkle: Math.random() * Math.PI * 2
   }));
   document.addEventListener('mousemove', e => { mx = e.clientX; my = e.clientY; });
-  (function draw() {
-    ctx.clearRect(0, 0, W, H);
+
+  /* Sections marked data-tone="light" have a coloured or white background:
+     the same stars turn dark there, so they stay visible and never move. */
+  const light = [...document.querySelectorAll('[data-tone]')];
+  window.gfSkies = window.gfSkies || [];
+  window.gfLightAt = function (x, y) {
+    for (const s of window.gfSkies) {
+      const r = s.cv.getBoundingClientRect();
+      if (y >= r.top && y < r.bottom && r.height) return s.light(x);
+    }
+    return light.some(el => { if (el.dataset.tone !== 'light') return false; const r = el.getBoundingClientRect(); return y >= r.top && y < r.bottom; });
+  };
+
+  function paint(canvas, top, isLight) {
+    const h = canvas === cv ? H : canvas.clientHeight;
+    if (canvas.width !== W || canvas.height !== h) { canvas.width = W; canvas.height = h; }
+    const ctx = canvas.getContext('2d');
+    ctx.clearRect(0, 0, W, h);
     stars.forEach(s => {
-      const px = s.x * W, py = s.y * H;
-      const dist = Math.hypot(px - mx, py - my);
-      const boost = Math.max(0, 1 - dist / 280) * .6;
-      s.twinkle += .014;
-      const a = Math.min(1, s.base + Math.sin(s.twinkle) * .18 + boost);
+      const px = s.x * W, py = s.y * H, dy = py - top;
+      if (dy < 0 || dy > h) return;
+      const boost = Math.max(0, 1 - Math.hypot(px - mx, py - my) / 280) * .6;
+      const a = Math.min(1, s.base + Math.sin(s.twinkle) * .18 + boost), dark = isLight(px, py);
       if (boost > .05) {
         ctx.beginPath();
-        ctx.arc(px, py, (s.r + boost * 2) * 2.5, 0, Math.PI * 2);
-        ctx.fillStyle = `rgba(34,211,238,${boost * .12})`;
+        ctx.arc(px, dy, (s.r + boost * 2) * 2.5, 0, Math.PI * 2);
+        ctx.fillStyle = dark ? `rgba(255,255,255,${boost * .55})` : `rgba(34,211,238,${boost * .12})`;
         ctx.fill();
       }
       ctx.beginPath();
-      ctx.arc(px, py, s.r + boost * 1.2, 0, Math.PI * 2);
-      ctx.fillStyle = boost > .06
-        ? `rgba(173,255,47,${a * .7})`
-        : `rgba(210,225,255,${a})`;
+      ctx.arc(px, dy, s.r + boost * 1.2, 0, Math.PI * 2);
+      ctx.fillStyle = dark ? `rgba(10,12,16,${a * .6})` : boost > .06 ? `rgba(173,255,47,${a * .7})` : `rgba(210,225,255,${a})`;
       ctx.fill();
     });
+  }
+  (function draw() {
+    if (!calm) stars.forEach(s => { s.twinkle += .014; });
+    const bands = light.filter(el => el.dataset.tone === 'light').map(el => el.getBoundingClientRect()).filter(r => r.bottom > 0 && r.top < H);
+    paint(cv, 0, (x, y) => bands.some(r => y >= r.top && y < r.bottom));
+    window.gfSkies.forEach(s => { const r = s.cv.getBoundingClientRect(); if (r.bottom > 0 && r.top < H) paint(s.cv, r.top, s.light); });
     requestAnimationFrame(draw);
   })();
 
@@ -1138,10 +1053,17 @@ window.addEventListener('load', function() {
       g.style.top  = e.clientY + 'px';
     });
   }
+  /* The G-Chat robot looks towards the pointer */
+  const bot = document.querySelector('.gf-bot');
+  if (bot) document.addEventListener('mousemove', e => {
+    const r = bot.getBoundingClientRect(), dx = e.clientX - r.left - r.width / 2, dy = e.clientY - r.top - r.height / 2, d = Math.hypot(dx, dy) || 1, k = Math.min(1, d / 160);
+    bot.style.setProperty('--ex', (dx / d * 5 * k).toFixed(1) + 'px');
+    bot.style.setProperty('--ey', (dy / d * 4 * k).toFixed(1) + 'px');
+  }, { passive: true });
 })();
 </script>
 
-<!-- Custom cursor JS -->
+<!-- Custom cursor JS: a dot inside a ring. The ring trails, stretches with speed and opens up over anything clickable. -->
 <script>
 (function(){
   if (window.matchMedia('(hover: none)').matches) return;
@@ -1149,26 +1071,31 @@ window.addEventListener('load', function() {
   const ring = document.getElementById('gf-cursor-ring');
   if (!dot || !ring) return;
 
-  let rx = -999, ry = -999, dx = -999, dy = -999;
+  let rx = -999, ry = -999, dx = -999, dy = -999, seen = false;
 
   document.addEventListener('mousemove', e => {
     dx = e.clientX; dy = e.clientY;
+    if (!seen) { seen = true; rx = dx; ry = dy; }
     dot.style.left = dx + 'px';
     dot.style.top  = dy + 'px';
   });
 
   (function animRing(){
-    rx += (dx - rx) * 0.12;
-    ry += (dy - ry) * 0.12;
+    const vx = (dx - rx) * 0.16, vy = (dy - ry) * 0.16, v = Math.min(Math.hypot(vx, vy) / 60, .45);
+    rx += vx; ry += vy;
     ring.style.left = rx + 'px';
     ring.style.top  = ry + 'px';
+    ring.style.setProperty('--r', Math.atan2(vy, vx) + 'rad');
+    ring.style.setProperty('--sx', 1 + v);
+    ring.style.setProperty('--sy', 1 - v * .6);
+    if (seen && window.gfLightAt) document.body.classList.toggle('gf-on-light', window.gfLightAt(dx, dy));
     requestAnimationFrame(animRing);
   })();
 
-  document.querySelectorAll('a,button,input,label,[role="button"]').forEach(el => {
-    el.addEventListener('mouseenter', () => document.body.classList.add('gf-hovering'));
-    el.addEventListener('mouseleave', () => document.body.classList.remove('gf-hovering'));
-  });
+  const hot = 'a,button,input,textarea,label,summary,[role="button"]';
+  document.addEventListener('mouseover', e => document.body.classList.toggle('gf-hovering', !!(e.target.closest && e.target.closest(hot))));
+  document.addEventListener('mousedown', () => document.body.classList.add('gf-press'));
+  document.addEventListener('mouseup', () => document.body.classList.remove('gf-press'));
 })();
 </script>
 

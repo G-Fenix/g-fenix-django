@@ -429,7 +429,7 @@ msgid "Avg. Load Time"
 msgstr "Ort. Yükleme"
 
 msgid "What We Build"
-msgstr "Ne İnşa Ediyoruz"
+msgstr "Neler yapıyoruz"
 
 msgid "QR Solutions for Every Venue"
 msgstr "Her Mekan için QR Çözümleri"
@@ -530,9 +530,7 @@ msgstr "Menünüzü Gönderin"
 msgid ""
 "Share your current menu as PDF, photo, or spreadsheet. We import everything "
 "for you."
-msgstr ""
-"Mevcut menünüzü PDF, fotoğraf veya elektronik tablo olarak paylaşın. Her "
-"şeyi sizin için içe aktarıyoruz."
+msgstr "Mevcut menünüzü PDF, fotoğraf ya da tablo olarak gönderin. Hepsini biz gireriz."
 
 msgid "We Design It"
 msgstr "Biz Tasarlıyoruz"
@@ -540,9 +538,7 @@ msgstr "Biz Tasarlıyoruz"
 msgid ""
 "We match your brand colours, fonts, and logo. You approve the look before we"
 " go live."
-msgstr ""
-"Marka renklerinizi, yazı tiplerinizi ve logonuzu eşleştiriyoruz. Canlıya "
-"geçmeden önce görünümü onaylıyorsunuz."
+msgstr "Marka renklerinizi, yazı tiplerinizi ve logonuzu kullanırız. Yayına almadan önce görünümü siz onaylarsınız."
 
 msgid "Get Your QR Codes"
 msgstr "QR Kodlarınızı Alın"
@@ -550,9 +546,7 @@ msgstr "QR Kodlarınızı Alın"
 msgid ""
 "We generate print-ready QR codes for each table, room, or location. Ready to"
 " stick and scan."
-msgstr ""
-"Her masa, oda veya konum için baskıya hazır QR kodlar oluşturuyoruz. "
-"Yapıştırmaya ve taramaya hazır."
+msgstr "Her masa, oda ya da alan için baskıya hazır QR kodlar üretiriz. Yapıştırın, okutmaya başlasınlar."
 
 msgid "Manage Yourself"
 msgstr "Kendiniz Yönetin"
@@ -560,9 +554,7 @@ msgstr "Kendiniz Yönetin"
 msgid ""
 "Log in to your admin panel and update prices, photos, or availability "
 "anytime — from your phone."
-msgstr ""
-"Yönetim panelinize giriş yapın ve fiyatları, fotoğrafları veya müsaitliği "
-"istediğiniz zaman — telefonunuzdan güncelleyin."
+msgstr "Yönetim panelinize girip fiyatı, fotoğrafı ya da stok durumunu istediğiniz an telefonunuzdan güncelleyin."
 
 msgid "Hotels & Spas"
 msgstr "Oteller ve Spalar"
@@ -860,7 +852,7 @@ msgstr ""
 msgid ""
 "Every step delivers a measurable output. Transparent, fast, and outcome-"
 "driven."
-msgstr "Her adım ölçülebilir bir çıktı sunar. Şeffaf, hızlı ve sonuç odaklı."
+msgstr "Her adımın sonunda elinizde ölçebileceğiniz bir şey olur. Şeffaf, hızlı ve sonuç odaklı."
 
 msgid "Discovery & Strategy"
 msgstr "Keşif ve Strateji"
@@ -868,12 +860,10 @@ msgstr "Keşif ve Strateji"
 msgid ""
 "Goals, audience, content map and success metrics. Technical scope and "
 "roadmap as output."
-msgstr ""
-"Hedefler, kitle, içerik haritası ve başarı ölçütleri. Teknik kapsam ve yol "
-"haritası çıktı olarak."
+msgstr "Hedefler, kitle, içerik haritası ve başarı ölçütleri. Bu adımın sonunda teknik kapsam ve yol haritası elinizde olur."
 
 msgid "QA & Approval"
-msgstr "QA ve Onay"
+msgstr "Kontrol ve Onay"
 
 msgid ""
 "Lighthouse, accessibility, cross-browser/device testing; form and checkout "
@@ -883,14 +873,12 @@ msgstr ""
 "akışı testleri."
 
 msgid "Launch & Aftercare"
-msgstr "Lansman ve Sonrası"
+msgstr "Yayın ve Sonrası"
 
 msgid ""
 "Go-live, monitoring and maintenance plan. First 14 days under close watch, "
 "rollback ready."
-msgstr ""
-"Canlıya geçiş, izleme ve bakım planı. İlk 14 gün yakın takip altında, geri "
-"alma hazır."
+msgstr "Yayına alma, izleme ve bakım planı. İlk 14 gün yakından takip ederiz, geri alma her an hazırdır."
 
 msgid "Technologies We Use"
 msgstr "Kullandığımız Teknolojiler"
@@ -1007,14 +995,12 @@ msgstr ""
 "sorularını yanıtlar ve planlı hatırlatıcılar gönderir."
 
 msgid "Wherever Your Customers Are"
-msgstr "Müşterilerinizin Olduğu Her Yerde"
+msgstr "Müşterileriniz Neredeyse Orada"
 
 msgid ""
 "We connect the bot to the channels you already use — no new apps for your "
 "customers."
-msgstr ""
-"Botu zaten kullandığınız kanallara bağlıyoruz — müşterileriniz için yeni "
-"uygulama yok."
+msgstr "Botu zaten kullandığınız kanallara bağlarız, müşterileriniz yeni bir uygulama öğrenmek zorunda kalmaz."
 
 msgid "WhatsApp Business"
 msgstr "WhatsApp Business"
@@ -1022,9 +1008,7 @@ msgstr "WhatsApp Business"
 msgid ""
 "The most-used messaging app in Europe and beyond. Your customers already "
 "have it — your bot meets them there."
-msgstr ""
-"Avrupa'da ve ötesinde en çok kullanılan mesajlaşma uygulaması. "
-"Müşterileriniz zaten sahip — botunuz onlarla orada buluşur."
+msgstr "Avrupa'da ve ötesinde en çok kullanılan mesajlaşma uygulaması. Müşterilerinizin telefonunda zaten var, botunuz onları orada karşılar."
 
 msgid "Official WhatsApp Business API"
 msgstr "Resmi WhatsApp Business API"
@@ -1042,33 +1026,29 @@ msgid "Most Requested"
 msgstr "En Çok İstenen"
 
 msgid "Website Widget"
-msgstr "Web Sitesi Widget'ı"
+msgstr "Site içi sohbet"
 
 msgid ""
 "A floating chat bubble embedded directly on your site — matches your brand, "
 "loads fast, works on mobile."
-msgstr ""
-"Doğrudan sitenize gömülü yüzen sohbet balonu — markanızla uyum sağlar, hızlı"
-" yüklenir, mobilde çalışır."
+msgstr "Sitenizin köşesinde duran bir sohbet balonu. Markanıza uyar, hızlı açılır, mobilde de çalışır."
 
 msgid "One script tag install"
-msgstr "Tek script etiketi kurulumu"
+msgstr "Tek satır kodla kurulum"
 
 msgid "Fully branded UI"
-msgstr "Tam markalı arayüz"
+msgstr "Tamamen markanıza göre görünüm"
 
 msgid "Proactive triggers"
-msgstr "Proaktif tetikleyiciler"
+msgstr "Doğru anda ilk sözü söyler"
 
 msgid ""
 "Great for tech-savvy audiences, internal tools, and communities. Supports "
 "rich buttons, files, and inline keyboards."
-msgstr ""
-"Teknoloji meraklısı kitlelere, dahili araçlara ve topluluklara harika. "
-"Zengin düğmeleri, dosyaları ve satır içi klavyeleri destekler."
+msgstr "Teknolojiye yatkın kitleler, ekip içi araçlar ve topluluklar için ideal. Düğme, dosya ve hazır klavye destekler."
 
 msgid "Inline keyboards"
-msgstr "Satır içi klavyeler"
+msgstr "Mesaj içi düğmeler"
 
 msgid "File & media sharing"
 msgstr "Dosya ve medya paylaşımı"
@@ -1082,18 +1062,16 @@ msgstr "Instagram DM"
 msgid ""
 "Auto-reply to story mentions, DMs, and comments. Turn your Instagram "
 "audience into booked appointments and paying customers."
-msgstr ""
-"Hikaye bahislerine, DM'lere ve yorumlara otomatik yanıt. Instagram kitlenizi"
-" rezervasyonlu randevulara ve ödeme yapan müşterilere dönüştürün."
+msgstr "Hikaye etiketlerine, mesajlara ve yorumlara otomatik yanıt. Instagram takipçilerinizi randevuya ve müşteriye dönüştürün."
 
 msgid "Story mention replies"
-msgstr "Hikaye bahis yanıtları"
+msgstr "Hikaye etiketine yanıt"
 
 msgid "Comment auto-response"
-msgstr "Yorum otomatik yanıtı"
+msgstr "Yoruma otomatik yanıt"
 
 msgid "DM flows"
-msgstr "DM akışları"
+msgstr "Mesaj akışları"
 
 msgid "Try It Now"
 msgstr "Şimdi Deneyin"
@@ -1236,25 +1214,25 @@ msgid "Bot vs No Bot"
 msgstr "Botlu mu, Botsuz mu?"
 
 msgid "What changes when a chatbot handles your front line."
-msgstr "Bir chatbot ön hattınızı yönettiğinde neler değişir."
+msgstr "Müşteriyi önce chatbot karşılayınca neler değişiyor?"
 
 msgid "Without a Bot"
-msgstr "Bot Olmadan"
+msgstr "Botsuz"
 
 msgid "Enquiries missed after hours"
-msgstr "Mesai sonrası kaçırılan sorular"
+msgstr "Mesai sonrası gelen sorular kaçar"
 
 msgid "Staff answer same questions daily"
-msgstr "Personel her gün aynı soruları yanıtlar"
+msgstr "Ekip her gün aynı soruları yanıtlar"
 
 msgid "Leads go cold waiting for a reply"
-msgstr "Potansiyel müşteriler yanıt beklerken soğur"
+msgstr "Cevap bekleyen müşteri vazgeçer"
 
 msgid "Booking errors and double-bookings"
-msgstr "Rezervasyon hataları ve çift rezervasyon"
+msgstr "Rezervasyon hataları ve çakışmalar olur"
 
 msgid "No data on what customers ask"
-msgstr "Müşterilerin ne sorduğuna dair veri yok"
+msgstr "Müşteri en çok ne soruyor, bilinmez"
 
 msgid "Response time: hours or days"
 msgstr "Yanıt süresi: saatler veya günler"
@@ -1263,19 +1241,19 @@ msgid "With G‑Bot"
 msgstr "G‑Bot ile"
 
 msgid "Handled 24/7, even on holidays"
-msgstr "Tatillerde bile 7/24 yanıtlanır"
+msgstr "7/24 yanıt verir, tatilde bile"
 
 msgid "Bot handles 87% without human help"
 msgstr "Bot %87'sini insan yardımı olmadan yanıtlar"
 
 msgid "Instant reply, lead captured in seconds"
-msgstr "Anında yanıt, saniyeler içinde potansiyel müşteri yakalanır"
+msgstr "Anında yanıt verir, talebi saniyeler içinde kaydeder"
 
 msgid "Calendar sync prevents conflicts"
-msgstr "Takvim senkronizasyonu çakışmaları önler"
+msgstr "Takvimle eşleşir, çakışma olmaz"
 
 msgid "Full analytics on every conversation"
-msgstr "Her konuşmada tam analitik"
+msgstr "Her konuşmanın kaydı ve raporu elinizde olur"
 
 msgid "Response time: under 1 second"
 msgstr "Yanıt süresi: 1 saniyenin altında"
@@ -1383,7 +1361,7 @@ msgstr ""
 "döneceğiz."
 
 msgid "Partner with Us"
-msgstr "Bizimle Ortak Olun"
+msgstr "Ortak Olun"
 
 # â”€â”€ OUR VISION
 # â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
@@ -1479,33 +1457,25 @@ msgstr "Geleceğimizin üç sütunu"
 msgid ""
 "These are the areas we are investing in most — because we believe they "
 "represent the biggest opportunity to help people."
-msgstr ""
-"Bunlar en çok yatırım yaptığımız alanlardır — çünkü insanlara yardım etmek "
-"için en büyük fırsatı temsil ettiklerine inanıyoruz."
+msgstr "En çok bu üç alana yatırım yapıyoruz, çünkü insanlara en çok burada yardım edebileceğimize inanıyoruz."
 
 msgid "AI for Everyone"
-msgstr "Herkes için AI"
+msgstr "Herkes için yapay zeka"
 
 msgid ""
 "We're building AI tools that are practical, explainable and affordable for "
 "small and medium businesses — not just tech giants. Intelligent automation "
 "that your team can actually use and trust."
-msgstr ""
-"Yalnızca teknoloji devleri için değil, küçük ve orta işletmeler için pratik,"
-" açıklanabilir ve uygun fiyatlı AI araçları inşa ediyoruz. Ekibinizin "
-"gerçekten kullanıp güvenebileceği akıllı otomasyon."
+msgstr "Yalnızca teknoloji devleri için değil, küçük ve orta ölçekli işletmeler için de kullanışlı, açıklanabilir ve bütçeye uygun yapay zeka araçları kuruyoruz. Ekibinizin gerçekten kullanacağı ve güveneceği türden."
 
 msgid "International Scale"
-msgstr "Uluslararası Ölçek"
+msgstr "Sınırları Aşan Ürünler"
 
 msgid ""
 "Our products are built multilingual and multi-currency from day one. We're "
 "expanding our client base across Europe, with a focus on Spain, Bulgaria, "
 "Turkey and the UK — and growing further."
-msgstr ""
-"Ürünlerimiz başından itibaren çok dilli ve çok para birimli inşa edilmiştir."
-" Müşteri tabanımızı İspanya, Bulgaristan, Türkiye ve Birleşik Krallık'a "
-"odaklanarak Avrupa genelinde genişletiyoruz — ve daha da büyüyoruz."
+msgstr "Ürünlerimiz ilk günden çok dilli ve çok para birimli. Avrupa'da İspanya, Bulgaristan, Türkiye ve Birleşik Krallık öncelikli olmak üzere büyüyoruz."
 
 msgid "Human-Centred Tech"
 msgstr "İnsan Merkezli Teknoloji"
@@ -1514,10 +1484,7 @@ msgid ""
 "Every product we build is evaluated by one question: does this genuinely "
 "help the person using it? We focus on usability, accessibility and real-"
 "world outcomes — not feature lists."
-msgstr ""
-"İnşa ettiğimiz her ürün bir soruyla değerlendirilir: bu gerçekten kullananı "
-"yardımcı oluyor mu? Özellik listelerine değil, kullanılabilirliğe, "
-"erişilebilirliğe ve gerçek dünya sonuçlarına odaklanıyoruz."
+msgstr "Kurduğumuz her ürüne tek soru sorarız: kullanan kişiye gerçekten yardım ediyor mu? Özellik listesine değil, kullanım kolaylığına, erişilebilirliğe ve gerçek sonuca bakarız."
 
 msgid "Be part of the vision"
 msgstr "Vizyonun Parçası Olun"
@@ -1561,14 +1528,12 @@ msgid "What We Do"
 msgstr "Ne Yapıyoruz"
 
 msgid "Three ways we make an impact"
-msgstr "Etki yarattığımız üç yol"
+msgstr "Üç alanda fark yaratıyoruz"
 
 msgid ""
 "Everything we do flows from one belief: technology should simplify, not "
 "complicate."
-msgstr ""
-"Yaptığımız her şey tek bir inançtan kaynaklanır: teknoloji "
-"karmaşıklaştırmamalı, basitleştirmeli."
+msgstr "Yaptığımız her şey tek bir inançtan doğuyor: teknoloji işi zorlaştırmamalı, kolaylaştırmalı."
 
 msgid "Web Applications"
 msgstr "Web Uygulamaları"
@@ -1577,18 +1542,12 @@ msgid ""
 "We design and build full-stack web apps — business websites, e-commerce "
 "platforms, custom admin panels and SaaS tools — that solve real problems and"
 " ship on time."
-msgstr ""
-"Gerçek problemleri çözen ve zamanında teslim edilen tam yığın web "
-"uygulamaları tasarlıyor ve inşa ediyoruz — kurumsal web siteleri, e-ticaret "
-"platformları, özel yönetim panelleri ve SaaS araçları."
+msgstr "Gerçek sorunları çözen ve zamanında yayına giren web uygulamaları tasarlayıp kuruyoruz: kurumsal siteler, mağazalar, özel yönetim panelleri ve SaaS araçları."
 
 msgid ""
 "We turn messy spreadsheets and siloed databases into clear insights and "
 "automated dashboards. Growth decisions backed by data, not guesswork."
-msgstr ""
-"Dağınık elektronik tabloları ve izole veritabanlarını net içgörülere ve "
-"otomatik panolara dönüştürüyoruz. Tahmin değil, veri destekli büyüme "
-"kararları."
+msgstr "Dağınık tabloları ve birbirinden kopuk veritabanlarını net bilgilere ve otomatik panolara dönüştürüyoruz. Büyüme kararlarınız tahmine değil veriye dayanır."
 
 msgid "AI & Automation"
 msgstr "AI ve Otomasyon"
@@ -1596,9 +1555,7 @@ msgstr "AI ve Otomasyon"
 msgid ""
 "Intelligent chatbots, automated workflows and AI-assisted analysis tools "
 "that save your team hours every week and keep you ahead of the curve."
-msgstr ""
-"Ekibinizin her hafta saatlerini kurtaran ve sizi eğrinin önünde tutan akıllı"
-" chatbotlar, otomatik iş akışları ve AI destekli analiz araçları."
+msgstr "Ekibinize her hafta saatler kazandıran ve sizi bir adım önde tutan chatbotlar, otomatik iş akışları ve yapay zeka destekli analiz araçları."
 
 msgid "Projects delivered"
 msgstr "Teslim edilen proje"
@@ -1621,9 +1578,7 @@ msgstr "Temel Değerlerimiz"
 msgid ""
 "The principles that shape every line of code we write and every conversation"
 " we have with a client."
-msgstr ""
-"Yazdığımız her satır kodu ve bir müşteriyle yaptığımız her konuşmayı "
-"şekillendiren ilkeler."
+msgstr "Yazdığımız her satır kodu ve müşterilerimizle yaptığımız her konuşmayı bu ilkeler belirler."
 
 msgid "Simplicity First"
 msgstr "Önce Basitlik"
@@ -1631,42 +1586,31 @@ msgstr "Önce Basitlik"
 msgid ""
 "We resist unnecessary complexity. Every feature we build has a clear "
 "purpose, and if it doesn't make the user's life simpler, we don't ship it."
-msgstr ""
-"Gereksiz karmaşıklığa direniyoruz. İnşa ettiğimiz her özelliğin net bir "
-"amacı vardır ve kullanıcının hayatını basitleştirmiyorsa onu göndermiyoruz."
+msgstr "Gereksiz karmaşıklıktan kaçınırız. Kurduğumuz her özelliğin net bir amacı vardır. Kullananın işini kolaylaştırmıyorsa yayına almayız."
 
 msgid "Radical Transparency"
-msgstr "Radikal Şeffaflık"
+msgstr "Tam Şeffaflık"
 
 msgid ""
 "No hidden costs, no surprise pivots. We tell our clients exactly what we're "
 "building, when it'll be ready and why we made each decision."
-msgstr ""
-"Gizli maliyet yok, sürpriz dönüş yok. Müşterilerimize tam olarak ne inşa "
-"ettiğimizi, ne zaman hazır olacağını ve her kararı neden aldığımızı "
-"söylüyoruz."
+msgstr "Gizli maliyet yok, sürpriz yok. Ne kurduğumuzu, ne zaman hazır olacağını ve her kararı neden aldığımızı açıkça söyleriz."
 
 msgid "Speed with Quality"
-msgstr "Kaliteli Hız"
+msgstr "Hız ve Kalite Birlikte"
 
 msgid ""
 "We move fast because we plan well. Good architecture means you can iterate "
 "quickly without breaking things — and users never have to wait."
-msgstr ""
-"İyi planladığımız için hızlı hareket ediyoruz. İyi mimari, şeyleri bozmadan "
-"hızla yineleme yapabileceğiniz anlamına gelir — ve kullanıcılar hiç beklemek"
-" zorunda kalmaz."
+msgstr "Hızlıyız çünkü iyi planlarız. İyi bir mimari, bir şeyi bozmadan hızla geliştirmeyi sağlar. Kullanıcı da beklemez."
 
 msgid "Impact at Scale"
-msgstr "Ölçekte Etki"
+msgstr "Yarını Düşünmek"
 
 msgid ""
 "We think beyond the single client. Every tool we build is designed to be "
 "maintained, extended and scaled — today's project is tomorrow's platform."
-msgstr ""
-"Tek bir müşterinin ötesinde düşünüyoruz. İnşa ettiğimiz her araç "
-"bakılabilir, genişletilebilir ve ölçeklenebilir olacak şekilde "
-"tasarlanmıştır — bugünkü proje yarının platformudur."
+msgstr "Yalnızca bugünkü işi düşünmeyiz. Kurduğumuz her araç bakımı yapılabilir, geliştirilebilir ve büyüyebilir olsun isteriz. Bugünkü proje, yarının platformudur."
 
 msgid "Ready to make an impact?"
 msgstr "Etki yaratmaya hazır mısınız?"
@@ -2051,13 +1995,13 @@ msgstr ""
 "uygulamalarına kadar son teknoloji inovasyonları keşfettik."
 
 msgid "Attendees"
-msgstr "Katılımcı"
+msgstr "Ziyaretçi"
 
 msgid "Exhibitors"
-msgstr "Sergileyici"
+msgstr "Katılımcı firma"
 
 msgid "AI Innovation"
-msgstr "AI İnovasyonu"
+msgstr "Yapay zeka standından"
 
 msgid "Curated Reading"
 msgstr "Seçilmiş Okuma"
@@ -2295,7 +2239,7 @@ msgid "Hi! How can I help you today?"
 msgstr "Merhaba! Bugün size nasıl yardımcı olabilirim?"
 
 msgid "Where is my order #4821?"
-msgstr "#4821 numaralı sipariş nerede?"
+msgstr "#4821 numaralı siparişim nerede?"
 
 msgid "Let me check that for you... 🔍"
 msgstr "Hemen kontrol edeyim... 🔍"
@@ -2308,16 +2252,16 @@ msgid "Track here: dhl.com/track/4821"
 msgstr "Takip et: dhl.com/track/4821"
 
 msgid "Perfect thanks!"
-msgstr "Mükemmel, teşekkürler!"
+msgstr "Harika, teşekkürler!"
 
 msgid "Happy to help! Anything else? 😊"
-msgstr "Yardımcı olmaktan memnuniyet duydum! Başka bir şey? 😊"
+msgstr "Rica ederim! Başka bir sorunuz var mı? 😊"
 
 msgid "Hi! Interested in our services?"
 msgstr "Merhaba! Hizmetlerimizle ilgileniyor musunuz?"
 
 msgid "Yes, tell me more"
-msgstr "Evet, daha fazla anlatın"
+msgstr "Evet, biraz anlatır mısınız?"
 
 msgid "What kind of project are you planning?"
 msgstr "Ne tür bir proje planlıyorsunuz?"
@@ -2488,7 +2432,7 @@ msgid "Tracking"
 msgstr "Takip"
 
 msgid "Build"
-msgstr "İnşa Et"
+msgstr "Kurulum"
 
 msgid "Data"
 msgstr "Veri"
@@ -2599,10 +2543,7 @@ msgid ""
 "Seeing the technologies shaping the future up close was truly inspiring. The"
 " scale, the energy, the sheer density of innovation — MWC reminded us "
 "exactly why we do what we do at G‑Fenix."
-msgstr ""
-"Geleceği şekillendiren teknolojileri bu kadar yakından görmek gerçekten "
-"ilham vericiydi. Bu ölçek, bu enerji, inovasyonun yoğunluğu — MWC bize "
-"G-Fenix'te neden var olduğumuzu tam olarak hatırlattı."
+msgstr "Geleceği şekillendiren teknolojileri bu kadar yakından görmek ilham vericiydi. Ölçeği, enerjisi ve yeniliklerin yoğunluğuyla MWC, G‑Fenix'te bu işi neden yaptığımızı bize yeniden hatırlattı."
 
 msgid "Robotics & AI"
 msgstr "Robotik ve AI"
@@ -2639,9 +2580,7 @@ msgid ""
 "Explore the fundamentals of AI and its growing role in our lives and "
 "industries. A comprehensive primer from Google Cloud covering ML to neural "
 "networks."
-msgstr ""
-"AI'nin temellerini ve hayatımızdaki artan rolünü keşfedin. Google Cloud'dan "
-"ML'den sinir ağlarına kapsamlı bir başlangıç rehberi."
+msgstr "Yapay zekanın temelleri ve hayatımızdaki yeri. Google Cloud'dan, makine öğreniminden sinir ağlarına uzanan kapsamlı bir başlangıç rehberi."
 
 msgid "Python for Automation"
 msgstr "Otomasyon için Python"
@@ -2649,40 +2588,32 @@ msgstr "Otomasyon için Python"
 msgid ""
 "Learn how Python simplifies tasks and accelerates workflows through "
 "scripting."
-msgstr ""
-"Python'un betik yazımıyla görevleri nasıl basitleştirdiğini ve iş akışlarını"
-" nasıl hızlandırdığını öğrenin."
+msgstr "Python küçük betiklerle işleri nasıl kolaylaştırıyor ve hızlandırıyor, öğrenin."
 
 msgid "Insights, case studies and news from Azure's AI division."
-msgstr "Azure'un AI bölümünden içgörüler, vaka çalışmaları ve haberler."
+msgstr "Azure'un yapay zeka ekibinden yazılar, örnek projeler ve haberler."
 
 msgid "Stories and insights from data science practitioners around the world."
-msgstr ""
-"Dünya genelindeki veri bilimi uygulayıcılarından hikayeler ve içgörüler."
+msgstr "Dünyanın her yerinden veri bilimcilerin yazıları."
 
 msgid ""
 "Share and discover projects, code and dev experiences from a global "
 "community."
-msgstr ""
-"Küresel topluluktan projeler, kodlar ve geliştirici deneyimleri paylaşın ve "
-"keşfedin."
+msgstr "Küresel bir topluluktan projeler, kodlar ve geliştirici deneyimleri."
 
 msgid ""
 "Cutting-edge advancements in artificial intelligence from the frontier lab."
-msgstr "Öncü laboratuvardan yapay zekadaki son gelişmeler."
+msgstr "Yapay zekadaki en yeni gelişmeler, doğrudan geliştiren ekipten."
 
 msgid "Technical deep dives and real-world use cases from Google Cloud."
-msgstr ""
-"Google Cloud'dan teknik incelemeler ve gerçek dünya kullanım senaryoları."
+msgstr "Google Cloud'dan teknik yazılar ve gerçek kullanım örnekleri."
 
 msgid ""
 "In-depth Python tutorials on everything from automation to web development."
-msgstr "Otomasyondan web geliştirmeye derinlemesine Python eğitimleri."
+msgstr "Otomasyondan web geliştirmeye uygulamalı Python dersleri."
 
 msgid "Discover how ERP data powers smarter decisions with BI dashboards."
-msgstr ""
-"ERP verilerinin BI panolarıyla daha akıllı kararları nasıl desteklediğini "
-"keşfedin."
+msgstr "ERP verisinin BI panolarıyla nasıl daha iyi kararlara dönüştüğünü görün."
 
 msgid "Business Analysis & Data Analytics"
 msgstr "İş Analizi ve Veri Analitiği"
@@ -2907,7 +2838,7 @@ msgid "Your Inventory"
 msgstr "Tam Kontrol"
 
 msgid "Real-time stock level tracking"
-msgstr "Gerçek zamanlı stok seviyesi takibi"
+msgstr "Anlık stok takibi"
 
 msgid "Low-stock and expiry alerts"
 msgstr "Düşük stok ve son kullanma tarihi uyarıları"
@@ -2971,7 +2902,7 @@ msgid "Custom Django store or Shopify storefront"
 msgstr "Özel Django mağazası veya Shopify vitrin"
 
 msgid "Payment gateway integration (Stripe, iyzico, Paytr)"
-msgstr "Ödeme geçidi entegrasyonu (Stripe, iyzico, Paytr)"
+msgstr "Ödeme altyapısı bağlantısı (Stripe, iyzico, PayTR)"
 
 msgid "Product pages, collections, filters and search"
 msgstr "Ürün sayfaları, koleksiyonlar, filtreler ve arama"
@@ -2980,7 +2911,7 @@ msgid "Shopify theme development and app integration"
 msgstr "Shopify tema geliştirme ve uygulama entegrasyonu"
 
 msgid "Analytics, funnels and conversion tracking"
-msgstr "Analitik, huniler ve dönüşüm takibi"
+msgstr "Analitik, satış hunisi ve dönüşüm takibi"
 
 msgid "Django Store"
 msgstr "Django Mağazası"
@@ -3039,9 +2970,7 @@ msgstr "(1 hafta)"
 msgid ""
 "Wireframes → UI kit → responsive screens. Early prototype for quick feedback"
 " loops."
-msgstr ""
-"Wireframe'ler → UI kiti → duyarlı ekranlar. Hızlı geri bildirim döngüleri "
-"için erken prototip."
+msgstr "Taslak, arayüz seti, her ekrana uyan sayfalar. Erken bir prototiple hızlıca geri bildirim alırız."
 
 msgid "Design system and components"
 msgstr "Tasarım sistemi ve bileşenler"
@@ -3055,9 +2984,7 @@ msgstr "(1–2 hafta)"
 msgid ""
 "Django + PostgreSQL, clean URLs, SEO foundations, key integrations and "
 "content templates."
-msgstr ""
-"Django + PostgreSQL, temiz URL'ler, SEO temelleri, temel entegrasyonlar ve "
-"içerik şablonları."
+msgstr "Django ve PostgreSQL, temiz adresler, SEO temeli, gerekli entegrasyonlar ve içerik şablonları."
 
 msgid "Continuous deploy to staging"
 msgstr "Hazırlama ortamına sürekli dağıtım"
@@ -3714,7 +3641,7 @@ msgid "Start a project"
 msgstr "Proje başlat"
 
 msgid "See what we build"
-msgstr "Ne inşa ettiğimizi gör"
+msgstr "Neler yaptığımızı gör"
 
 msgid "BUILT IN BARCELONA"
 msgstr "BARSELONA'DA İNŞA"
@@ -3824,7 +3751,7 @@ msgid "THE COLD ONES"
 msgstr "SOĞUK OLANLAR"
 
 msgid "All slides, zero warmth"
-msgstr "Slaytlar dolu, sıcaklık sıfır"
+msgstr "Slayt çok, sıcaklık yok"
 
 msgid ""
 "Deeply technical, but they speak a language you don't. You end up with data "
@@ -3837,7 +3764,7 @@ msgid "THE SHALLOW ONES"
 msgstr "YÜZEYSEL OLANLAR"
 
 msgid "Pretty sites, no spine"
-msgstr "Güzel siteler, sıfır omurga"
+msgstr "Site güzel, omurga yok"
 
 msgid ""
 "Friendly and polished, but no technical muscle to hold a real project "
@@ -3855,9 +3782,7 @@ msgstr "boşluktayız."
 msgid ""
 "The depth of a serious consultancy, told so you actually understand it — "
 "with people who genuinely care."
-msgstr ""
-"Ciddi bir danışmanlığın derinliği, ama gerçekten anlayacağınız şekilde "
-"anlatılmış — ve gerçekten önemseyenler tarafından."
+msgstr "Ciddi bir danışmanlığın derinliği, gerçekten anlayacağınız dilde ve sizi gerçekten umursayan insanlardan."
 
 msgid "THE TEAM"
 msgstr "EKİBİMİZ"
@@ -3880,9 +3805,7 @@ msgstr "VERİ · AI · STRATEJİ"
 msgid ""
 "She lands the technology. 10+ years turning complexity into something people"
 " understand and use."
-msgstr ""
-"Teknolojiyi hayata geçirir. 10+ yıldır karmaşıklığı insanların "
-"anlayabileceği ve kullanabileceği bir şeye dönüştürüyor."
+msgstr "Teknolojiyi ayağı yere basan bir işe çeviriyor. 10 yılı aşkın süredir karmaşığı insanların anladığı ve kullandığı hale getiriyor."
 
 msgid "DEVELOPMENT · WEB"
 msgstr "GELİŞTİRME · WEB"
@@ -3890,9 +3813,7 @@ msgstr "GELİŞTİRME · WEB"
 msgid ""
 "Discipline made product. From the tatami to the codebase — clean, demanding,"
 " no shortcuts."
-msgstr ""
-"Disiplinden ürün doğar. Tatamiden kod tabanına — temiz, talepkâr, kestirme "
-"yok."
+msgstr "Disiplin ürüne dönüştü. Tatamiden kod tabanına aynı titizlik: temiz iş, yüksek standart, kestirme yok."
 
 # â”€â”€ WEB GELÄ°ÅžTÄ°RME SAYFASI – YENÄ° STRINGLER
 # â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
@@ -3948,7 +3869,7 @@ msgstr ""
 "çok kullanıcılı ve işletmenizin ihtiyacına göre basit ya da ayrıntılı."
 
 msgid "Role-based access for staff and managers"
-msgstr "Personel ve yöneticiler için rol tabanlı erişim"
+msgstr "Personel ve yöneticiler için role göre yetki"
 
 msgid "03 — Multilingual Support"
 msgstr "03 — Çok Dilli Destek"
@@ -4003,14 +3924,12 @@ msgid "Five steps."
 msgstr "Beş adım."
 
 msgid "One working product."
-msgstr "Tek çalışan ürün."
+msgstr "Çalışan tek ürün."
 
 msgid ""
 "Lighthouse, accessibility, cross-browser and device testing — form and "
 "checkout flow validation."
-msgstr ""
-"Lighthouse, erişilebilirlik, çapraz tarayıcı ve cihaz testi — form ve ödeme "
-"akışı doğrulaması."
+msgstr "Hız, erişilebilirlik, farklı tarayıcı ve cihaz testleri. Formları ve ödeme akışını baştan sona deneriz."
 
 msgid "Speed kills bounce rates, not traffic"
 msgstr "Hız geri dönme oranını öldürür, trafiği değil"
@@ -4261,90 +4180,82 @@ msgid "THE SPREADSHEET MAZE"
 msgstr "EXCEL LABİRENTİ"
 
 msgid "Everything lives in ten files"
-msgstr "Her şey on farklı dosyada"
+msgstr "Her şey on ayrı dosyada"
 
 msgid ""
 "Numbers are scattered across spreadsheets and tools, and no two reports "
 "agree. You spend more time reconciling than deciding."
-msgstr ""
-"Rakamlar elektronik tablolara ve araçlara dağılmış, hiçbir iki rapor "
-"uyuşmuyor. Karar vermekten çok uzlaştırmayla zaman geçiriyorsunuz."
+msgstr "Rakamlar tablolara ve araçlara dağılmış, iki rapor birbirini tutmuyor. Karar vermekten çok rakam tutturmaya zaman harcıyorsunuz."
 
 msgid "NO SINGLE SOURCE OF TRUTH"
 msgstr "TEK BİR DOĞRULUK KAYNAĞI YOK"
 
 msgid "Reports take days"
-msgstr "Raporlar günler alıyor"
+msgstr "Rapor günler sürüyor"
 
 msgid ""
 "Every team has its own version of the truth. Pulling a simple report means "
 "chasing people and copy-pasting by hand."
-msgstr ""
-"Her ekibin kendi doğru versiyonu var. Basit bir rapor almak, insanları "
-"kovalamak ve elle kopyalamak anlamına geliyor."
+msgstr "Her ekibin kendi doğrusu var. Basit bir rapor için bile insanların peşinden koşup elle kopyala yapıştır yapıyorsunuz."
 
 msgid "TOOLS, NO ADOPTION"
 msgstr "ARAÇLAR VAR, KULLANAN YOK"
 
 msgid "You bought BI nobody opens"
-msgstr "Kimsenin açmadığı BI satın aldınız"
+msgstr "BI aldınız ama kimse açmıyor"
 
 msgid ""
 "There's a dashboard somewhere, but it's confusing, out of date, or answers "
 "questions nobody asked. So people go back to Excel."
-msgstr ""
-"Bir yerlerde bir dashboard var ama kafa karıştırıcı, güncel değil ya da "
-"kimsenin sormadığı soruları yanıtlıyor. Bu yüzden herkes Excel'e dönüyor."
+msgstr "Bir yerlerde bir pano var ama ya karışık, ya eski, ya da kimsenin sormadığı soruları yanıtlıyor. Herkes de Excel'e dönüyor."
 
 msgid "WHAT YOU GET"
 msgstr "NE KAZANIRSINIZ"
 
 msgid ""
 "Clarity first. Then the right tools — only where they earn their place."
-msgstr "Önce netlik. Sonra doğru araçlar — yalnızca kazandıkları yerde."
+msgstr "Önce netlik, sonra gerçekten işe yarayan araçlar"
 
 msgid ""
 "We don't push platforms or sell licences. We start from your questions, map "
 "what exists, and build only what moves you forward."
-msgstr ""
-"Platform dayatmıyor ya da lisans satmıyoruz. Sorularınızdan başlıyor, mevcut"
-" olanı haritalıyor ve sizi ilerletecek olanı inşa ediyoruz."
+msgstr "Platform dayatmıyor, lisans satmıyoruz. Sorularınızdan başlar, elinizdekini haritalar, yalnızca sizi ileri taşıyacak olanı kurarız."
 
 msgid "A clear map of your data"
 msgstr "Verinizin net haritası"
 
 msgid "sources, owners, quality and gaps, in plain language."
-msgstr "kaynaklar, sahipler, kalite ve boşluklar — sade bir dille."
+msgstr "Kaynaklar, sahipler, kalite ve boşluklar, sade bir dille."
 
 msgid "The metrics that matter"
-msgstr "Önemli metrikler"
+msgstr "Gerçekten önemli rakamlar"
 
 msgid "defined with you, tied to real business questions."
-msgstr "sizinle tanımlanmış, gerçek iş sorularına bağlı."
+msgstr "Sizinle birlikte tanımlanır, gerçek iş sorularınıza bağlanır."
 
 msgid "Governance & quality basics"
 msgstr "Yönetişim ve kalite temelleri"
 
 msgid "enough structure to keep the data trustworthy."
-msgstr "veriyi güvenilir tutacak kadar yapı."
+msgstr "Veriye güvenmenize yetecek kadar düzen, fazlası değil."
 
 msgid "One agreed source of truth"
-msgstr "Üzerinde anlaşılmış tek doğruluk kaynağı"
+msgstr "Herkesin kabul ettiği tek kaynak"
 
 msgid "so the numbers finally match across teams."
-msgstr "ekipler arasında rakamlar nihayet örtüşsün diye."
+msgstr "Rakamlar sonunda bütün ekiplerde aynı çıkar."
 
 msgid "Reports people actually use"
 msgstr "İnsanların gerçekten kullandığı raporlar"
 
 msgid "clean dashboards in Power BI or Qlik."
-msgstr "Power BI veya Qlik'te temiz panolar."
+msgstr "Power BI ya da Qlik üzerinde sade panolar."
 
 msgid "A practical roadmap"
-msgstr "Pratik bir yol haritası"
+msgstr "Uygulanabilir bir yol haritası"
 
 msgid "what to fix first, what can wait, and why."
-msgstr "önce neyin düzeltileceği, neyin bekleyebileceği ve neden."
+msgstr "Önce ne düzelecek, ne bekleyebilir ve neden."
 
 msgid "HOW IT WORKS"
 msgstr "NASIL ÇALIŞIR"
@@ -4356,7 +4267,7 @@ msgid "to decisions you trust."
 msgstr "güvendiğiniz kararlara."
 
 msgid "Listen"
-msgstr "Dinle"
+msgstr "Dinleme"
 
 msgid ""
 "We start with your business questions, not your tables. What decisions are "
@@ -4371,43 +4282,34 @@ msgstr "Haritalama"
 msgid ""
 "We audit what exists — sources, quality, owners, gaps. The honest picture, "
 "no surprises later."
-msgstr ""
-"Mevcut olanı denetliyoruz — kaynaklar, kalite, sahipler, boşluklar. Dürüst "
-"tablo, sonradan sürpriz yok."
+msgstr "Elinizde ne varsa inceleriz: kaynaklar, kalite, sahipler, eksikler. Tablo neyse onu gösteririz, sonradan sürpriz çıkmaz."
 
 msgid ""
 "We model the data, define the metrics, and ship reports that answer the "
 "questions you started with."
-msgstr ""
-"Veriyi modelliyoruz, metrikleri tanımlıyoruz ve başladığınız soruları "
-"yanıtlayan raporları teslim ediyoruz."
+msgstr "Veriyi modeller, metrikleri tanımlar, en başta sorduğunuz soruları yanıtlayan raporları teslim ederiz."
 
 msgid "Embed"
-msgstr "Aktarım"
+msgstr "Devretme"
 
 msgid ""
 "We train your team, document everything, and hand over control. You own it, "
 "not us."
-msgstr ""
-"Ekibinizi eğitiyoruz, her şeyi belgeliyoruz ve kontrolü devrediyoruz. Sahibi"
-" sizsiniz, biz değil."
+msgstr "Ekibinizi eğitir, her şeyi belgeler ve kontrolü size bırakırız. Sahibi biz değiliz, sizsiniz."
 
 msgid "FAQ"
 msgstr "SSS"
 
 msgid "The questions clients actually ask."
-msgstr "Müşterilerin gerçekten sorduğu sorular."
+msgstr "Müşterilerimizin gerçekten sorduğu sorular"
 
 msgid "We're small — isn't this overkill?"
-msgstr "Küçük bir şirketiz — bu abartılı değil mi?"
+msgstr "Küçük bir şirketiz, bu bize fazla değil mi?"
 
 msgid ""
 "No. For smaller teams most of the value is clarity, not big tooling. We "
 "start from what you already have and only add what pays for itself."
-msgstr ""
-"Hayır. Küçük ekipler için değerin büyük kısmı netlikten geliyor, büyük "
-"araçlardan değil. Elinizdekileriyle başlıyor ve yalnızca kendini karşılayan "
-"şeyleri ekliyoruz."
+msgstr "Hayır. Küçük ekiplerde değerin çoğu büyük araçlardan değil netlikten gelir. Elinizdekiyle başlar, yalnızca karşılığını veren şeyleri ekleriz."
 
 msgid "Do we need a specific BI tool?"
 msgstr "Belirli bir BI aracına ihtiyacımız var mı?"
@@ -4425,24 +4327,17 @@ msgstr "Verilerimiz tamamen karışıksa ne olur?"
 msgid ""
 "That's the normal starting point, not a problem. Mapping the mess is "
 "literally step one — you can't fix what you haven't seen clearly."
-msgstr ""
-"Bu normal bir başlangıç noktası, sorun değil. Kaotik olanı haritalamak "
-"kelimenin tam anlamıyla birinci adım — net görmediğiniz şeyi "
-"düzeltemezsiniz."
+msgstr "Bu bir sorun değil, normal başlangıç noktası. Karışıklığı haritalamak zaten birinci adım: net görmediğiniz şeyi düzeltemezsiniz."
 
 msgid "Who actually does the work?"
-msgstr "İşi gerçekte kim yapıyor?"
+msgstr "İşi kim yapıyor?"
 
 msgid ""
 "Jessica — 10+ years in data, from hands-on engineering and MDM to leading "
 "teams and reporting to C-level, today inside the global data team of an "
 "industrial multinational. Certified in data governance (Collibra Expert III)"
 " and integration (Informatica)."
-msgstr ""
-"Jessica — 10+ yıl veri alanında, uygulamalı mühendislik ve MDM'den ekip "
-"yönetimi ve üst yönetime raporlamaya kadar, bugün küresel bir sanayi "
-"çokuluslusunun veri ekibinin içinde. Veri yönetişiminde (Collibra Expert "
-"III) ve entegrasyonda (Informatica) sertifikalı."
+msgstr "Jessica. Veride 10 yılı aşkın deneyimi var: mühendislik ve MDM'den ekip yönetmeye, üst yönetime rapor sunmaya kadar. Bugün çokuluslu bir sanayi şirketinin küresel veri ekibinde çalışıyor. Veri yönetişimi (Collibra Expert III) ve entegrasyon (Informatica) sertifikalı."
 
 msgid "How long does a project take?"
 msgstr "Bir proje ne kadar sürer?"
@@ -4450,24 +4345,22 @@ msgstr "Bir proje ne kadar sürer?"
 msgid ""
 "It depends on scope, but a first diagnostic and roadmap typically takes 2–3 "
 "weeks. From there, the first live reports can be ready in 4–8 weeks."
-msgstr ""
-"Kapsama göre değişir, ancak ilk tanı ve yol haritası genellikle 2–3 hafta "
-"alır. Oradan ilk canlı raporlar 4–8 haftada hazır olabilir."
+msgstr "Kapsama göre değişir. İlk inceleme ve yol haritası genellikle 2-3 hafta sürer, ilk canlı raporlar da ondan sonra 4-8 haftada hazır olabilir."
 
 msgid "WORKS WELL WITH"
 msgstr "BİRLİKTE ÇALIŞIR"
 
 msgid "Most data projects don't travel alone."
-msgstr "Çoğu veri projesi yalnız yolculuk etmez."
+msgstr "Veri projeleri genellikle tek başına gelmez."
 
 msgid "Once the data is clean, automate the work that just repeats."
-msgstr "Veri temizlenince, tekrar eden işleri otomatikleştirin."
+msgstr "Veri temizlendikten sonra sürekli tekrar eden işi otomatikleştirin."
 
 msgid "Make your team fluent so the dashboards keep getting used."
-msgstr "Ekibinizi yetkin kılın ki dashboardlar kullanılmaya devam etsin."
+msgstr "Ekibiniz verinin dilini öğrensin, panolar da kullanılmaya devam etsin."
 
 msgid "Surface your data in a fast, clean site or internal tool."
-msgstr "Verilerinizi hızlı, temiz bir site veya dahili araçla yüzeye çıkarın."
+msgstr "Verinizi hızlı ve sade bir sitede ya da ekip içi bir araçta gösterin."
 
 msgid "BUILD"
 msgstr "İNŞA ET"
@@ -4825,7 +4718,7 @@ msgid "What we've built."
 msgstr "Neler inşa ettik."
 
 msgid "Business Website"
-msgstr "İşletme Web Sitesi"
+msgstr "Kurumsal Web Sitesi"
 
 msgid "Community Website"
 msgstr "Topluluk Web Sitesi"
@@ -4845,47 +4738,35 @@ msgstr "Pub & Bar QR Menüsü"
 msgid ""
 "Single-page bilingual website. New members' emails are collected via a "
 "PostgreSQL database and managed through a dedicated admin panel."
-msgstr ""
-"Tek sayfalık iki dilli web sitesi. Yeni üyelerin e-postaları PostgreSQL "
-"veritabanında toplanır ve özel bir yönetim paneli aracılığıyla yönetilir."
+msgstr "Tek sayfalık, iki dilli site. Yeni üyelerin e-postaları PostgreSQL veritabanında toplanır ve özel bir panelden yönetilir."
 
 msgid ""
 "4-language community website with custom web design, a photo & video gallery"
 " section, and full multilingual content management."
-msgstr ""
-"4 dilli topluluk web sitesi; özel web tasarımı, fotoğraf ve video galeri "
-"bölümü ve tam çok dilli içerik yönetimi ile."
+msgstr "4 dilli topluluk sitesi: özel tasarım, fotoğraf ve video galerisi, bütün dillerde içerik yönetimi."
 
 msgid ""
 "Warehouse entry & exit tracking for a business. Products are managed "
 "directly on-page, with full admin panel control and a PostgreSQL backend."
-msgstr ""
-"Bir işletme için depo giriş ve çıkış takibi. Ürünler doğrudan sayfa "
-"üzerinden yönetilir, tam yönetim paneli ve PostgreSQL altyapısı ile."
+msgstr "Bir işletme için depo giriş ve çıkış takibi. Ürünler doğrudan sayfa üzerinden yönetilir, yönetim paneli ve PostgreSQL altyapısı vardır."
 
 msgid ""
 "A personal CV in PDF format linked directly to a custom QR code — scan once,"
 " access the full document instantly from any device."
-msgstr ""
-"PDF formatında kişisel CV, özel bir QR koda doğrudan bağlı — bir kez tara, "
-"tam belgeye herhangi bir cihazdan anında eriş."
+msgstr "QR koda bağlı PDF CV. Bir kez okutun, belge her cihazda hemen açılsın."
 
 msgid ""
 "Full Shopify store setup — theme customisation, payment integrations, "
 "product catalogue and all e-commerce features configured and launched."
-msgstr ""
-"Tam Shopify mağaza kurulumu — tema özelleştirmesi, ödeme entegrasyonları, "
-"ürün kataloğu ve tüm e-ticaret özellikleri yapılandırıldı ve yayına alındı."
+msgstr "Eksiksiz Shopify kurulumu: tema uyarlaması, ödeme bağlantıları, ürün kataloğu ve bütün e-ticaret özellikleri ayarlandı ve yayına alındı."
 
 msgid ""
 "3-language restaurant menu (Spanish, English, Turkish) designed as a PDF and"
 " delivered via QR code — print-free, always up to date."
-msgstr ""
-"3 dilli restoran menüsü (İspanyolca, İngilizce, Türkçe) PDF olarak "
-"tasarlandı ve QR kod ile teslim edildi — baskısız, her zaman güncel."
+msgstr "3 dilli restoran menüsü (İspanyolca, İngilizce, Türkçe). PDF olarak tasarlandı, QR kodla açılıyor. Baskı yok, her zaman güncel."
 
 msgid "Live & deployed"
-msgstr "Yayında & aktif"
+msgstr "Yayında"
 
 msgid "Want your project here?"
 msgstr "Projenizin burada yer almasını ister misiniz?"
@@ -4895,7 +4776,7 @@ msgstr ""
 "Ne inşa ettiğinizi bize anlatın, nasıl yardımcı olabileceğimizi gösterelim."
 
 msgid "Make your team fluent in data and AI."
-msgstr "Ekibinizi veri ve yapay zekada akıcı kılın."
+msgstr "Ekibiniz veriyi ve yapay zekayı rahatça kullansın."
 
 msgid ""
 "The hard part is rarely the technology — it's that nobody explains it "
@@ -4959,42 +4840,34 @@ msgid "NON-TECHNICAL TEAMS"
 msgstr "TEKNİK OLMAYAN EKİPLER"
 
 msgid "\"Data\" makes us freeze"
-msgstr "\"Veri\" bizi donduruyor"
+msgstr "“Veri” deyince donup kalıyoruz"
 
 msgid ""
 "Your people are great at their jobs but go blank at charts and dashboards. "
 "They need the basics, taught without condescension."
-msgstr ""
-"Ekibiniz işinde harika ama grafiklere ve panollara baktığında kafası "
-"karışıyor. Temellere ihtiyaçları var, küçümsenmeden öğretilmesi gerek."
+msgstr "Ekibiniz işinde çok iyi ama grafik ve pano görünce duraksıyor. Temel bilgiye ihtiyaçları var, küçümsenmeden anlatılması şartıyla."
 
 msgid "MANAGERS & OPS"
 msgstr "YÖNETİCİLER VE OPERASYONLAR"
 
 msgid "We want to use AI well"
-msgstr "AI'yi iyi kullanmak istiyoruz"
+msgstr "Yapay zekayı doğru kullanmak istiyoruz"
 
 msgid ""
 "You want your team using AI tools properly — saving real time — instead of "
 "either ignoring them or pasting everything into ChatGPT."
-msgstr ""
-"Ekibinizin AI araçlarını doğru kullanmasını istiyorsunuz — gerçek zaman "
-"tasarrufu — onları görmezden gelmek ya da her şeyi ChatGPT'ye yapıştırmak "
-"yerine."
+msgstr "Ekibiniz yapay zekayı ya hiç kullanmıyor ya da her şeyi ChatGPT'ye yapıştırıyor. Siz doğru kullanıp gerçekten zaman kazanmalarını istiyorsunuz."
 
 msgid "ROLLING OUT A TOOL"
 msgstr "ARAÇ YAYINA ALINIYOR"
 
 msgid "We bought it, now what?"
-msgstr "Satın aldık, şimdi ne?"
+msgstr "Aldık, peki şimdi?"
 
 msgid ""
 "You're rolling out Power BI or a new system and adoption is stalling. People"
 " need a reason and the skills to actually use it."
-msgstr ""
-"Power BI veya yeni bir sistem yayına alıyorsunuz ve benimseme durmuş "
-"durumda. İnsanların gerçekten kullanabilmesi için bir neden ve beceriye "
-"ihtiyaçları var."
+msgstr "Power BI ya da yeni bir sistem geldi ama kimse alışamadı. İnsanların bunu kullanmak için bir nedene ve beceriye ihtiyacı var."
 
 msgid "Training that sticks because"
 msgstr "Yapışan eğitim çünkü"
@@ -5003,83 +4876,73 @@ msgid "it's built on your work."
 msgstr "işiniz üzerine inşa edilmiştir."
 
 msgid "Sessions around your real work"
-msgstr "Gerçek işiniz etrafında oturumlar"
+msgstr "Kendi işiniz üzerinden oturumlar"
 
 msgid "Your data and tasks, not textbook examples."
-msgstr "Sizin verileriniz ve görevleriniz, ders kitabı örnekleri değil."
+msgstr "Ders kitabı örnekleri değil, sizin veriniz ve sizin işiniz."
 
 msgid "Hands-on data literacy"
 msgstr "Uygulamalı veri okuryazarlığı"
 
 msgid "Reading charts, Power BI basics, asking the right questions."
-msgstr "Grafik okuma, Power BI temelleri, doğru soruları sormak."
+msgstr "Grafik okumak, Power BI'ın temelleri, doğru soruyu sormak."
 
 msgid "Practical AI skills"
-msgstr "Pratik AI becerileri"
+msgstr "İşe yarayan yapay zeka becerileri"
 
 msgid "Prompts, assistants and small automations they'll actually use."
-msgstr "Promptlar, asistanlar ve gerçekten kullanacakları küçük otomasyonlar."
+msgstr "Komutlar, asistanlar ve gerçekten kullanacakları küçük otomasyonlar."
 
 msgid "Materials they keep"
-msgstr "Ellerinde kalan materyaller"
+msgstr "Sizde kalan kaynaklar"
 
 msgid "Guides, templates and recordings to revisit anytime."
 msgstr ""
 "İstedikleri zaman tekrar bakabilecekleri rehberler, şablonlar ve kayıtlar."
 
 msgid "A confidence shift"
-msgstr "Bir güven dönüşümü"
+msgstr "Kendine güven"
 
 msgid "From \"the data team handles that\" to \"I can do this myself\"."
-msgstr "\"Bunu veri ekibi halleder\"den \"Bunu kendim yapabilirim\"e."
+msgstr "“Ona veri ekibi bakıyor” yerine “bunu ben yapabilirim” demek."
 
 msgid "Optional follow-up"
-msgstr "İsteğe bağlı takip"
+msgstr "İsterseniz takip oturumu"
 
 msgid "A check-in to make sure it sticks once the room empties."
-msgstr ""
-"Herkes ayrıldıktan sonra konuların yerleştiğinden emin olmak için bir "
-"kontrol."
+msgstr "Bir süre sonra dönüp konular oturmuş mu diye bakarız."
 
 msgid "Tailored, not off-the-shelf."
-msgstr "Özel tasarım, hazır değil."
+msgstr "Hazır paket değil, size göre."
 
 msgid ""
 "We learn your team's level, tools and goals — and where data fits their day-"
 "to-day."
-msgstr ""
-"Ekibinizin seviyesini, araçlarını ve hedeflerini öğreniyoruz — ve verinin "
-"günlük işlerindeki yerini."
+msgstr "Ekibinizin seviyesini, araçlarını, hedeflerini ve verinin günlük işlerindeki yerini öğreniriz."
 
 msgid "Tailor"
-msgstr "Özelleştir"
+msgstr "Uyarlama"
 
 msgid ""
 "We build the session around your real data and tasks, at the right depth for"
 " the room."
-msgstr ""
-"Oturumu sizin gerçek verileriniz ve görevleriniz etrafında, odaya uygun "
-"derinlikte oluşturuyoruz."
+msgstr "Oturumu gerçek veriniz ve işleriniz üzerine, gruba uygun derinlikte kurarız."
 
 msgid "Teach"
-msgstr "Öğret"
+msgstr "Uygulama"
 
 msgid ""
 "Hands-on, on-site or remote, in English or Spanish — people doing, not just "
 "watching."
-msgstr ""
-"Uygulamalı, yerinde veya uzaktan, İngilizce veya İspanyolca — insanlar "
-"yapıyor, sadece izlemiyor."
+msgstr "Yerinde ya da uzaktan, İngilizce ya da İspanyolca. İzleyerek değil, yaparak."
 
 msgid "Reinforce"
-msgstr "Pekiştir"
+msgstr "Pekiştirme"
 
 msgid ""
 "They keep the materials, and an optional follow-up turns a good day into a "
 "lasting habit."
-msgstr ""
-"Materyalleri ellerinde tutuyorlar ve isteğe bağlı bir takip, iyi bir günü "
-"kalıcı bir alışkanlığa dönüştürüyor."
+msgstr "Kaynaklar ekibinizde kalır. İsteğe bağlı takip oturumu, güzel geçen bir günü kalıcı bir alışkanlığa çevirir."
 
 msgid "What people ask"
 msgstr "İnsanların sorduğu şeyler"
@@ -5093,32 +4956,25 @@ msgstr "Ekibimiz gerçekten teknik değil."
 msgid ""
 "Perfect — that's exactly who this is for. We teach without jargon and start "
 "from zero, building real confidence rather than showing off."
-msgstr ""
-"Mükemmel — tam olarak bunun için buradayız. Jargon olmadan öğretir ve "
-"sıfırdan başlarız, gösteriş yapmak yerine gerçek özgüven inşa ederiz."
+msgstr "Harika, tam da bunun için varız. Teknik terim kullanmadan, sıfırdan anlatırız. Amacımız gösteriş yapmak değil, gerçekten özgüven kazandırmak."
 
 msgid "On-site or online?"
-msgstr "Yerinde mi yoksa çevrimiçi mi?"
+msgstr "Yerinde mi, çevrimiçi mi?"
 
 msgid ""
 "Both. We do on-site sessions in Barcelona and the surrounding area, and "
 "fully remote sessions anywhere in the world. The format is chosen to fit "
 "your team — smaller groups often prefer in-person; distributed teams go "
 "remote."
-msgstr ""
-"İkisi de. Barcelona ve çevresinde yerinde oturumlar, dünyanın her yerinde "
-"tamamen uzaktan oturumlar yapıyoruz. Format ekibinize göre seçilir — küçük "
-"gruplar genellikle yüz yüzeyi tercih eder; dağıtık ekipler uzaktan gider."
+msgstr "İkisi de. Barselona ve çevresinde yerinde, dünyanın her yerinde uzaktan çalışıyoruz. Biçimi ekibinize göre seçeriz: küçük gruplar genellikle yüz yüze ister, dağınık ekipler uzaktan bağlanır."
 
 msgid "What languages?"
-msgstr "Hangi diller?"
+msgstr "Hangi dillerde?"
 
 msgid ""
 "English and Spanish. Materials can be prepared in both. We're also "
 "comfortable switching mid-session when the room is mixed."
-msgstr ""
-"İngilizce ve İspanyolca. Materyaller her ikisinde de hazırlanabilir. Oda "
-"karışık olduğunda oturum ortasında geçiş yapmakta da rahatsınız."
+msgstr "İngilizce ve İspanyolca. Kaynakları iki dilde de hazırlayabiliriz. Grup karışıksa oturum içinde diller arasında geçiş yaparız."
 
 msgid "Why learn from you?"
 msgstr "Neden sizden öğrenelim?"
@@ -5127,10 +4983,7 @@ msgid ""
 "Because we're practitioners, not course-sellers. Jessica has 10+ years "
 "turning complex data into something people actually use — from engineering "
 "pipelines to training C-level teams. We teach what we do, on your real work."
-msgstr ""
-"Çünkü biz uygulayıcılarız, kurs satıcısı değil. Jessica, 10+ yıldır karmaşık"
-" verileri insanların gerçekten kullandığı şeylere dönüştürüyor. Yaptığımızı "
-"öğretiyoruz, sizin gerçek işinizde."
+msgstr "Çünkü biz kurs satmıyoruz, bu işi yapıyoruz. Jessica 10 yılı aşkın süredir karmaşık veriyi insanların kullandığı bir şeye dönüştürüyor, veri hatları kurmaktan üst yönetime eğitim vermeye kadar. Yaptığımız işi, sizin işiniz üzerinde öğretiyoruz."
 
 msgid "How long is a session?"
 msgstr "Bir oturum ne kadar sürer?"
@@ -5139,9 +4992,7 @@ msgid ""
 "Typically half-day (3–4 hours) or full-day (6 hours), depending on scope. "
 "We've also run shorter focused workshops (90 min) when the goal is very "
 "specific. We scope this with you before anything is booked."
-msgstr ""
-"Genellikle yarım gün (3-4 saat) veya tam gün (6 saat), kapsama bağlı olarak."
-" Hedef çok spesifik olduğunda daha kısa odaklı atölyeler de (90 dak) yaptık."
+msgstr "Genellikle yarım gün (3-4 saat) ya da tam gün (6 saat), kapsama göre. Hedef çok netse 90 dakikalık kısa atölyeler de yapıyoruz. Süreyi önceden birlikte belirleriz."
 
 msgid "Training makes"
 msgstr "Eğitim"
@@ -5150,15 +5001,13 @@ msgid "everything else land."
 msgstr "her şeyin oturmasını sağlar."
 
 msgid "We build the dashboards; training keeps them in daily use."
-msgstr ""
-"Panoları biz inşa ediyoruz; eğitim onların günlük kullanımda kalmasını "
-"sağlıyor."
+msgstr "Panoları biz kurarız, eğitim de onların her gün kullanılmasını sağlar."
 
 msgid "Teach your team to run and tweak their own automations."
-msgstr "Ekibinize kendi otomasyonlarını çalıştırmayı ve düzenlemeyi öğretin."
+msgstr "Ekibiniz kendi otomasyonlarını çalıştırıp düzenleyebilsin."
 
 msgid "Hand your team a site or tool they're confident managing."
-msgstr "Ekibinize yönetmekten emin oldukları bir site veya araç verin."
+msgstr "Ekibinizin rahatça yönetebileceği bir site ya da araç."
 
 msgid "Your data, finally working for you."
 msgstr "Verileriniz, sonunda sizin için çalışıyor."
@@ -5177,7 +5026,7 @@ msgid "LET'S BUILD"
 msgstr "HAYDI İNŞA EDELİM"
 
 msgid "Automate the work that just repeats."
-msgstr "Sadece tekrarlayan işleri otomatikleştirin."
+msgstr "Sürekli tekrar eden işi makineye verin."
 
 msgid ""
 "If your team copies data between tools every week, that's not work — it's "
@@ -5255,40 +5104,34 @@ msgid "THE WEEKLY GRIND"
 msgstr "HAFTALIK ÇARK"
 
 msgid "The same task, every week"
-msgstr "Her hafta aynı görev"
+msgstr "Her hafta aynı iş"
 
 msgid ""
 "Someone exports a report, reformats it, pastes it somewhere else — every "
 "Monday. Predictable, manual, and easy to get wrong."
-msgstr ""
-"Biri bir raporu dışa aktarır, yeniden biçimlendirir, başka bir yere "
-"yapıştırır — her Pazartesi. Tahmin edilebilir, manuel ve hata yapmak kolay."
+msgstr "Biri raporu dışarı alıyor, biçimini düzeltiyor, başka bir yere yapıştırıyor. Her pazartesi. Hep aynı, hep elle ve hata yapması kolay."
 
 msgid "DATA BY HAND"
 msgstr "ELLE VERİ"
 
 msgid "Data moves manually"
-msgstr "Veri manuel olarak taşınır"
+msgstr "Veri elle taşınıyor"
 
 msgid ""
 "Information is re-typed between systems that don't talk to each other. It's "
 "slow, and one typo quietly breaks things downstream."
-msgstr ""
-"Birbiriyle konuşmayan sistemler arasında bilgi yeniden yazılıyor. Yavaş ve "
-"bir yazım hatası sessizce aşağı akışta her şeyi bozuyor."
+msgstr "Birbiriyle konuşmayan sistemler arasında bilgi yeniden yazılıyor. Yavaş, üstelik tek bir yazım hatası sonraki her şeyi sessizce bozuyor."
 
 msgid "CURIOUS ABOUT AI"
 msgstr "AI HAKKINDA MERAKLI"
 
 msgid "AI, but make it real"
-msgstr "AI, ama gerçek yap"
+msgstr "Yapay zeka, ama gerçekçi olsun"
 
 msgid ""
 "You keep hearing about AI and wonder what's actually useful for your "
 "business — without the hype or a six-figure platform."
-msgstr ""
-"Sürekli AI hakkında duyuyor ve işletmeniz için gerçekte neyin işe yaradığını"
-" merak ediyorsunuz — abartısız veya altı haneli bir platform olmadan."
+msgstr "Sürekli yapay zeka duyuyorsunuz ve işinize gerçekten ne yarar, onu merak ediyorsunuz. Abartı ya da servet değerinde bir platform olmadan."
 
 msgid "Less busywork, more done —"
 msgstr "Daha az anlamsız iş, daha fazla yapılan —"
@@ -5299,48 +5142,43 @@ msgstr "ve kara kutu yok."
 msgid ""
 "We don't hand you a platform and disappear. We identify what's worth "
 "automating, build it, document it, and make sure you own it."
-msgstr ""
-"Size bir platform teslim edip kaybolmuyoruz. Otomatikleştirmeye değer olanı "
-"belirler, inşa eder, belgeler ve sahip olduğunuzdan emin oluruz."
+msgstr "Size bir platform verip ortadan kaybolmuyoruz. Neyin otomatikleşmeye değdiğini bulur, kurar, belgeler ve sahibinin siz olmanızı sağlarız."
 
 msgid "The right things automated"
-msgstr "Doğru şeyler otomatikleştirildi"
+msgstr "Doğru işler otomatik"
 
 msgid "We identify what's worth it; not everything should be."
-msgstr "Neyin değer olduğunu belirliyoruz; her şey olmamalı."
+msgstr "Neye değeceğini belirleriz, her şey otomatik olmamalı."
 
 msgid "Tools that finally connect"
-msgstr "Sonunda bağlanan araçlar"
+msgstr "Sonunda birbirine bağlanan araçlar"
 
 msgid "Data flows between your systems automatically."
-msgstr "Veri sistemleriniz arasında otomatik olarak akar."
+msgstr "Veri sistemleriniz arasında kendiliğinden akar."
 
 msgid "AI where it earns its place"
-msgstr "AI'nin yerini hak ettiği yerde"
+msgstr "Yapay zeka, işe yaradığı yerde"
 
 msgid "Drafting, summarizing, classifying — not for show."
-msgstr "Taslak oluşturma, özetleme, sınıflandırma — gösteriş için değil."
+msgstr "Taslak, özet, sınıflandırma. Gösteriş için değil."
 
 msgid "Assistants tuned to you"
-msgstr "Size ayarlanmış asistanlar"
+msgstr "Size göre asistanlar"
 
 msgid "Generative-AI helpers shaped around your real processes."
-msgstr ""
-"Gerçek süreçleriniz etrafında şekillendirilmiş üretici AI yardımcıları."
+msgstr "Gerçek iş akışınıza göre şekillenen yapay zeka yardımcıları."
 
 msgid "Hours back, every week"
-msgstr "Her hafta geri kazanılan saatler"
+msgstr "Her hafta geri kazandığınız saatler"
 
 msgid "The repetitive parts, handled while your team does the rest."
-msgstr "Tekrarlayan kısımlar, ekibiniz geri kalanını yaparken halledildi."
+msgstr "Tekrar eden kısım kendiliğinden biter, ekibiniz gerisine bakar."
 
 msgid "Clear documentation"
-msgstr "Net dokümantasyon"
+msgstr "Açık belgeler"
 
 msgid "So it stays maintainable, not a mystery only we understand."
-msgstr ""
-"Böylece bakımı yapılabilir kalır, yalnızca bizim anladığımız bir gizem "
-"değil."
+msgstr "Sistem yalnızca bizim çözdüğümüz bir sır olmaz, bakımı kolay kalır."
 
 msgid "We automate by payback,"
 msgstr "Geri ödeme ile otomatikleştiriyoruz,"
@@ -5354,23 +5192,17 @@ msgstr "Tespit"
 msgid ""
 "We find the tasks that are frequent, manual and error-prone — the ones "
 "actually worth automating."
-msgstr ""
-"Sık, manuel ve hataya açık görevleri buluyoruz — gerçekten "
-"otomatikleştirmeye değer olanları."
+msgstr "Sık yapılan, elle yürüyen ve hataya açık işleri buluruz: gerçekten otomatikleştirmeye değenleri."
 
 msgid ""
 "We map the workflow on paper before touching a single tool, so we automate "
 "the right thing."
-msgstr ""
-"Tek bir araca dokunmadan önce iş akışını kağıda haritalarız, böylece doğru "
-"şeyi otomatikleştiririz."
+msgstr "Tek bir araca dokunmadan önce akışı kağıda dökeriz, böylece doğru işi otomatikleştiririz."
 
 msgid ""
 "We connect the tools, add the AI step where it helps, and test it on your "
 "real cases."
-msgstr ""
-"Araçları bağlar, AI adımını yardımcı olduğu yere ekler ve gerçek "
-"vakalarınızda test ederiz."
+msgstr "Araçları bağlar, yapay zekayı işe yaradığı adıma ekler, gerçek örneklerinizle test ederiz."
 
 msgid "Hand over"
 msgstr "Teslim"
@@ -5378,9 +5210,7 @@ msgstr "Teslim"
 msgid ""
 "We document it, train your team, and leave you in control — including how to"
 " switch it off."
-msgstr ""
-"Belgeleriz, ekibinizi eğitiriz ve kontrolü size bırakırız — nasıl "
-"kapatacağınız dahil."
+msgstr "Belgeler, ekibinizi eğitir, kontrolü size bırakırız. Nasıl kapatılacağı da buna dahil."
 
 msgid "Straight answers on AI"
 msgstr "AI hakkında düz cevaplar"
@@ -5389,26 +5219,21 @@ msgid "and automation."
 msgstr "ve otomasyon."
 
 msgid "Will AI replace my team?"
-msgstr "AI ekibimin yerini alacak mı?"
+msgstr "Yapay zeka ekibimin yerini mi alacak?"
 
 msgid ""
 "No. The point is the opposite: remove the boring, repetitive parts so your "
 "team spends time on the work that actually needs a human."
-msgstr ""
-"Hayır. Amaç tam tersi: sıkıcı, tekrarlayan kısımları kaldırarak ekibinizin "
-"gerçekten insana ihtiyaç duyan işe zaman harcamasını sağlamak."
+msgstr "Hayır, tam tersi. Sıkıcı ve tekrar eden kısmı kaldırırız, ekibiniz gerçekten insan gerektiren işe zaman bulur."
 
 msgid "Is this just ChatGPT with extra steps?"
-msgstr "Bu sadece ekstra adımlı ChatGPT mi?"
+msgstr "Bu, fazladan adımları olan ChatGPT mi?"
 
 msgid ""
 "No. We use LLMs where they genuinely help — drafting, classifying, "
 "summarizing — but most automation is connecting tools and removing manual "
 "steps. AI is one ingredient, not the whole dish."
-msgstr ""
-"Hayır. LLM'leri gerçekten yardımcı oldukları yerde kullanıyoruz, ama çoğu "
-"otomasyon araçları bağlamak ve manuel adımları kaldırmak. AI bir malzeme, "
-"tüm yemek değil."
+msgstr "Hayır. Dil modellerini gerçekten yardım ettikleri yerde kullanırız: taslak, sınıflandırma, özet. Ama otomasyonun çoğu araçları bağlamak ve elle yapılan adımları kaldırmaktır. Yapay zeka malzemelerden biri, yemeğin tamamı değil."
 
 msgid "How do you decide what to automate?"
 msgstr "Neyi otomatikleştireceğinize nasıl karar veriyorsunuz?"
@@ -5416,34 +5241,25 @@ msgstr "Neyi otomatikleştireceğinize nasıl karar veriyorsunuz?"
 msgid ""
 "We map what's repetitive, high-volume, and error-prone first. Not everything"
 " should be automated — we tell you what's worth it and what isn't."
-msgstr ""
-"Önce tekrarlayan, yüksek hacimli ve hataya açık olanları haritalarız. Her "
-"şey otomatikleştirilmemeli — neyin değer olduğunu ve neyin olmadığını size "
-"söyleriz."
+msgstr "Önce tekrar eden, çok adetli ve hataya açık işlere bakarız. Her şey otomatik olmamalı: neyin değdiğini, neyin değmediğini söyleriz."
 
 msgid "Do you actually know this stuff?"
-msgstr "Gerçekten bu konuları biliyor musunuz?"
+msgstr "Bu işi gerçekten biliyor musunuz?"
 
 msgid ""
 "Yes. We've built pipelines, connected tools, and shipped automations for "
 "real businesses — not just demos. Cengizhan codes it; we both QA it against "
 "your actual data."
-msgstr ""
-"Evet. Gerçek işletmeler için altyapılar inşa ettik, araçları bağladık ve "
-"otomasyonlar gönderdik — sadece demolar değil. Cengizhan kodlar; ikimiz de "
-"gerçek verilerinize göre test ederiz."
+msgstr "Evet. Gerçek işletmeler için veri hatları kurduk, araçları bağladık, otomasyonları çalışır halde teslim ettik. Cengizhan kodlar, ikimiz de sizin gerçek verinizle test ederiz."
 
 msgid "What does a \"workflow\" mean in practice?"
-msgstr "Pratikte \"iş akışı\" ne anlama gelir?"
+msgstr "“İş akışı” pratikte ne demek?"
 
 msgid ""
 "A chain of steps that runs automatically: a trigger fires (new email, form, "
 "schedule), it does things (moves data, calls an API, drafts a reply), and "
 "ends with a result you care about — with zero clicks from your team."
-msgstr ""
-"Otomatik olarak çalışan bir adımlar zinciri: bir tetikleyici ateşlenir (yeni"
-" e-posta, form, zamanlama), işler yapar ve ekibinizden sıfır tıklama ile "
-"önem verdiğiniz bir sonuçla biter."
+msgstr "Kendiliğinden ilerleyen adımlar: bir tetik gelir (yeni e-posta, form, takvim), sistem işi yapar (veri taşır, bir servise bağlanır, yanıt taslağı yazar) ve işinize yarayan bir sonuçla biter. Ekibinizden kimse tıklamaz."
 
 msgid "Automation is better on"
 msgstr "Otomasyon daha iyi"
@@ -5452,16 +5268,13 @@ msgid "a clean foundation."
 msgstr "temiz bir temel üzerinde."
 
 msgid "Clean, trusted data first — then automate on top of it."
-msgstr "Önce temiz, güvenilir veri — sonra üstüne otomatikleştirin."
+msgstr "Önce temiz ve güvenilir veri, otomasyon onun üstüne."
 
 msgid "Put an AI assistant on your site to answer, qualify and book."
-msgstr ""
-"Sitenize cevap vermek, nitelendirmek ve rezervasyon yapmak için bir AI "
-"asistanı koyun."
+msgstr "Sitenize soru yanıtlayan, talepleri ayıran ve randevu alan bir asistan koyun."
 
 msgid "Teach your team to run and extend the automations themselves."
-msgstr ""
-"Ekibinize otomasyonları kendileri çalıştırmayı ve genişletmeyi öğretin."
+msgstr "Ekibiniz otomasyonları kendi çalıştırıp genişletebilsin."
 
 # â”€â”€ OUR TEAM PAGE
 # â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
@@ -5613,7 +5426,7 @@ msgid "Data Engineering & Integration"
 msgstr "Veri Mühendisliği ve Entegrasyon"
 
 msgid "Analytics, BI & Enablement"
-msgstr "Analitik, İş Zekası ve Etkinleştirme"
+msgstr "Analitik, BI ve Eğitim"
 
 msgid "Box style"
 msgstr "Kutu stili"
@@ -7006,7 +6819,7 @@ msgid "PROFESSIONAL SERVICES · ANY SECTOR"
 msgstr "PROFESYONEL HİZMETLER · HER SEKTÖR"
 
 msgid "From scattered spreadsheets to a single source of truth"
-msgstr "Dağınık tablolardan tek bir gerçek kaynağına"
+msgstr "Dağınık tablolardan tek bir doğru kaynağa"
 
 msgid ""
 "No real data platform. Excels, manual extractions and a few Power BI reports"
@@ -7063,7 +6876,7 @@ msgid "RETAIL · E-COMMERCE"
 msgstr "PERAKENDE · E-TİCARET"
 
 msgid "A unified sales & inventory view across channels"
-msgstr "Kanallar genelinde birleşik satış & stok görünümü"
+msgstr "Bütün kanallarda satış ve stok tek görünümde"
 
 msgid ""
 "Sales live separately in the POS, the online store and the marketplace. "
@@ -7107,7 +6920,7 @@ msgid "MANUFACTURING"
 msgstr "ÜRETİM"
 
 msgid "Turning machine & shop-floor logs into OEE"
-msgstr "Makine & saha günlüklerini OEE'ye dönüştürme"
+msgstr "Makine ve saha kayıtlarını OEE'ye çevirmek"
 
 msgid ""
 "Production data is trapped inside machines and paper or Excel logs. Downtime"
@@ -7193,7 +7006,7 @@ msgid "HEALTHCARE · CLINICS"
 msgstr "SAĞLIK · KLİNİKLER"
 
 msgid "Clean, compliant operational reporting"
-msgstr "Temiz, uyumlu operasyonel raporlama"
+msgstr "Temiz ve kurallara uygun operasyon raporları"
 
 msgid ""
 "Patient, appointment and billing data sit in separate systems. Monthly "
@@ -7235,7 +7048,7 @@ msgid "E-COMMERCE · MARKETING"
 msgstr "E-TİCARET · PAZARLAMA"
 
 msgid "Knowing what actually drives sales"
-msgstr "Satışları gerçekte neyin yönlendirdiğini bilmek"
+msgstr "Satışı gerçekten neyin getirdiğini bilmek"
 
 msgid ""
 "Ad spend is spread across channels and ROAS is argued from each platform's "
@@ -7278,7 +7091,7 @@ msgid "FINANCE · SAAS"
 msgstr "FİNANS · SAAS"
 
 msgid "Automating the monthly close & board reporting"
-msgstr "Aylık kapanış & yönetim kurulu raporlamasını otomatikleştirme"
+msgstr "Aylık kapanışı ve yönetim raporlarını otomatikleştirmek"
 
 msgid ""
 "The monthly close and board reporting run on fragile Excel files — slow, "
@@ -7319,7 +7132,7 @@ msgid "HR · PEOPLE ANALYTICS"
 msgstr "İK · İNSAN ANALİTİĞİ"
 
 msgid "From HR spreadsheets to people insight"
-msgstr "İK tablolarından insan içgörüsüne"
+msgstr "İK tablolarından çalışanı anlamaya"
 
 msgid ""
 "Headcount, turnover and recruiting are tracked in disconnected spreadsheets,"
@@ -7360,7 +7173,7 @@ msgid "HOSPITALITY · MULTI-LOCATION"
 msgstr "KONAKLAMA · ÇOKLU LOKASYON"
 
 msgid "Consolidating POS data across every venue"
-msgstr "Tüm mekânlardaki POS verilerini birleştirme"
+msgstr "Bütün şubelerin kasa verisini birleştirmek"
 
 msgid ""
 "Each venue runs its own POS and performance is compared by emailing "
@@ -7401,7 +7214,7 @@ msgid "AGENCIES · PROFESSIONAL SERVICES"
 msgstr "AJANSLAR · PROFESYONEL HİZMETLER"
 
 msgid "Finally seeing project & client profitability"
-msgstr "Proje & müşteri kârlılığını nihayet görmek"
+msgstr "Hangi proje ve müşteri kârlı, sonunda görmek"
 
 msgid ""
 "Time tracking, costs and invoicing are scattered. Nobody knows which "
@@ -7977,7 +7790,7 @@ msgstr ""
 "oluşturun."
 
 msgid "Hi! Choose an option:"
-msgstr "Merhaba! Bir seçenek belirleyin:"
+msgstr "Merhaba! Birini seçin:"
 
 msgid "📋 Services"
 msgstr "📋 Hizmetler"
@@ -8496,3 +8309,1412 @@ msgstr "G-Fenix Konumu"
 msgid "Message sent successfully!"
 msgstr "Mesajınız başarıyla gönderildi!"
 
+msgid "A black belt and a data architect walk into a studio"
+msgstr "Bir siyah kuşak ve bir veri mimarı stüdyoya girmiş"
+
+msgid "Meet Jessica"
+msgstr "Jessica'yı tanıyın"
+
+msgid "Meet Cengizhan"
+msgstr "Cengizhan'ı tanıyın"
+
+msgid "We are a data, AI and web studio of two people in Barcelona. We listen first, build what you need and explain it in plain language, because you are the one who owns it."
+msgstr "Barselona'da iki kişilik bir veri, yapay zeka ve web stüdyosuyuz. Önce dinleriz, ihtiyacınız olanı kurarız ve sade dille anlatırız, çünkü sahibi sizsiniz."
+
+msgid "Knowledge."
+msgstr "Bilgi."
+
+msgid "We know both sides of the job: the data behind a business and the screen in front of it."
+msgstr "İşin iki tarafını da biliyoruz: bir işletmenin arkasındaki veriyi ve önündeki ekranı."
+
+msgid "Data, AI and web in the same studio"
+msgstr "Veri, yapay zeka ve web aynı stüdyoda"
+
+msgid "Every decision explained without jargon"
+msgstr "Her kararı teknik terim kullanmadan anlatırız"
+
+msgid "When we finish, you know how your system works"
+msgstr "İş bittiğinde sisteminizin nasıl çalıştığını siz de bilirsiniz"
+
+msgid "Experience."
+msgstr "Birikim."
+
+msgid "Jessica has worked with data since 2016. Cengizhan designs, writes and ships what you see on screen."
+msgstr "Jessica 2016'dan beri veriyle çalışıyor. Cengizhan ekranda gördüğünüz her şeyi tasarlıyor, yazıyor ve yayına alıyor."
+
+msgid "13 data projects in different sectors"
+msgstr "Farklı sektörlerde 13 veri projesi"
+
+msgid "Online stores, stock panels and QR menus already live"
+msgstr "Yayında olan mağazalar, stok panelleri ve QR menüler"
+
+msgid "The problem you have today is probably one we have already met"
+msgstr "Bugün yaşadığınız sorunla büyük ihtimalle daha önce karşılaştık"
+
+msgid "On time."
+msgstr "Dakiklik."
+
+msgid "We set the date together, and then we keep it."
+msgstr "Tarihi birlikte belirleriz, sonra da ona uyarız."
+
+msgid "A written plan before the work starts"
+msgstr "İş başlamadan önce yazılı bir plan"
+
+msgid "At every step you see something that works"
+msgstr "Her adımda çalışan bir şey görürsünüz"
+
+msgid "If something changes, you hear it from us first"
+msgstr "Bir şey değişirse ilk bizden duyarsınız"
+
+msgid "Result."
+msgstr "Sonuç."
+
+msgid "A good presentation is not a result. Something your team opens every day is."
+msgstr "Güzel bir sunum sonuç değildir. Ekibinizin her gün açtığı bir şey sonuçtur."
+
+msgid "We write down the goal on the first day"
+msgstr "Hedefi ilk günden yazıya dökeriz"
+
+msgid "Training and documents come with the work"
+msgstr "Eğitim ve belgeler işin içinde gelir"
+
+msgid "The code and the data are yours"
+msgstr "Kod da veri de sizindir"
+
+msgid "We don't start from zero. We rebuild what you already have, only better."
+msgstr "Sıfırdan başlamıyoruz. Zaten sahip olduklarınızı yeniden inşa ederiz, daha iyisiyle."
+
+msgid "From a company site to an online store, we design it, build it and put it live. You run it from your own panel, in as many languages as your customers speak."
+msgstr "Kurumsal siteden mağazaya, tasarlar, kurar ve yayına alırız. Siz kendi panelinizden yönetirsiniz, müşterileriniz kaç dil konuşuyorsa o kadar dilde."
+
+msgid "Company sites, stores, panels"
+msgstr "Kurumsal site, mağaza, panel"
+
+msgid "Designed on the phone first"
+msgstr "Önce telefonda tasarlanır"
+
+msgid "Explore web development"
+msgstr "Web geliştirmeye bakın"
+
+msgid "Hello!"
+msgstr "Merhaba!"
+
+msgid "Guests point their phone at the table and your menu opens in their language. When a price changes you update it yourself, nothing goes back to the printer."
+msgstr "Misafir telefonunu masaya tutar, menünüz onun dilinde açılır. Fiyat değişince kendiniz güncellersiniz, matbaaya hiçbir şey gitmez."
+
+msgid "For restaurants, bars and hotels"
+msgstr "Restoran, bar ve oteller için"
+
+msgid "Photos, allergens and prices in one place"
+msgstr "Fotoğraf, alerjen ve fiyat tek yerde"
+
+msgid "Explore QR menus"
+msgstr "QR menülere bakın"
+
+msgid "Your customer writes, the assistant answers: it books, replies to common questions and passes the serious ones to you. When it does not know something, it asks a person."
+msgstr "Müşteriniz yazar, asistan cevaplar: randevu alır, sık soruları yanıtlar, ciddi olanları size iletir. Bilmediği bir şey olursa insana sorar."
+
+msgid "On your site, WhatsApp, Instagram and Telegram"
+msgstr "Sitenizde, WhatsApp, Instagram ve Telegram'da"
+
+msgid "Also at night and on holidays"
+msgstr "Gece ve tatillerde de"
+
+msgid "Explore chatbots"
+msgstr "Chatbotlara bakın"
+
+msgid "Are you open on Sunday?"
+msgstr "Pazar günü açık mısınız?"
+
+msgid "Yes, from 10:00 to 16:00. Shall I book a table?"
+msgstr "Evet, 10.00 ile 16.00 arası. Masa ayırayım mı?"
+
+msgid "Table booked"
+msgstr "Masa ayrıldı"
+
+msgid "Sales say one number, accounting says another. We find out why, bring your sources together and leave you with reports that everybody trusts and opens."
+msgstr "Satış başka bir rakam söylüyor, muhasebe başka. Nedenini bulur, kaynaklarınızı birleştirir, herkesin güvendiği ve açtığı raporlar bırakırız."
+
+msgid "One definition for every number"
+msgstr "Her rakamın tek bir tanımı olur"
+
+msgid "Power BI, Qlik or what you already have"
+msgstr "Power BI, Qlik ya da elinizde ne varsa"
+
+msgid "Explore data consultancy"
+msgstr "Veri danışmanlığına bakın"
+
+msgid "Sales, all channels"
+msgstr "Satış, tüm kanallar"
+
+msgid "Same number for everyone"
+msgstr "Herkeste aynı rakam"
+
+msgid "We teach your team to read a chart, question a number and use AI without fear. We work on the files they open every day, not on generic slides."
+msgstr "Ekibinize grafiği okumayı, rakamı sorgulamayı ve yapay zekayı çekinmeden kullanmayı öğretiriz. Genel slaytlarla değil, her gün açtıkları dosyalarla."
+
+msgid "For people who are not technical"
+msgstr "Teknik olmayan ekipler için"
+
+msgid "On-site or remote, in English or Spanish"
+msgstr "Yerinde ya da uzaktan, İngilizce ya da İspanyolca"
+
+msgid "Explore training"
+msgstr "Eğitimlere bakın"
+
+msgid "Read the chart"
+msgstr "Grafiği oku"
+
+msgid "Ask the right question"
+msgstr "Doğru soruyu sor"
+
+msgid "Let AI do the draft"
+msgstr "Taslağı yapay zekaya yaptır"
+
+msgid "Now I get it!"
+msgstr "Şimdi anladım!"
+
+msgid "If somebody copies the same data from one tool to another every week, a machine should do it. We connect your tools, and AI only comes in where it really helps."
+msgstr "Biri her hafta aynı veriyi bir araçtan diğerine kopyalıyorsa bunu makine yapmalı. Araçlarınızı bağlarız, yapay zeka da yalnızca gerçekten işe yaradığı yere girer."
+
+msgid "Invoices, reports, reminders"
+msgstr "Faturalar, raporlar, hatırlatmalar"
+
+msgid "It stops and asks you when in doubt"
+msgstr "Emin olamazsa durur, size sorar"
+
+msgid "Explore automation"
+msgstr "Otomasyona bakın"
+
+msgid "0 clicks"
+msgstr "0 tıklama"
+
+msgid "What does manual work cost you in a year?"
+msgstr "Elle yapılan iş yılda kaça mal oluyor?"
+
+msgid "Copying reports, typing in invoices, writing the same email again. Put in your own numbers."
+msgstr "Rapor kopyalamak, fatura girmek, aynı e-postayı tekrar yazmak. Kendi rakamlarınızı koyun."
+
+msgid "People doing this work"
+msgstr "Bu işi yapan kişi"
+
+msgid "Hours a week per person"
+msgstr "Kişi başı haftalık saat"
+
+msgid "Cost per hour"
+msgstr "Saatlik maliyet"
+
+msgid "Part that can be automated"
+msgstr "Otomatikleşebilecek kısım"
+
+msgid "Cost per year"
+msgstr "Yıllık maliyet"
+
+msgid "See how we automate it"
+msgstr "Nasıl otomatikleştirdiğimize bakın"
+
+msgid "Based on 46 working weeks a year and 8 hours a day. The starting values are only an example."
+msgstr "Yılda 46 çalışma haftası ve günde 8 saat varsayıldı. Başlangıç değerleri yalnızca örnektir."
+
+msgid "Company site"
+msgstr "Kurumsal site"
+
+msgid "A site that speaks for you"
+msgstr "Sizi en iyi anlatan site"
+
+msgid "Who you are, what you do and why people should call you, clear in the first screen. Visitors read it in their own language, and every language has its own address in search engines."
+msgstr "Kimsiniz, ne yapıyorsunuz, neden sizi aramalılar, ilk ekranda belli olur. Ziyaretçi kendi dilinde okur, her dilin arama motorlarında ayrı bir adresi olur."
+
+msgid "Online store"
+msgstr "E-ticaret"
+
+msgid "From the window to the checkout"
+msgstr "Vitrinden ödemeye"
+
+msgid "A Shopify store or one built from scratch with Django. Products, filters, cart and payment work as one, and you see where a customer gives up."
+msgstr "Shopify ya da sıfırdan Django mağazası. Ürün, filtre, sepet ve ödeme tek parça çalışır, müşterinin nerede vazgeçtiğini görürsünüz."
+
+msgid "3D cinematic"
+msgstr "3D sinematik"
+
+msgid "3D cinematic sites"
+msgstr "3D sinematik siteler"
+
+msgid "The visitor scrolls and your product comes alive."
+msgstr "Ziyaretçi kaydırır, ürününüz canlanır."
+
+msgid "It starts whole."
+msgstr "Önce bütün hali."
+
+msgid "A single product on the screen. No crowd, no menu, just the thing you sell."
+msgstr "Ekranda tek bir ürün. Kalabalık yok, menü yok, yalnızca sattığınız şey."
+
+msgid "Then it opens up."
+msgstr "Sonra parçalarına ayrılır."
+
+msgid "With every scroll a part comes out, so people understand what is inside and what they are paying for."
+msgstr "Her kaydırmada bir parça çıkar. İnsanlar içinde ne olduğunu ve neye para verdiğini anlar."
+
+msgid "And it comes back together."
+msgstr "Ve yeniden birleşir."
+
+msgid "The film ends where you want: on the order button, the form or the next chapter."
+msgstr "Film istediğiniz yerde biter: sipariş düğmesinde, formda ya da sıradaki bölümde."
+
+msgid "A computer comes apart and goes back together as you scroll"
+msgstr "Siz kaydırdıkça bir bilgisayar parçalarına ayrılıyor ve yeniden birleşiyor"
+
+msgid "What is in the warehouse, on one screen"
+msgstr "Depoda ne var, tek ekranda"
+
+msgid "What came in, what went out and what is running low, on the same panel. Your team works from the browser, and each person sees only what they need."
+msgstr "Ne girdi, ne çıktı, ne azalıyor, aynı panelde. Ekibiniz tarayıcıdan çalışır, herkes yalnızca kendine gerekeni görür."
+
+msgid "SaaS and company software"
+msgstr "SaaS ve kurumsal yazılım"
+
+msgid "Your own software, in the browser"
+msgstr "Kendi yazılımınız, tarayıcıda"
+
+msgid "Subscriptions, teams, permissions, invoices, reports. If the ready-made package does not fit how you work, we build the one that does, in more than one language if you need it."
+msgstr "Abonelik, ekip, yetki, fatura, rapor. Hazır paket çalışma şeklinize uymuyorsa uyanını kurarız, gerekirse birden çok dilde."
+
+msgid "Members, roles and permissions"
+msgstr "Üyeler, roller ve yetkiler"
+
+msgid "Payments and invoices"
+msgstr "Ödeme ve faturalar"
+
+msgid "Connected to the tools you already use"
+msgstr "Kullandığınız araçlara bağlı"
+
+msgid "Overview"
+msgstr "Genel bakış"
+
+msgid "Members"
+msgstr "Üyeler"
+
+msgid "Active members"
+msgstr "Aktif üye"
+
+msgid "This month"
+msgstr "Bu ay"
+
+msgid "Teams"
+msgstr "Ekip"
+
+msgid "Admin"
+msgstr "Yönetici"
+
+msgid "Editor"
+msgstr "Editör"
+
+msgid "Websites that carry your business"
+msgstr "İşinizi yürüten web siteleri"
+
+msgid "From a company site to a stock app, from a multilingual platform to a store. We plan, design and build; you run it from the panel."
+msgstr "Kurumsal siteden stok uygulamasına, çok dilli platformdan mağazaya. Biz planlar, tasarlar, kurarız; siz panelden yönetirsiniz."
+
+msgid "On the phone first."
+msgstr "Önce telefonda."
+
+msgid "We start the design on the small screen. Whatever does not fit there was not needed anyway."
+msgstr "Tasarıma küçük ekrandan başlarız. Oraya sığmayan zaten gereksizdir."
+
+msgid "Tested on phone, tablet and computer"
+msgstr "Telefon, tablet ve bilgisayarda test edilir"
+
+msgid "Compressed images, light pages"
+msgstr "Sıkıştırılmış görseller, hafif sayfalar"
+
+msgid "Works with a keyboard and a screen reader too"
+msgstr "Klavye ve ekran okuyucuyla da kullanılır"
+
+msgid "Solid behind the scenes."
+msgstr "Arkası sağlam."
+
+msgid "The part nobody sees is as much a part of the job as the part everybody sees."
+msgstr "Görünmeyen kısım da en az görünen kısım kadar işin parçası."
+
+msgid "Django and PostgreSQL: well known and easy to maintain"
+msgstr "Django ve PostgreSQL: bilinen, bakımı kolay"
+
+msgid "Clean addresses, hreflang and a site map for search engines"
+msgstr "Arama motorları için temiz adresler, hreflang ve site haritası"
+
+msgid "Scan, choose, order."
+msgstr "Okut, seç, sipariş ver."
+
+msgid "QR menus for restaurants, hotels and bars. The guest points the phone at the table and your menu opens in their language. When a price changes, nothing goes back to the printer."
+msgstr "Restoran, otel ve barlar için QR menü. Misafir telefonunu masaya tutar, menünüz onun dilinde açılır. Fiyat değişince matbaaya gitmezsiniz."
+
+msgid "Try the menu"
+msgstr "Menüyü deneyin"
+
+msgid "No app needed."
+msgstr "Uygulama yok."
+
+msgid "Nothing to download, no account, no waiting. The camera is enough."
+msgstr "İndirme, üyelik, bekleme yok. Kamera yeterli."
+
+msgid "Photo, description and price on the same screen"
+msgstr "Fotoğraf, açıklama ve fiyat aynı ekranda"
+
+msgid "The language follows the phone and changes with one tap"
+msgstr "Dil telefondan algılanır, bir dokunuşla değişir"
+
+msgid "Allergens and diet notes on every dish"
+msgstr "Alerjen ve diyet bilgisi her üründe"
+
+msgid "Change the price, watch the phone"
+msgstr "Fiyatı siz değiştirin, telefona bakın"
+
+msgid "Your panel is on one side, the guest's phone on the other. Raise a price or mark a dish as sold out."
+msgstr "Bir yanda sizin paneliniz, diğer yanda misafirin telefonu. Bir fiyatı artırın ya da bir ürünü tükendi yapın."
+
+msgid "Kitchen"
+msgstr "Mutfak"
+
+msgid "Bar"
+msgstr "Bar"
+
+msgid "Sample menu and prices."
+msgstr "Örnek menü ve fiyatlar."
+
+msgid "Vegetarian only"
+msgstr "Yalnızca vejetaryen"
+
+msgid "Did your number change? Correct it once, and people who scanned the card before see the new one too. CV, portfolio, app link or booking page, all in one code."
+msgstr "Numaranız mı değişti? Bir kez düzeltin, kartı daha önce okutanlar da yenisini görsün. CV, portföy, uygulama linki ya da rezervasyon sayfası, hepsi tek kodda."
+
+msgid "One tap"
+msgstr "Tek dokunuş"
+
+msgid "Site, map, social media"
+msgstr "Site, harita, sosyal medya"
+
+msgid "Open the card"
+msgstr "Kartı açın"
+
+msgid "On the table in four steps"
+msgstr "Dört adımda masada"
+
+msgid "Your customer asked. The answer is ready."
+msgstr "Müşteriniz sordu. Cevap hazır."
+
+msgid "We build assistants that book appointments, answer questions and pass the serious requests to you. They work on your site, WhatsApp, Instagram and Telegram."
+msgstr "Randevu alan, soruları yanıtlayan, ciddi talebi size ileten asistanlar kuruyoruz. Sitenizde, WhatsApp, Instagram ve Telegram'da çalışır."
+
+msgid "Try it live"
+msgstr "Canlı deneyin"
+
+msgid "While you sleep."
+msgstr "Siz uyurken."
+
+msgid "The message comes at 23:40. If it waits until morning, the customer writes to somebody else."
+msgstr "Mesaj 23.40'ta gelir. Sabaha kadar beklerse müşteri başkasına yazar."
+
+msgid "An immediate reply to common questions"
+msgstr "Sık sorulara hemen yanıt"
+
+msgid "Number and request saved, your list ready in the morning"
+msgstr "Numara ve talep kaydedilir, sabah listeniz hazır"
+
+msgid "It does not make things up, it hands over to you"
+msgstr "Bilmediğini uydurmaz, size aktarır"
+
+msgid "Pick a scenario and watch"
+msgstr "Bir senaryo seçin, izleyin"
+
+msgid "We write the bot around the way you work. See how the same bot does three different jobs."
+msgstr "Botu sizin iş akışınıza göre yazıyoruz. Aynı bot üç farklı işi nasıl yapıyor, bakın."
+
+msgid "Asking about an order"
+msgstr "Sipariş soruyor"
+
+msgid "“Where is my parcel?”"
+msgstr "“Kargom nerede?”"
+
+msgid "Asking for a quote"
+msgstr "Teklif istiyor"
+
+msgid "“I need a new website.”"
+msgstr "“Yeni bir site istiyorum.”"
+
+msgid "Writing at night"
+msgstr "Gece yazıyor"
+
+msgid "“Is anybody there?”"
+msgstr "“Kimse var mı?”"
+
+msgid "Sample conversations."
+msgstr "Örnek konuşmalar."
+
+msgid "online"
+msgstr "çevrimiçi"
+
+msgid "Is this still available?"
+msgstr "Bu hâlâ var mı?"
+
+msgid "Yes! Shall I put one aside for you?"
+msgstr "Evet! Sizin için bir tane ayırayım mı?"
+
+msgid "Here is this week's report."
+msgstr "İşte bu haftanın raporu."
+
+msgid "The team only takes the hard questions"
+msgstr "Ekip sadece zor sorulara bakar"
+
+msgid "🔥 Perfect fit! I am passing this to the team. What's your email?"
+msgstr "🔥 Tam bize göre! Ekibe iletiyorum. E-posta adresiniz nedir?"
+
+msgid "Is anybody there?"
+msgstr "Kimse var mı?"
+
+msgid "Got it! Leave your number and I will add it to the morning list 📞"
+msgstr "Tamam! Numaranızı bırakın, sabah listesine ekleyeyim 📞"
+
+msgid "✅ Saved! The team will see it first thing. Sleep well! 😴"
+msgstr "✅ Kaydettim! Ekip sabah ilk iş görecek. İyi uykular! 😴"
+
+msgid "We map what you already have, agree on one source of truth and turn it into reports people actually use. No jargon, and nothing you have gets thrown away."
+msgstr "Elinizdekini haritalıyor, tek bir doğru kaynakta uzlaşıyor, insanların gerçekten kullandığı raporlara çeviriyoruz. Teknik terim yok, elinizdekini çöpe atmak da yok."
+
+msgid "See the example"
+msgstr "Örneği görün"
+
+msgid "Which number is right?"
+msgstr "Hangi rakam doğru?"
+
+msgid "Most businesses do not have a data problem. They have this problem:"
+msgstr "Çoğu işletmenin veri sorunu yok. Şu sorunu var:"
+
+msgid "“My table says something else.”"
+msgstr "“Benim tabloda başka çıkıyor.”"
+
+msgid "“The report will be ready on Friday.”"
+msgstr "“Rapor cuma günü hazır olur.”"
+
+msgid "“There is a dashboard, but nobody opens it.”"
+msgstr "“Pano var ama kimse açmıyor.”"
+
+msgid "One source."
+msgstr "Tek kaynak."
+
+msgid "We start from your questions, not from a new platform."
+msgstr "Yeni bir platformla değil, sorularınızla başlıyoruz."
+
+msgid "Sources, owners and gaps written down"
+msgstr "Kaynaklar, sahipler ve boşluklar yazılı"
+
+msgid "The report refreshes itself"
+msgstr "Rapor kendini yeniler"
+
+msgid "Sales team"
+msgstr "Satış ekibi"
+
+msgid "Returns (5,200 €) and cancellations (3,300 €) not deducted"
+msgstr "İade (5.200 €) ve iptal (3.300 €) düşülmemiş"
+
+msgid "Accounting"
+msgstr "Muhasebe"
+
+msgid "Returns and cancellations deducted, shipping left out"
+msgstr "İade ve iptal düşülmüş, kargo hariç"
+
+msgid "Store panel"
+msgstr "Mağaza paneli"
+
+msgid "Shipping fees (4,750 €) counted as sales"
+msgstr "Kargo ücreti (4.750 €) cirodan sayılmış"
+
+msgid "Three reports, three totals. Why?"
+msgstr "Üç rapor, üç ciro. Neden?"
+
+msgid "Same month, same company. Press the button and see where the difference comes from."
+msgstr "Aynı ay, aynı şirket. Düğmeye basın, farkın nereden geldiğini görün."
+
+msgid "One definition: returns and cancellations deducted, shipping left out"
+msgstr "Tek tanım: iade ve iptal düşülmüş, kargo hariç"
+
+msgid "Sample figures."
+msgstr "Örnek rakamlar."
+
+msgid "If one of these sounds like you, we should talk."
+msgstr "Bunlardan biri size tanıdık geliyorsa konuşalım."
+
+msgid "From the mess you have to decisions you trust, in four steps"
+msgstr "Dört adımda karışıklıktan güvendiğiniz kararlara"
+
+msgid "The hard part is rarely the technology. It is that nobody explains it clearly. We teach your team to read data and use AI with confidence, on their own work."
+msgstr "Zor olan çoğu zaman teknoloji değil, kimsenin onu açıkça anlatmaması. Ekibinize veriyi okumayı ve yapay zekayı güvenle kullanmayı kendi işleri üzerinde öğretiyoruz."
+
+msgid "With your own data."
+msgstr "Kendi verinizle."
+
+msgid "People forget a textbook example. They do not forget the file they open on Monday."
+msgstr "Ders kitabı örneği unutulur. Pazartesi açtıkları dosya unutulmaz."
+
+msgid "First we learn your team's level and tools"
+msgstr "Önce ekibin seviyesini ve araçlarını öğreniriz"
+
+msgid "The exercises come from your own tables"
+msgstr "Alıştırmalar sizin tablolarınızdan çıkar"
+
+msgid "They do it themselves, we do not just talk"
+msgstr "Biz anlatıp geçmeyiz, onlar kendileri yapar"
+
+msgid "Build your session"
+msgstr "Oturumunuzu kurun"
+
+msgid "What should it be about?"
+msgstr "Konu ne olsun?"
+
+msgid "How much time do you have?"
+msgstr "Ne kadar vaktiniz var?"
+
+msgid "90 minutes"
+msgstr "90 dakika"
+
+msgid "Half a day"
+msgstr "Yarım gün"
+
+msgid "A full day"
+msgstr "Tam gün"
+
+msgid "Where?"
+msgstr "Nerede?"
+
+msgid "On-site"
+msgstr "Yerinde"
+
+msgid "For teams who feel left behind by their own tools"
+msgstr "Kendi araçlarının gerisinde kaldığını hisseden ekipler için"
+
+msgid "Training that sticks, because it is built on your work"
+msgstr "Akılda kalan eğitim, çünkü sizin işiniz üzerine kurulu"
+
+msgid "What people ask before booking"
+msgstr "Oturum ayırtmadan önce sorulanlar"
+
+msgid "Training makes everything else work"
+msgstr "Eğitim olunca gerisi de yerine oturur"
+
+msgid "If your team copies data between tools every week, a machine should do it. We find those steps, connect your tools and add AI only where it genuinely helps."
+msgstr "Ekibiniz her hafta araçtan araca veri kopyalıyorsa bunu makine yapmalı. O adımları bulur, araçlarınızı bağlar, yapay zekayı yalnızca gerçekten işe yaradığı yere koyarız."
+
+msgid "Watch the flow"
+msgstr "Akışı izleyin"
+
+msgid "One trigger is enough."
+msgstr "Bir tetik yeter."
+
+msgid "An email comes in and the rest runs on its own."
+msgstr "E-posta gelir, gerisi kendiliğinden yürür."
+
+msgid "Your tools talk to each other"
+msgstr "Araçlarınız birbiriyle konuşur"
+
+msgid "How to switch it off is written down too"
+msgstr "Nasıl kapatılacağı da belgede yazar"
+
+msgid "The email arrives"
+msgstr "E-posta gelir"
+
+msgid "The supplier sends the invoice as usual. Nobody has to open it."
+msgstr "Tedarikçi faturayı her zamanki gibi gönderir. Kimsenin açması gerekmez."
+
+msgid "The document is read"
+msgstr "Belge okunur"
+
+msgid "Supplier, date and total are picked out of the page."
+msgstr "Tedarikçi, tarih ve toplam sayfadan çıkarılır."
+
+msgid "AI finds out what it is"
+msgstr "Yapay zeka türünü bulur"
+
+msgid "An order, a contract or an expense? If it is not sure, it asks a person."
+msgstr "Sipariş mi, sözleşme mi, gider mi? Emin değilse bir insana sorar."
+
+msgid "It goes to the right desk"
+msgstr "Doğru masaya gider"
+
+msgid "An expense invoice belongs to accounting, so that is where it goes."
+msgstr "Gider faturası muhasebenin işidir, o yüzden oraya gider."
+
+msgid "The record is written"
+msgstr "Kayıt yazılır"
+
+msgid "A new line appears in the table, without typing and without typos."
+msgstr "Tabloya yeni bir satır eklenir, elle yazmadan ve yazım hatası olmadan."
+
+msgid "The team is told"
+msgstr "Ekibe haber verilir"
+
+msgid "One short message, and everybody goes on with their real work."
+msgstr "Kısa bir mesaj, sonra herkes asıl işine devam eder."
+
+msgid "When an invoice arrives"
+msgstr "Bir fatura geldiğinde"
+
+msgid "For teams losing hours to work a machine could do"
+msgstr "Makinenin yapabileceği işe saatlerini veren ekipler için"
+
+msgid "Less busywork, more done, and no black boxes"
+msgstr "Daha az angarya, daha çok iş, kara kutu yok"
+
+msgid "What do we automate, and what do we leave alone?"
+msgstr "Neyi otomatikleştiririz, neyi bırakırız?"
+
+msgid "Not everything should be automatic. We tell you from the start what is not worth it."
+msgstr "Her şey otomatik olmamalı. Karşılığını vermeyecek olanı baştan söyleriz."
+
+msgid "Leave it to people"
+msgstr "İnsanda kalsın"
+
+msgid "Difficult talks with customers"
+msgstr "Müşteriyle zor konuşmalar"
+
+msgid "Jobs done twice a year"
+msgstr "Yılda iki kez yapılan işler"
+
+msgid "Rules that change every time"
+msgstr "Kuralı her seferinde değişenler"
+
+msgid "Approvals that need someone responsible"
+msgstr "Sorumluluk gerektiren onaylar"
+
+msgid "A good candidate"
+msgstr "İyi aday"
+
+msgid "Done the same way every week"
+msgstr "Her hafta aynı şekilde yapılan"
+
+msgid "Many items, few decisions"
+msgstr "Çok adet, az karar"
+
+msgid "A typo costs real money"
+msgstr "Yazım hatası pahalıya patlayan"
+
+msgid "Two programs that do not talk"
+msgstr "İki programın konuşmadığı yer"
+
+msgid "We automate what pays off, not what is in fashion"
+msgstr "Moda olanı değil, karşılığını vereni otomatikleştiririz"
+
+msgid "Straight answers on AI and automation"
+msgstr "Yapay zeka ve otomasyon üzerine net cevaplar"
+
+msgid "Automation works better on a clean foundation"
+msgstr "Otomasyon sağlam bir temel üzerinde daha iyi çalışır"
+
+msgid "Work we built and put live"
+msgstr "Kurduğumuz ve yayına aldığımız işler"
+
+msgid "From a store to a stock panel, from a community site to a QR menu. Six projects are live, and thirteen data projects stand behind us."
+msgstr "Mağazadan stok paneline, topluluk sitesinden QR menüye. Altı proje yayında, on üç veri projesi arkamızda."
+
+msgid "See the projects"
+msgstr "Projelere bakın"
+
+msgid "Data experience"
+msgstr "Veri deneyimi"
+
+msgid "All of it is live."
+msgstr "Hepsi yayında."
+
+msgid "Not drafts or slides: things people use."
+msgstr "Taslak ya da sunum değil, insanların kullandığı işler."
+
+msgid "We do not name clients without permission"
+msgstr "Müşteri adlarını izinsiz yazmıyoruz"
+
+msgid "Names are hidden in the screenshots"
+msgstr "Ekran görüntülerinde adlar gizli"
+
+msgid "We can show them live when we talk"
+msgstr "Görüşmede canlı gösterebiliriz"
+
+msgid "Built on"
+msgstr "Altyapı"
+
+msgid "A store that works from window to checkout"
+msgstr "Vitrinden ödemeye çalışan mağaza"
+
+msgid "QR menu"
+msgstr "QR menü"
+
+msgid "The menu that opens from the table"
+msgstr "Masadaki QR'dan açılan menü"
+
+msgid "Stock panel"
+msgstr "Stok paneli"
+
+msgid "Web app"
+msgstr "Web uygulaması"
+
+msgid "And three more"
+msgstr "Ve üçü daha"
+
+msgid "13 data projects, from 2016 to today"
+msgstr "13 veri projesi, 2016'dan bugüne"
+
+msgid "The studio is young, the experience behind it is not. Every bar is a real project Jessica worked on."
+msgstr "Stüdyo genç, arkasındaki deneyim değil. Her çubuk Jessica'nın çalıştığı gerçek bir proje."
+
+msgid "Professional services"
+msgstr "Profesyonel hizmetler"
+
+msgid "Retail and e-commerce"
+msgstr "Perakende ve e-ticaret"
+
+msgid "Manufacturing"
+msgstr "Üretim"
+
+msgid "Logistics and distribution"
+msgstr "Lojistik ve dağıtım"
+
+msgid "Clinics and healthcare"
+msgstr "Klinik ve sağlık"
+
+msgid "Online marketing"
+msgstr "Dijital pazarlama"
+
+msgid "Finance and SaaS"
+msgstr "Finans ve SaaS"
+
+msgid "Human resources"
+msgstr "İnsan kaynakları"
+
+msgid "Hotels and restaurants"
+msgstr "Otel ve restoran"
+
+msgid "Agencies"
+msgstr "Ajanslar"
+
+msgid "The situation today"
+msgstr "Bugünkü durum"
+
+msgid "How we solve it"
+msgstr "Nasıl çözüyoruz"
+
+msgid "What you see in the first 90 days"
+msgstr "İlk 90 günde ne görürsünüz"
+
+msgid "Next: 3 to 6 months"
+msgstr "Sonra: 3 ile 6 ay"
+
+msgid "Later: 6 to 18 months"
+msgstr "Daha sonra: 6 ile 18 ay"
+
+msgid "Does this problem sound familiar?"
+msgstr "Bu sorun size de tanıdık mı?"
+
+msgid "Ten real problems companies meet when data piles up, and how we solve each one. Choose your sector and see what happens in the first 90 days."
+msgstr "Veri birikince şirketlerin karşılaştığı on gerçek sorun ve her birini nasıl çözdüğümüz. Sektörünüzü seçin, ilk 90 günde ne olur, görün."
+
+msgid "Find your case"
+msgstr "Senaryonuzu bulun"
+
+msgid "Ask us"
+msgstr "Bize sorun"
+
+msgid "Quick wins first."
+msgstr "Önce hızlı kazanç."
+
+msgid "You see something useful before the big project. First the three most urgent reports, then one data model, and the forecasts last."
+msgstr "Büyük projeyi beklemeden işe yarayan bir şey görürsünüz. Önce en acil üç rapor, sonra tek veri modeli, en son tahmin."
+
+msgid "Building smarter digital experiences, together."
+msgstr "Daha akıllı dijital deneyimler, birlikte."
+
+msgid "There are two of us. The person who sells you the project is the person who does it. While one questions the numbers, the other builds the screen."
+msgstr "İki kişiyiz. Projenizi satan kişi ile yapan kişi aynı. Biri rakamı sorgularken diğeri ekranı kurar."
+
+msgid "You have the last word."
+msgstr "Son sözü siz söylersiniz."
+
+msgid "We explain every step in plain language. We do not hand over anything you do not understand, and nothing goes live until you approve it."
+msgstr "Her adımı sade dille anlatırız. Anlamadığınız bir şeyi teslim etmiyoruz, onaylamadığınız bir şeyi yayına almıyoruz."
+
+msgid "Who does what?"
+msgstr "Kim ne yapıyor?"
+
+msgid "We are both involved in most projects."
+msgstr "Projelerin çoğunda ikimiz de varız."
+
+msgid "The data side: Jessica"
+msgstr "Veri tarafı: Jessica"
+
+msgid "Mapping, governance, reports, training. She asks the questions in the first meeting."
+msgstr "Haritalama, yönetişim, raporlar, eğitim. İlk görüşmede soruları soran kişi."
+
+msgid "The web side: Cengizhan"
+msgstr "Web tarafı: Cengizhan"
+
+msgid "Sites, apps, chatbots, automation. The one who puts it live at night."
+msgstr "Siteler, uygulamalar, chatbotlar, otomasyon. Gece yayına alan kişi."
+
+msgid "What we share"
+msgstr "Ortak nokta"
+
+msgid "What one builds, the other tests. If one of us does not understand it, you never receive it."
+msgstr "Birinin kurduğunu diğeri dener. İkimizden biri anlamıyorsa size gitmez."
+
+msgid "Technology that works for people"
+msgstr "İnsanlar için çalışan teknoloji"
+
+msgid "If technology does not make work easier, it is just more work. We are here to build what helps, not what looks impressive."
+msgstr "Teknoloji işi kolaylaştırmıyorsa fazladan iştir. Biz işe yarayanı kurmak için varız, etkileyici görüneni değil."
+
+msgid "Meet the team"
+msgstr "Ekiple tanışın"
+
+msgid "Most make you choose."
+msgstr "Çoğu seçtiriyor."
+
+msgid "We stand right in the middle."
+msgstr "Biz tam ortadayız."
+
+msgid "From Barcelona, in every language"
+msgstr "Barselona'dan, her dilde"
+
+msgid "We want a future where AI is within reach of small businesses too, and where it is honest and easy to explain. We get there one product at a time."
+msgstr "Yapay zekanın küçük işletmeler için de ulaşılabilir, dürüst ve kolay açıklanabilir olduğu bir gelecek istiyoruz. Oraya ürün ürün gidiyoruz."
+
+msgid "People decide."
+msgstr "Karar insanda."
+
+msgid "AI helps, it does not replace judgement."
+msgstr "Yapay zeka yardım eder, yargının yerini almaz."
+
+msgid "Tools that can explain why they said something"
+msgstr "Neden böyle dediğini açıklayabilen araçlar"
+
+msgid "The final approval always belongs to a person"
+msgstr "Son onay her zaman bir insanda"
+
+msgid "Your data with your permission, and only as much as needed"
+msgstr "Veriniz izninizle, gerektiği kadar"
+
+msgid "Where did we come from?"
+msgstr "Nereden geldik?"
+
+msgid "The studio was founded in 2025. The story started earlier."
+msgstr "Stüdyo 2025'te kuruldu. Hikaye daha önce başladı."
+
+msgid "Jessica enters the world of data as a business intelligence consultant."
+msgstr "Jessica veri dünyasına iş zekası danışmanı olarak giriyor."
+
+msgid "She builds a data department from zero in a multinational company."
+msgstr "Bir çokuluslu şirkette sıfırdan veri departmanı kuruyor."
+
+msgid "G-Fenix is founded in Barcelona. In March we are at MWC."
+msgstr "G-Fenix Barselona'da kuruluyor. Mart ayında MWC'deyiz."
+
+msgid "Today"
+msgstr "Bugün"
+
+msgid "Websites, menus, chatbots and data projects, in four languages."
+msgstr "Siteler, menüler, chatbotlar ve veri projeleri, dört dilde."
+
+msgid "Your order is on its way"
+msgstr "Siparişiniz yolda"
+
+msgid "It arrives on Friday."
+msgstr "Cuma günü elinizde."
+
+msgid "The estimated delivery window is subject to carrier availability."
+msgstr "Tahmini teslimat aralığı taşıyıcının uygunluğuna bağlıdır."
+
+msgid "Bigger text"
+msgstr "Büyük yazı"
+
+msgid "Contrast"
+msgstr "Kontrast"
+
+msgid "Simpler"
+msgstr "Daha sade"
+
+msgid "Where are we going?"
+msgstr "Nereye gidiyoruz?"
+
+msgid "What we saw, what we read"
+msgstr "Gördüklerimiz, okuduklarımız"
+
+msgid "Notes from MWC Barcelona and the sources our team really reads."
+msgstr "MWC Barselona'dan notlar ve ekipçe gerçekten okuduğumuz kaynaklar."
+
+msgid "MWC notes"
+msgstr "MWC notları"
+
+msgid "What did we see inside?"
+msgstr "İçeride ne gördük?"
+
+msgid "Humanoid robots, stands with AI and a very big crowd. Our notes and videos are below."
+msgstr "İnsansı robotlar, yapay zekalı standlar ve bolca kalabalık. Notlarımız ve videolarımız aşağıda."
+
+msgid "In March we were at the Mobile World Congress in Barcelona, the largest mobile technology fair in the world. We looked closely at AI products, 5G, smart city systems and digital health applications."
+msgstr "Mart ayında Barselona'daki Mobile World Congress'teydik, dünyanın en büyük mobil teknoloji fuarında. Yapay zekalı ürünleri, 5G'yi, akıllı şehir sistemlerini ve dijital sağlık uygulamalarını yakından inceledik."
+
+msgid "Our entry badge"
+msgstr "Giriş kartımız"
+
+msgid "(1 square = {n} days)"
+msgstr "(1 kare = {n} gün)"
+
+msgid "250 g, root vegetables"
+msgstr "250 g, kök sebze"
+
+msgid "AI for non-technical people"
+msgstr "Teknik olmayanlar için yapay zeka"
+
+msgid "Accessibility"
+msgstr "Erişilebilirlik"
+
+msgid "All browsers"
+msgstr "Tüm tarayıcılar"
+
+msgid "Approve"
+msgstr "Onayla"
+
+msgid "Approved"
+msgstr "Onaylandı"
+
+msgid "Asking the right question"
+msgstr "Doğru soruyu sormak"
+
+msgid "Audience"
+msgstr "Kitle"
+
+msgid "Bagel"
+msgstr "Simit"
+
+msgid "Branch sales"
+msgstr "Şube satışları"
+
+msgid "Budget"
+msgstr "Bütçe"
+
+msgid "Building your first dashboard from scratch"
+msgstr "İlk panonuzu sıfırdan kurmak"
+
+msgid "Burrata and rocket"
+msgstr "Burrata ve roka"
+
+msgid "Checking the output"
+msgstr "Çıkan sonucu kontrol etmek"
+
+msgid "Client panel"
+msgstr "Müşteri paneli"
+
+msgid "Clinic"
+msgstr "Klinik"
+
+msgid "Closing drags on"
+msgstr "Kapanış uzuyor"
+
+msgid "Cold"
+msgstr "Soğuk"
+
+msgid "Content"
+msgstr "İçerik"
+
+msgid "Contract"
+msgstr "Sözleşme"
+
+msgid "Croissant"
+msgstr "Kruvasan"
+
+msgid "Data literacy basics"
+msgstr "Veri okuryazarlığının temelleri"
+
+msgid "Date"
+msgstr "Tarih"
+
+msgid "Details"
+msgstr "Detaylar"
+
+msgid "Do you have a table for 4 tomorrow?"
+msgstr "Yarın 4 kişilik masanız var mı?"
+
+msgid "Does this match accounting?"
+msgstr "Muhasebeyle tutuyor mu?"
+
+msgid "E-shop"
+msgstr "E-ticaret"
+
+msgid "Egg, guanciale"
+msgstr "Yumurta, guanciale"
+
+msgid "English or Spanish"
+msgstr "İngilizce ya da İspanyolca"
+
+msgid "Expense"
+msgstr "Gider"
+
+msgid "Expense invoice"
+msgstr "Gider faturası"
+
+msgid "Factory"
+msgstr "Üretim"
+
+msgid "February"
+msgstr "Şubat"
+
+msgid "Finance"
+msgstr "Finans"
+
+msgid "First"
+msgstr "Önce"
+
+msgid "Five common mistakes"
+msgstr "Sık yapılan beş hata"
+
+msgid "Forecasting"
+msgstr "Tahmin"
+
+msgid "Format"
+msgstr "Format"
+
+msgid "Forms"
+msgstr "Formlar"
+
+msgid "Full day, 6 hours"
+msgstr "Tam gün, 6 saat"
+
+msgid "Goal"
+msgstr "Hedef"
+
+msgid "Grilled tenderloin"
+msgstr "Izgara bonfile"
+
+msgid "HR"
+msgstr "İK"
+
+msgid "Half day, 3–4 hours"
+msgstr "Yarım gün, 3–4 saat"
+
+msgid "Hotel"
+msgstr "Otel"
+
+msgid "How do I return something?"
+msgstr "İade nasıl yapıyorum?"
+
+msgid "I have sent the label to your email. Just stick it on the box."
+msgstr "Etiketi e-postanıza gönderdim. Kutuya yapıştırmanız yeterli."
+
+msgid "INVOICE"
+msgstr "FATURA"
+
+msgid "In stock"
+msgstr "Stokta"
+
+msgid "Invoice saved"
+msgstr "Fatura kaydedildi"
+
+msgid "Is there a discount for bulk orders?"
+msgstr "Toplu alımda indirim var mı?"
+
+msgid "January"
+msgstr "Ocak"
+
+msgid "KPIs come late"
+msgstr "KPI geç geliyor"
+
+msgid "Later"
+msgstr "En son"
+
+msgid "Lemon, capers"
+msgstr "Limon, kapari"
+
+msgid "Length"
+msgstr "Süre"
+
+msgid "Live:"
+msgstr "Yayında:"
+
+msgid "Logistics"
+msgstr "Lojistik"
+
+msgid "Loose files"
+msgstr "Dağınık dosya"
+
+msgid "Lower the price"
+msgstr "Fiyatı düşür"
+
+msgid "Make the numbers agree"
+msgstr "Rakamları tek tanımda buluştur"
+
+msgid "Margin unknown"
+msgstr "Kâr belirsiz"
+
+msgid "Menu"
+msgstr "Menü"
+
+msgid "No more guessing"
+msgstr "Tahmin yok"
+
+msgid "Nobody had to click anything."
+msgstr "Kimsenin tıklaması gerekmedi."
+
+msgid "Nova Bakery"
+msgstr "Nova Fırın"
+
+msgid "Nova Flour"
+msgstr "Nova Un"
+
+msgid "Now I get it."
+msgstr "Şimdi anladım."
+
+msgid "On its way. It will be with you tomorrow afternoon."
+msgstr "Yolda. Yarın öğleden sonra elinizde."
+
+msgid "On-site, Barcelona area"
+msgstr "Yerinde, Barselona ve çevresi"
+
+msgid "One data model"
+msgstr "Tek veri modeli"
+
+msgid "Ongoing"
+msgstr "Sürüyor"
+
+msgid "Orange, prosecco"
+msgstr "Portakal, prosecco"
+
+msgid "Order"
+msgstr "Sipariş"
+
+msgid "Order now"
+msgstr "Sipariş ver"
+
+msgid "Our suggestion"
+msgstr "Önerimiz"
+
+msgid "Photo"
+msgstr "Fotoğraf"
+
+msgid "Power BI and dashboards"
+msgstr "Power BI ve panolar"
+
+msgid "Practice with your own data"
+msgstr "Kendi verinizle alıştırma"
+
+msgid "Problem"
+msgstr "Sorun"
+
+msgid "Products"
+msgstr "Ürünler"
+
+msgid "Raise the price"
+msgstr "Fiyatı artır"
+
+msgid "Reading charts and spotting traps"
+msgstr "Grafik okumak ve tuzakları fark etmek"
+
+msgid "Reading your own report together"
+msgstr "Kendi raporunuzu birlikte okumak"
+
+msgid "Reads"
+msgstr "Okur"
+
+msgid "Remote, live"
+msgstr "Uzaktan, canlı"
+
+msgid "Reports by hand"
+msgstr "Rapor elle"
+
+msgid "Sales"
+msgstr "Satış"
+
+msgid "Sea bass fillet"
+msgstr "Levrek fileto"
+
+msgid "Sector"
+msgstr "Sektör"
+
+msgid "Sends"
+msgstr "Gönderir"
+
+msgid "Shallow"
+msgstr "Yüzeysel"
+
+msgid "Sharing the dashboard with the team"
+msgstr "Panoyu ekiple paylaşmak"
+
+msgid "Shop"
+msgstr "Dükkan"
+
+msgid "Sold out"
+msgstr "Tükendi"
+
+msgid "Sorts"
+msgstr "Ayırır"
+
+msgid "Sourdough"
+msgstr "Ekşi mayalı"
+
+msgid "Start"
+msgstr "Başla"
+
+msgid "Start over"
+msgstr "Baştan başla"
+
+msgid "Stock is off"
+msgstr "Stok tutmuyor"
+
+msgid "Stops not logged"
+msgstr "Duruş kaydı yok"
+
+msgid "Supplier"
+msgstr "Tedarikçi"
+
+msgid "Table"
+msgstr "Masa"
+
+msgid "Tap a project: the problem and the solution open right below it."
+msgstr "Bir projeye tıklayın: sorun ve çözüm hemen altında açılır."
+
+msgid "Telling a number in one sentence"
+msgstr "Bir rakamı tek cümlede anlatmak"
+
+msgid "That is all."
+msgstr "Hepsi bu."
+
+msgid "The team should answer that one. I have noted your number and they will call you."
+msgstr "Buna ekip cevap vermeli. Numaranızı not aldım, sizi arayacaklar."
+
+msgid "Then"
+msgstr "Sonra"
+
+msgid "Three totals"
+msgstr "Üç ayrı ciro"
+
+msgid "Tills don’t talk"
+msgstr "Kasalar kopuk"
+
+msgid "Tomato, basil"
+msgstr "Domates, fesleğen"
+
+msgid "Total revenue"
+msgstr "Toplam ciro"
+
+msgid "Urgent reports"
+msgstr "Acil raporlar"
+
+msgid "Vanilla"
+msgstr "Vanilya"
+
+msgid "Warm bread, every morning"
+msgstr "Her sabah sıcak ekmek"
+
+msgid "What happened here?"
+msgstr "Burada ne oldu?"
+
+msgid "What happens"
+msgstr "Ne olur"
+
+msgid "What never to paste: privacy"
+msgstr "Neyi asla yapıştırmamalı: gizlilik"
+
+msgid "When"
+msgstr "Ne zaman"
+
+msgid "Where is my parcel?"
+msgstr "Kargom nerede?"
+
+msgid "Who drives sales"
+msgstr "Satış nereden"
+
+msgid "Writing prompts for your own work"
+msgstr "Kendi işiniz için komut yazmak"
+
+msgid "Yes, I checked every line."
+msgstr "Evet, her satıra baktım."
+
+msgid "Yes, one button."
+msgstr "Evet, tek düğme."
+
+msgid "Yes: 19:30 or 21:00. Which one shall I hold?"
+msgstr "Var: 19.30 ya da 21.00. Hangisini ayırayım?"
+
+msgid "You"
+msgstr "Siz"
+
+msgid "Your own small assistant"
+msgstr "Kendi küçük asistanınız"
+
+msgid "answer"
+msgstr "cevap"
+
+msgid "campaign!"
+msgstr "kampanya!"
+
+msgid "hours"
+msgstr "saat"
+
+msgid "returns"
+msgstr "iade"
+
+msgid "why did it grow?"
+msgstr "neden arttı?"
+
+msgid "your own table"
+msgstr "kendi tablonuz"
+
+msgid "yoursite.com"
+msgstr "siteniz.com"
+
+msgid "{n} days you could get back"
+msgstr "Geri kazanabileceğiniz {n} gün"
+
+msgid "{n} working days a year"
+msgstr "Yılda {n} iş günü"
+
+msgid "Scope"
+msgstr "Tanıma"
+
+msgid "AI &amp; Automation"
+msgstr "Yapay Zeka ve Otomasyon"
+
+msgid "Chatbots & AI Agents"
+msgstr "Chatbotlar ve AI Ajanları"
+
+msgid "AI and process automation by G-Fenix. Smart workflows, AI agents and automated pipelines to reduce manual work and scale your business operations."
+msgstr "G-Fenix ile yapay zeka ve süreç otomasyonu. Elle yapılan işi azaltan akıllı iş akışları, AI ajanları ve otomatik veri hatları."
+
+msgid "AI-powered chatbots and virtual agents by G-Fenix. Automate customer support, lead capture and FAQs with smart conversational AI — multilingual and ready to deploy."
+msgstr "G-Fenix'ten yapay zeka destekli chatbotlar. Müşteri desteğini, talep toplamayı ve sık soruları çok dilli bir asistanla otomatikleştirin."
+
+msgid "Data Expert Consultancy by G-Fenix. Strategy, governance, BI dashboards and analytics solutions — turn your raw data into strategic decisions."
+msgstr "G-Fenix veri danışmanlığı. Strateji, yönetişim, BI panoları ve analitik: ham verinizi karara dönüştürün."
+
+msgid "Data and AI training by G-Fenix. Expert-led courses on data analytics, Power BI, machine learning and AI — for teams and individuals."
+msgstr "G-Fenix veri ve yapay zeka eğitimi. Ekipler ve bireyler için veri analitiği, Power BI, makine öğrenimi ve yapay zeka."
+
+msgid "G-Fenix builds modern, fast and multilingual websites. Custom web development in Django, full SEO setup and live deployment — based in Barcelona."
+msgstr "G-Fenix modern, hızlı ve çok dilli web siteleri kurar. Django ile özel geliştirme, eksiksiz SEO kurulumu ve yayına alma. Barselona merkezli."
+
+msgid "QR Menu and digital card solutions by G-Fenix. Multilingual, always up-to-date menus for restaurants and hotels — no printing, instant updates."
+msgstr "G-Fenix'ten QR menü ve dijital kart. Restoran ve oteller için çok dilli, her zaman güncel menüler. Baskı yok, güncelleme anında."
+
+msgid "DEV Community"
+msgstr "DEV Community"
+
+msgid "Google Cloud AI & Data Blog"
+msgstr "Google Cloud AI & Data Blog"
+
+msgid "Microsoft Azure AI Blog"
+msgstr "Microsoft Azure AI Blog"
+
+msgid "OpenAI Blog"
+msgstr "OpenAI Blog"
+
+msgid "Real Python: Learn by Doing"
+msgstr "Real Python: Learn by Doing"
+
+msgid "Telegram"
+msgstr "Telegram"
+
+msgid "Towards Data Science"
+msgstr "Towards Data Science"
