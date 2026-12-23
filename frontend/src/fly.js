@@ -51,7 +51,9 @@ export default async function fly(root, still, gsap) {
   const build = () => {
     const w = innerWidth, h = stage.clientHeight, u = 7.279 / h, half = w * u / 2, mob = w < 900, top = stage.getBoundingClientRect();
     const shape = (el, name = el.dataset.shape) => {
-      const mid = el.dataset.side === 'c', sc = mob ? Math.min(.56, half / 2.75) : mid ? .62 : Math.min(1, half / 5.82), c = mid ? [0, mob ? 1.35 : 1.35] : mob ? [0, 1.55] : [(el.dataset.side === 'r' ? -1 : 1) * half * .48, 0];
+      const mid = el.dataset.side === 'c'; let sc = mob ? Math.min(.56, half / 2.75) : mid ? .62 : Math.min(1, half / 5.82), c = mid ? [0, mob ? 1.35 : 1.35] : mob ? [0, 1.55] : [(el.dataset.side === 'r' ? -1 : 1) * half * .48, 0];
+      if (mob) { // phones: the shape fills the space between the bar and the text, never behind it
+        const t = el.querySelector('h1,h2').getBoundingClientRect().top - top.top, lo = Math.max(150, t - 10), hi = 62, room = (lo - hi) * u; sc = Math.min(sc, room / 5.5); c = [0, (h / 2 - (lo + hi) / 2) * u]; }
       const src = local(name), p = new Float32Array(N * 3), g = new Float32Array(N);
       for (let n = 0; n < N; n++) { p[n * 3] = src[n * 3] * sc; p[n * 3 + 1] = src[n * 3 + 1] * sc; p[n * 3 + 2] = src[n * 3 + 2] * sc; g[n] = Math.min(1, Math.max(0, (src[n * 3] + 2.5) / 5)); }
       return { p, g, c, sway: name === 'tangle' ? 2.4 : 1 };

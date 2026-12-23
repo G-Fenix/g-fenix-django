@@ -36,7 +36,9 @@ H.night = K => {
   const W = $$('.wi', K.art).map((e, i) => [e, rnd(i + 7), rnd(i + 91)]), P = $$('.pr', K.art), clk = $('.clk', K.art), dawn = $('.dawn', K.art), sun = $('.sun', K.art), st = $('.stars', K.art), city = $('.city', K.art), G = $$('.bg1', K.art), caps = $$('.c', K.root); let lw = -1;
   return { size() {
     // houses behind the caption stay lower than its last line
-    G.forEach(g => g.removeAttribute('transform')); if (K.mob()) return; const v = K.v.getBoundingClientRect(), k = city.getScreenCTM().a, end = Math.max(...caps.map(c => c.offsetLeft + c.offsetWidth)) + 20, low = Math.max(...caps.map(c => c.offsetTop + c.offsetHeight / 2)) + 26;
+    G.forEach(g => g.removeAttribute('transform')); const ms = $('.msgs', K.art); ms.style.bottom = ms.style.height = '';
+    if (K.mob()) { const top = Math.min(...caps.map(c => c.offsetTop)); ms.style.bottom = K.v.clientHeight - top + 16 + 'px'; ms.style.height = Math.max(120, top - 100) + 'px'; return; } // phones: the messages end above the heading
+    const v = K.v.getBoundingClientRect(), k = city.getScreenCTM().a, end = Math.max(...caps.map(c => c.offsetLeft + c.offsetWidth)) + 20, low = Math.max(...caps.map(c => c.offsetTop + c.offsetHeight / 2)) + 26;
     G.forEach(g => { const r = g.getBoundingClientRect(), d = low - (r.top - v.top); if (r.left - v.left < end && d > 0) g.setAttribute('transform', `translate(0 ${d / k})`); });
   }, tick(t, p) {
     const min = (23 * 60 + 40 + Math.round(p * 500)) % 1440; clk.textContent = String(min / 60 | 0).padStart(2, '0') + ':' + String(min % 60).padStart(2, '0');
@@ -274,19 +276,20 @@ H.letter = K => {
 };
 
 /* ---------- shared runner ---------- */
-// Phones: where each drawing ends (share of the screen height). When a caption needs more room, the drawing shrinks to end above it.
-const LOW = { web: .575, cells: .55, sketch: .5, duo: .56, panel: .56, qr: .5, rings: .49, graph: .54, orbit: .54, letter: .56 };
+// Phones: where each drawing ends (share of the screen height, per caption, measured at 402x690: an iPhone with Safari's bars).
+// When a caption needs more room, the drawing shrinks to end above it.
+const LOW = { web: [.64, .585, .41], cells: [.525, .47, .563], sketch: [.485, .525], duo: [.57, .64], panel: [.553, .553, .532], qr: [.5, .612], rings: [.45, .575], graph: [.532, .395], orbit: [.532, .478], letter: [.655, .503], table: [.576, .573, .589, .535, .598], five: [.49, .44, .535, .535, .538, .545] };
 export default async function hx(root, still) {
   const v = $('.v', root), art = $('.art', root), caps = $$('.c', root), n = caps.length, K = { root, v, art, still, gsap, mx: 0, my: 0, steps: n, mob: () => innerWidth < 900 };
   await Promise.race([Promise.all(['800 60px Syne', '500 20px "DM Sans"', '700 30px Caveat', '400 15px "JetBrains Mono"'].map(f => document.fonts.load(f, 'ağşñç'))), new Promise(r => setTimeout(r, 2500))]);
-  const fx = await (H[root.dataset.h] || window.FXGL.scenes[root.dataset.h])(K); let tp = 0, p = 0, t0 = null, lw = 0, lh = 0, room = [], z = 1; const low = LOW[root.dataset.h]; art.style.transformOrigin = '50% 74px';
-  const size = () => { const w = v.clientWidth, h = v.clientHeight; if (w === lw && (w < 900 || h === lh)) return; lw = w; lh = h; fx.size?.(w, h); room = caps.map(c => low && w < 900 ? cl((c.offsetTop - 84) / (h * low - 74), .5, 1) : 1); }; size(); addEventListener('resize', size);
+  const fx = await (H[root.dataset.h] || window.FXGL.scenes[root.dataset.h])(K); let tp = 0, p = 0, t0 = null, lw = 0, lh = 0, room = [], z = 1; const low = LOW[root.dataset.h]; const board = root.dataset.h === 'board'; art.style.transformOrigin = board ? '50% 100%' : '50% 74px';
+  const size = () => { const w = v.clientWidth, h = v.clientHeight; if (w === lw && (w < 900 || h === lh)) return; lw = w; lh = h; fx.size?.(w, h); room = caps.map((c, i) => w >= 900 ? 1 : low ? cl((c.offsetTop - 88) / (h * low[i] - 74), .42, 1) : board ? cl((art.offsetTop + art.offsetHeight - 14 - Math.max(...[...c.children].map(e => c.offsetTop + e.offsetTop + e.offsetHeight))) / art.offsetHeight, .5, 1) : 1); }; size(); addEventListener('resize', size);
   addEventListener('pointermove', e => { if (e.pointerType !== 'touch') { K.mx = e.clientX / innerWidth - .5; K.my = e.clientY / innerHeight - .5; } });
   ScrollTrigger.create({ trigger: root, start: 'top top', end: 'bottom bottom', onUpdate: s => { tp = s.progress; }, onRefresh: s => { tp = s.progress; } });
   gsap.ticker.add(t => {
     const r = root.getBoundingClientRect(); if (r.bottom < 0 || r.top > innerHeight) return; t0 ??= t; p += (tp - p) * (still ? 1 : .14); if (Math.abs(tp - p) < 1e-4) p = tp;
     const f = Math.min(.09, .3 / n); let sum = 0, fits = 0; caps.forEach((c, i) => { const a = i ? ss(i / n, i / n + f, p) : 1, b = i < n - 1 ? 1 - ss((i + 1) / n - f, (i + 1) / n - .01, p) : 1; sum += a * b; fits += a * b * room[i]; c.style.opacity = a * b; c.style.visibility = a * b < .01 ? 'hidden' : 'visible'; c.style.setProperty('--dy', (1 - a) * 46 - (1 - b) * 46 + 'px'); });
-    if (low) { if (sum > .1) z += (fits / sum - z) * (still || t === t0 ? 1 : .12); art.style.transform = z > .998 ? '' : `scale(${z})`; }
+    if (low || board) { if (sum > .1) z += (fits / sum - z) * (still || t === t0 ? 1 : .12); art.style.transform = z > .998 ? '' : `scale(${z})`; }
     fx.tick(still ? 60 : t - t0, p);
   });
 }

@@ -8178,8 +8178,8 @@ msgstr "Les galetes són petits fitxers de text que un lloc web desa al seu nave
 msgid "All the cookies below are first-party cookies set by g-fenix.com. They are strictly necessary or used for a function you have requested, so they are exempt from consent under Article 22.2 LSSI-CE."
 msgstr "Totes les galetes següents són pròpies, instal·lades per g-fenix.com. Són estrictament necessàries o s'utilitzen per a una funció que vostè ha sol·licitat, per la qual cosa estan exemptes de consentiment segons l'article 22.2 LSSI-CE."
 
-msgid "The Contact page includes a Google Maps map. It is only loaded if you click “Accept” in the cookie banner or “Accept and load map” on the map itself. Once loaded, Google may set its own cookies and receive information such as your IP address. These cookies are controlled by Google, not by G-Fenix."
-msgstr "La pàgina de Contacte inclou un mapa de Google Maps. Només es carrega si fa clic a “Acceptar” al bàner de galetes o a “Acceptar i carregar el mapa” sobre el mateix mapa. Un cop carregat, Google pot instal·lar les seves pròpies galetes i rebre informació com la seva adreça IP. Aquestes galetes estan controlades per Google, no per G-Fenix."
+msgid "The footer of this website includes a Google Maps map. It is only loaded if you click “Accept” in the cookie banner or “Accept and load map” on the map itself. Once loaded, Google may set its own cookies and receive information such as your IP address. These cookies are controlled by Google, not by G-Fenix."
+msgstr "El peu de pàgina d'aquest lloc web inclou un mapa de Google Maps. Només es carrega si fa clic a “Acceptar” al bàner de galetes o a “Acceptar i carregar el mapa” sobre el mateix mapa. Un cop carregat, Google pot instal·lar les seves pròpies galetes i rebre informació com la seva adreça IP. Aquestes galetes estan controlades per Google, no per G-Fenix."
 
 msgid "More information: <a href=\"https://policies.google.com/technologies/cookies\" target=\"_blank\" rel=\"noopener\">how Google uses cookies</a>."
 msgstr "Més informació: <a href=\"https://policies.google.com/technologies/cookies\" target=\"_blank\" rel=\"noopener\">com utilitza Google les galetes</a>."
@@ -8337,8 +8337,8 @@ msgstr "servei de correu electrònic (enviament i recepció de correus)."
 msgid "AI model that powers G-Chat; it only receives the messages typed into the chat."
 msgstr "model d'IA que fa funcionar G-Chat; només rep els missatges escrits al xat."
 
-msgid "map on the Contact page; it is only loaded with your consent."
-msgstr "mapa de la pàgina de Contacte; només es carrega amb el seu consentiment."
+msgid "map in the footer of the website; it is only loaded with your consent."
+msgstr "mapa del peu de pàgina del lloc web; només es carrega amb el seu consentiment."
 
 msgid "4. International Transfers"
 msgstr "4. Transferències internacionals"
@@ -8439,8 +8439,8 @@ msgstr "Els nostres serveis s'adrecen a empreses i persones adultes. No recollim
 msgid "We apply appropriate technical and organisational measures to protect your data: all traffic is encrypted with HTTPS (TLS), access to stored messages is restricted to authorised team members, and our providers apply their own security safeguards."
 msgstr "Apliquem mesures tècniques i organitzatives adequades per protegir les seves dades: tot el trànsit es xifra mitjançant HTTPS (TLS), l'accés als missatges emmagatzemats està restringit als membres autoritzats de l'equip i els nostres proveïdors apliquen les seves pròpies garanties de seguretat."
 
-msgid "We only use technical cookies that are necessary for the website to work. The Google map on the Contact page, which sets Google cookies, is only loaded if you accept it in the cookie banner. You can find all the details in our <a href=\"%(cookie_url)s\">Cookie Policy</a>."
-msgstr "Només utilitzem galetes tècniques necessàries per al funcionament del lloc web. El mapa de Google de la pàgina de Contacte, que instal·la galetes de Google, només es carrega si l'accepta al bàner de galetes. Trobarà tots els detalls a la nostra <a href=\"%(cookie_url)s\">Política de Galetes</a>."
+msgid "We only use technical cookies that are necessary for the website to work. The Google map in the footer, which sets Google cookies, is only loaded if you accept it in the cookie banner. You can find all the details in our <a href=\"%(cookie_url)s\">Cookie Policy</a>."
+msgstr "Només utilitzem galetes tècniques necessàries per al funcionament del lloc web. El mapa de Google del peu de pàgina, que instal·la galetes de Google, només es carrega si l'accepta al bàner de galetes. Trobarà tots els detalls a la nostra <a href=\"%(cookie_url)s\">Política de Galetes</a>."
 
 msgid "We may update this policy to reflect legal or technical changes. We will publish any new version on this page with its update date and, if the changes are significant, we will let you know through a notice on the website."
 msgstr "Podem actualitzar aquesta política per reflectir canvis legals o tècnics. Publicarem qualsevol nova versió en aquesta pàgina amb la seva data d'actualització i, si els canvis són rellevants, l'informarem mitjançant un avís al lloc web."
@@ -8547,8 +8547,8 @@ msgstr "Configuració de galetes"
 msgid "Cookies"
 msgstr "Galetes"
 
-msgid "We only use the technical cookies this website needs to work. If you accept, we will also load the Google Maps map on the Contact page, which sets Google cookies."
-msgstr "Només fem servir les galetes tècniques que aquest lloc web necessita per funcionar. Si accepteu, també carregarem el mapa de Google Maps de la pàgina de Contacte, que instal·la galetes de Google."
+msgid "We only use the technical cookies this website needs to work. If you accept, we will also load the Google Maps map in the footer, which sets Google cookies."
+msgstr "Només fem servir les galetes tècniques que aquest lloc web necessita per funcionar. Si accepteu, també carregarem el mapa de Google Maps del peu de pàgina, que instal·la galetes de Google."
 
 msgid "Reject"
 msgstr "Rebutjar"
@@ -9578,12 +9578,6 @@ msgstr "Tu decideixes"
 
 msgid "No pressure. If the answer is no, the proposal still stays with you."
 msgstr "Sense pressió. Si la resposta és no, la proposta et queda igualment."
-
-msgid "Where are we?"
-msgstr "On som?"
-
-msgid "In Barcelona, and on screen wherever you are."
-msgstr "A Barcelona, i en pantalla siguis on siguis."
 
 msgid "Quality"
 msgstr "Qualitat"

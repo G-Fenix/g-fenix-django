@@ -43,38 +43,35 @@
   </div>
 </div>
 
-  <canvas id="gf-star-canvas"></canvas>
-  <div id="gf-mouse-glow"></div>
+  <canvas id="gf-light" aria-hidden="true"></canvas>
 
 <!-- ═══════════════════════ NAVBAR ═══════════════════════ -->
 <nav class="gf-navbar" id="gfNavbar">
   <div class="gf-nav-inner">
 
     <!-- LEFT: LOGO -->
-    <a class="gf-logo-wrap" href="/">
-      <img src="{% static 'images/l1ye.png' %}" alt="G-Fenix" class="gf-logo-img">
-    </a>
+    <a class="gf-logo" href="/" aria-label="G-Fenix" style="--mark:url({% static 'images/l1ye.png' %})"><i aria-hidden="true"></i><b>G-Fenix</b></a>
 
     <!-- CENTER: LINKS -->
     <ul class="gf-nav-center">
 
       <!-- SERVICES -->
       <li class="gf-nav-item gf-has-mega" data-mega="services">
-        <a class="gf-nav-link" href="#">
+        <a class="gf-nav-link" href="#" role="button" aria-expanded="false">
           {% trans "Services" %} <i class="fa-solid fa-chevron-down gf-caret"></i>
         </a>
       </li>
 
       <!-- PORTFOLIO -->
       <li class="gf-nav-item gf-has-mega" data-mega="portfolio">
-        <a class="gf-nav-link" href="#">
+        <a class="gf-nav-link" href="#" role="button" aria-expanded="false">
           {% trans "Portfolio" %} <i class="fa-solid fa-chevron-down gf-caret"></i>
         </a>
       </li>
 
       <!-- ABOUT -->
       <li class="gf-nav-item gf-has-mega" data-mega="about">
-        <a class="gf-nav-link" href="#">
+        <a class="gf-nav-link" href="#" role="button" aria-expanded="false">
           {% trans "About us" %} <i class="fa-solid fa-chevron-down gf-caret"></i>
         </a>
       </li>
@@ -83,37 +80,22 @@
       <li class="gf-nav-item">
         <a class="gf-nav-link" href="/blog">{% trans "Blog" %}</a>
       </li>
-
-      <!-- CTA inside nav links -->
-      <li class="gf-nav-item gf-nav-cta-item">
-        <a href="/contact-us" class="gf-nav-cta">{% trans "Contact Us" %}</a>
-      </li>
     </ul>
 
-    <!-- RIGHT: LANGUAGE BAR ONLY -->
+    <!-- RIGHT: LANGUAGE AND CONTACT -->
     <div class="gf-nav-actions">
       <div class="gf-lang-bar" id="gfLangBar">
-        <a href="#" onclick="gfSwitchLang('en');return false;" class="gf-lang-pill" data-lang="en">
-          <span class="fi fi-gb"></span>EN
-        </a>
-        <span class="gf-lang-sep">·</span>
-        <a href="#" onclick="gfSwitchLang('tr');return false;" class="gf-lang-pill" data-lang="tr">
-          <span class="fi fi-tr"></span>TR
-        </a>
-        <span class="gf-lang-sep">·</span>
-        <a href="#" onclick="gfSwitchLang('es');return false;" class="gf-lang-pill" data-lang="es">
-          <span class="fi fi-es"></span>ES
-        </a>
-        <span class="gf-lang-sep">·</span>
-        <a href="#" onclick="gfSwitchLang('ca');return false;" class="gf-lang-pill" data-lang="ca">
-          <span class="fi fi-es-ct"></span>CA
-        </a>
+        <a href="#" onclick="gfSwitchLang('en');return false;" class="gf-lang-pill" data-lang="en" lang="en" aria-label="English" title="English"><span class="fi fi-gb" aria-hidden="true"></span></a>
+        <a href="#" onclick="gfSwitchLang('tr');return false;" class="gf-lang-pill" data-lang="tr" lang="tr" aria-label="Türkçe" title="Türkçe"><span class="fi fi-tr" aria-hidden="true"></span></a>
+        <a href="#" onclick="gfSwitchLang('es');return false;" class="gf-lang-pill" data-lang="es" lang="es" aria-label="Español" title="Español"><span class="fi fi-es" aria-hidden="true"></span></a>
+        <a href="#" onclick="gfSwitchLang('ca');return false;" class="gf-lang-pill" data-lang="ca" lang="ca" aria-label="Català" title="Català"><span class="fi fi-es-ct" aria-hidden="true"></span></a>
       </div>
+      <div class="gf-nav-item"><a href="/contact-us" class="gf-nav-cta">{% trans "Contact Us" %}</a></div>
     </div>
 
     <!-- MOBILE TOGGLE -->
     <button class="gf-mobile-toggle" id="gfMobileToggle" aria-label="Menu">
-      <span></span><span></span><span></span>
+      <span></span><span></span>
     </button>
   </div>
 
@@ -126,10 +108,10 @@
       <!-- BUILD column -->
       <div class="gf-mega-col">
         <div class="gf-mega-col-header">
-          <i class="fa-solid fa-hammer"></i> {% trans "Build" %}
+          {% trans "Build" %}
         </div>
         <a class="gf-mega-card" href="/services/build/web-development">
-          <span class="gf-mc-icon" style="background:linear-gradient(135deg,#2563eb,#06b6d4)">
+          <span class="gf-mc-icon">
             <i class="fa-solid fa-globe"></i>
           </span>
           <div>
@@ -138,7 +120,7 @@
           </div>
         </a>
         <a class="gf-mega-card" href="/services/build/qr-menu">
-          <span class="gf-mc-icon" style="background:linear-gradient(135deg,#7c3aed,#a855f7)">
+          <span class="gf-mc-icon">
             <i class="fa-solid fa-qrcode"></i>
           </span>
           <div>
@@ -147,7 +129,7 @@
           </div>
         </a>
         <a class="gf-mega-card" href="/services/build/chatbots">
-          <span class="gf-mc-icon" style="background:linear-gradient(135deg,#b45309,#fbbf24)">
+          <span class="gf-mc-icon">
             <i class="fa-solid fa-robot"></i>
           </span>
           <div>
@@ -160,10 +142,10 @@
       <!-- DATA column -->
       <div class="gf-mega-col">
         <div class="gf-mega-col-header">
-          <i class="fa-solid fa-chart-line"></i> {% trans "Data" %}
+          {% trans "Data" %}
         </div>
         <a class="gf-mega-card" href="/services/data/data-expert-consultancy">
-          <span class="gf-mc-icon" style="background:linear-gradient(135deg,#dc2626,#fb923c)">
+          <span class="gf-mc-icon">
             <i class="fa-solid fa-magnifying-glass-chart"></i>
           </span>
           <div>
@@ -172,7 +154,7 @@
           </div>
         </a>
         <a class="gf-mega-card" href="/services/data/training">
-          <span class="gf-mc-icon" style="background:linear-gradient(135deg,#0369a1,#38bdf8)">
+          <span class="gf-mc-icon">
             <i class="fa-solid fa-graduation-cap"></i>
           </span>
           <div>
@@ -181,7 +163,7 @@
           </div>
         </a>
         <a class="gf-mega-card" href="/services/data/automation-ai">
-          <span class="gf-mc-icon" style="background:linear-gradient(135deg,#4f46e5,#818cf8)">
+          <span class="gf-mc-icon">
             <i class="fa-solid fa-bolt"></i>
           </span>
           <div>
@@ -193,7 +175,6 @@
 
       <!-- FEATURED -->
       <div class="gf-mega-featured">
-        <div class="gf-mf-label">{% trans "Featured" %}</div>
         <div class="gf-mf-title">{% trans "Free Data Audit" %}</div>
         <p class="gf-mf-desc">{% trans "Let our experts review your current data setup and deliver a free 30‑min strategy call." %}</p>
         <a class="gf-mf-btn" href="/contact-us" id="bookACallBtn">{% trans "Book a call" %} <i class="fa-solid fa-arrow-right"></i></a>
@@ -206,24 +187,14 @@
   <div class="gf-mega-panel" id="mega-portfolio">
     <div class="gf-mega-inner gf-mega-inner--wide">
       <a class="gf-port-card" href="/portfolio/references">
-        <div class="gf-pc-img" style="background:linear-gradient(135deg,#064e3b 0%,#10b981 100%)">
-          <i class="fa-solid fa-award"></i>
-        </div>
-        <div class="gf-pc-body">
-          <div class="gf-pc-title">{% trans "References" %}</div>
-          <div class="gf-pc-desc">{% trans "Clients we've worked with and results we've delivered." %}</div>
-          <span class="gf-pc-link">{% trans "See references" %} <i class="fa-solid fa-arrow-right"></i></span>
-        </div>
+        <div class="gf-pc-title">{% trans "References" %}</div>
+        <div class="gf-pc-desc">{% trans "Clients we've worked with and results we've delivered." %}</div>
+        <span class="gf-pc-link">{% trans "See references" %} <i class="fa-solid fa-arrow-right"></i></span>
       </a>
       <a class="gf-port-card" href="/portfolio/user-cases">
-        <div class="gf-pc-img" style="background:linear-gradient(135deg,#1e3a5f 0%,#3b82f6 100%)">
-          <i class="fa-solid fa-lightbulb"></i>
-        </div>
-        <div class="gf-pc-body">
-          <div class="gf-pc-title">{% trans "User Cases" %}</div>
-          <div class="gf-pc-desc">{% trans "Real problems solved across industries." %}</div>
-          <span class="gf-pc-link">{% trans "View cases" %} <i class="fa-solid fa-arrow-right"></i></span>
-        </div>
+        <div class="gf-pc-title">{% trans "User Cases" %}</div>
+        <div class="gf-pc-desc">{% trans "Real problems solved across industries." %}</div>
+        <span class="gf-pc-link">{% trans "View cases" %} <i class="fa-solid fa-arrow-right"></i></span>
       </a>
     </div>
   </div>
@@ -232,34 +203,19 @@
   <div class="gf-mega-panel" id="mega-about">
     <div class="gf-mega-inner gf-mega-inner--wide">
       <a class="gf-port-card" href="/about-us/our-team">
-        <div class="gf-pc-img" style="background:linear-gradient(135deg,#1a1a2e 0%,#adff2f 100%)">
-          <i class="fa-solid fa-people-group"></i>
-        </div>
-        <div class="gf-pc-body">
-          <div class="gf-pc-title">{% trans "Our Team" %}</div>
-          <div class="gf-pc-desc">{% trans "The passionate people building G-Fenix every day." %}</div>
-          <span class="gf-pc-link">{% trans "Meet us" %} <i class="fa-solid fa-arrow-right"></i></span>
-        </div>
+        <div class="gf-pc-title">{% trans "Our Team" %}</div>
+        <div class="gf-pc-desc">{% trans "The passionate people building G-Fenix every day." %}</div>
+        <span class="gf-pc-link">{% trans "Meet us" %} <i class="fa-solid fa-arrow-right"></i></span>
       </a>
       <a class="gf-port-card" href="/about-us/our-vision">
-        <div class="gf-pc-img" style="background:linear-gradient(135deg,#0f2027 0%,#203a43 50%,#2c5364 100%)">
-          <i class="fa-regular fa-star"></i>
-        </div>
-        <div class="gf-pc-body">
-          <div class="gf-pc-title">{% trans "Our Vision" %}</div>
-          <div class="gf-pc-desc">{% trans "Where we're headed and why it matters" %}</div>
-          <span class="gf-pc-link">{% trans "See vision" %} <i class="fa-solid fa-arrow-right"></i></span>
-        </div>
+        <div class="gf-pc-title">{% trans "Our Vision" %}</div>
+        <div class="gf-pc-desc">{% trans "Where we're headed and why it matters" %}</div>
+        <span class="gf-pc-link">{% trans "See vision" %} <i class="fa-solid fa-arrow-right"></i></span>
       </a>
       <a class="gf-port-card" href="/about-us/our-mission">
-        <div class="gf-pc-img" style="background:linear-gradient(135deg,#200122 0%,#6f0000 100%)">
-          <i class="fa-solid fa-bullseye"></i>
-        </div>
-        <div class="gf-pc-body">
-          <div class="gf-pc-title">{% trans "Our Mission" %}</div>
-          <div class="gf-pc-desc">{% trans "The core purpose that drives every decision" %}</div>
-          <span class="gf-pc-link">{% trans "Read more" %} <i class="fa-solid fa-arrow-right"></i></span>
-        </div>
+        <div class="gf-pc-title">{% trans "Our Mission" %}</div>
+        <div class="gf-pc-desc">{% trans "The core purpose that drives every decision" %}</div>
+        <span class="gf-pc-link">{% trans "Read more" %} <i class="fa-solid fa-arrow-right"></i></span>
       </a>
     </div>
   </div>
@@ -272,41 +228,41 @@
 <!-- ═══════════════════════ MOBILE NAV ═══════════════════════ -->
 <div class="gf-mobile-nav" id="gfMobileNav">
   <div class="gf-mob-header">
-    <img src="{% static 'images/l1ye.png' %}" alt="G-Fenix" class="gf-logo-img">
-    <button class="gf-mob-close" id="gfMobClose"><i class="fa-solid fa-xmark"></i></button>
+    <a class="gf-logo" href="/" aria-label="G-Fenix" style="--mark:url({% static 'images/l1ye.png' %})"><i aria-hidden="true"></i><b>G-Fenix</b></a>
+    <button class="gf-mob-close" id="gfMobClose" aria-label="{% trans "Close" %}"><i class="fa-solid fa-xmark"></i></button>
   </div>
   <div class="gf-mob-body">
     <div class="gf-mob-section">
       <div class="gf-mob-title">{% trans "Services" %}</div>
-      <a href="/services/build/web-development"><i class="fa-solid fa-globe"></i> {% trans "Web Development" %}</a>
-      <a href="/services/build/qr-menu"><i class="fa-solid fa-qrcode"></i> {% trans "QR Menu Solutions" %}</a>
-      <a href="/services/build/chatbots"><i class="fa-solid fa-robot"></i> {% trans "Chatbot & AI Agents" %}</a>
-      <a href="/services/data/data-expert-consultancy"><i class="fa-solid fa-magnifying-glass-chart"></i> {% trans "Data Expert Consultancy" %}</a>
-      <a href="/services/data/training"><i class="fa-solid fa-graduation-cap"></i> {% trans "Data & AI Training" %}</a>
-      <a href="/services/data/automation-ai"><i class="fa-solid fa-bolt"></i> {% trans "Automation & AI" %}</a>
+      <a href="/services/build/web-development">{% trans "Web Development" %}</a>
+      <a href="/services/build/qr-menu">{% trans "QR Menu Solutions" %}</a>
+      <a href="/services/build/chatbots">{% trans "Chatbot & AI Agents" %}</a>
+      <a href="/services/data/data-expert-consultancy">{% trans "Data Expert Consultancy" %}</a>
+      <a href="/services/data/training">{% trans "Data & AI Training" %}</a>
+      <a href="/services/data/automation-ai">{% trans "Automation & AI" %}</a>
     </div>
     <div class="gf-mob-section">
       <div class="gf-mob-title">{% trans "Portfolio" %}</div>
-      <a href="/portfolio/references"><i class="fa-solid fa-award"></i> {% trans "References" %}</a>
-      <a href="/portfolio/user-cases"><i class="fa-solid fa-lightbulb"></i> {% trans "User Cases" %}</a>
+      <a href="/portfolio/references">{% trans "References" %}</a>
+      <a href="/portfolio/user-cases">{% trans "User Cases" %}</a>
     </div>
     <div class="gf-mob-section">
       <div class="gf-mob-title">{% trans "About us" %}</div>
-      <a href="/about-us/our-team"><i class="fa-solid fa-people-group"></i> {% trans "Our Team" %}</a>
-      <a href="/about-us/our-vision"><i class="fa-regular fa-star"></i> {% trans "Our Vision" %}</a>
-      <a href="/about-us/our-mission"><i class="fa-solid fa-bullseye"></i> {% trans "Our Mission" %}</a>
+      <a href="/about-us/our-team">{% trans "Our Team" %}</a>
+      <a href="/about-us/our-vision">{% trans "Our Vision" %}</a>
+      <a href="/about-us/our-mission">{% trans "Our Mission" %}</a>
     </div>
     <div class="gf-mob-section">
-      <a href="/blog"><i class="fa-solid fa-newspaper"></i> {% trans "Blog" %}</a>
-      <a href="/contact-us" class="gf-mob-cta-link"><i class="fa-regular fa-envelope"></i> {% trans "Contact Us" %}</a>
+      <a href="/blog">{% trans "Blog" %}</a>
+      <a href="/contact-us" class="gf-mob-cta-link">{% trans "Contact Us" %}</a>
     </div>
     <div class="gf-mob-section">
       <div class="gf-mob-title">{% trans "Language" %}</div>
       <div class="gf-mob-lang">
-        <a href="#" onclick="gfSwitchLang('en');return false;"><span class="fi fi-gb gf-lang-flag"></span><span class="gf-lang-code">EN</span></a>
-        <a href="#" onclick="gfSwitchLang('tr');return false;"><span class="fi fi-tr gf-lang-flag"></span><span class="gf-lang-code">TR</span></a>
-        <a href="#" onclick="gfSwitchLang('es');return false;"><span class="fi fi-es gf-lang-flag"></span><span class="gf-lang-code">ES</span></a>
-        <a href="#" onclick="gfSwitchLang('ca');return false;"><span class="fi fi-es-ct gf-lang-flag"></span><span class="gf-lang-code">CA</span></a>
+        <a href="#" onclick="gfSwitchLang('en');return false;" lang="en" aria-label="English" title="English"><span class="fi fi-gb" aria-hidden="true"></span></a>
+        <a href="#" onclick="gfSwitchLang('tr');return false;" lang="tr" aria-label="Türkçe" title="Türkçe"><span class="fi fi-tr" aria-hidden="true"></span></a>
+        <a href="#" onclick="gfSwitchLang('es');return false;" lang="es" aria-label="Español" title="Español"><span class="fi fi-es" aria-hidden="true"></span></a>
+        <a href="#" onclick="gfSwitchLang('ca');return false;" lang="ca" aria-label="Català" title="Català"><span class="fi fi-es-ct" aria-hidden="true"></span></a>
       </div>
     </div>
   </div>
@@ -353,15 +309,31 @@
     </div>
   </div>
 
-  <!-- MAIN FOOTER GRID -->
+  <!-- CONTACT AND MAP -->
+  <div class="gf-footer-reach">
+    <div class="gf-reach-txt">
+      <a class="big" href="mailto:hello@g-fenix.com">hello@g-fenix.com</a>
+      <a class="big" href="tel:+34630176674">+34 630 176 674</a>
+      <ul>
+        <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i>{% trans "Barcelona, Spain" %}</li>
+        <li><i class="fa-regular fa-clock" aria-hidden="true"></i>{% trans "Mon – Fri, 9am – 6pm GMT" %}</li>
+      </ul>
+      <a class="gf-map-link" href="https://maps.google.com/?q=41.351395998227716,2.1037110755320554&amp;t=k" target="_blank" rel="noopener">{% trans "Open in Google Maps" %} <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+    </div>
+    <div class="gf-map" id="gfMap">
+      <div class="gf-map-ask">
+        <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+        <p>{% trans "This map is provided by Google Maps, which sets its own cookies. It is only loaded with your consent." %}</p>
+        <button type="button" class="gf-fcta-btn">{% trans "Accept and load map" %}</button>
+      </div>
+      <iframe hidden data-src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d2710.358884257943!2d2.1037110755320554!3d41.351395998227716!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zNDHCsDIxJzA1LjAiTiAywrAwNicyMi42IkU!5e1!3m2!1sen!2ses!4v1781772068922!5m2!1sen!2ses" loading="lazy" allowfullscreen title="{% trans "G-Fenix Location" %}" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+  </div>
+
+  <!-- LINKS -->
   <div class="gf-footer-body">
     <div class="gf-footer-grid">
-
-      <!-- BRAND -->
       <div class="gf-footer-brand">
-        <a href="/">
-          <img src="{% static 'images/l1ye.png' %}" alt="G-Fenix" class="gf-footer-logo">
-        </a>
         <p>{% trans "Building modern web solutions, training future experts, and consulting businesses with data-driven strategies." %}</p>
         <div class="gf-social">
           <a href="https://www.instagram.com/hellogfenix/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
@@ -372,10 +344,8 @@
           <a href="mailto:hello@g-fenix.com" aria-label="Email"><i class="fa-regular fa-envelope"></i></a>
         </div>
       </div>
-
-      <!-- SERVICES -->
       <div class="gf-footer-col">
-        <h6>{% trans "Services" %}</h6>
+        <h3>{% trans "Services" %}</h3>
         <ul>
           <li><a href="/services/build/web-development">{% trans "Web Development" %}</a></li>
           <li><a href="/services/build/qr-menu">{% trans "QR Menu Solutions" %}</a></li>
@@ -385,10 +355,8 @@
           <li><a href="/services/data/automation-ai">{% trans "Automation & AI" %}</a></li>
         </ul>
       </div>
-
-      <!-- COMPANY -->
       <div class="gf-footer-col">
-        <h6>{% trans "About Us" %}</h6>
+        <h3>{% trans "About Us" %}</h3>
         <ul>
           <li><a href="/about-us/our-team">{% trans "Our Team" %}</a></li>
           <li><a href="/about-us/our-mission">{% trans "Our Mission" %}</a></li>
@@ -396,15 +364,15 @@
           <li><a href="/blog">{% trans "Blog" %}</a></li>
         </ul>
       </div>
-
-      <!-- PORTFOLIO -->
       <div class="gf-footer-col">
-        <h6>{% trans "Portfolio" %}</h6>
+        <h3>{% trans "Portfolio" %}</h3>
         <ul>
           <li><a href="/portfolio/references">{% trans "References" %}</a></li>
           <li><a href="/portfolio/user-cases">{% trans "User Cases" %}</a></li>
         </ul>
-        <h6 class="mt-4">{% trans "Legal" %}</h6>
+      </div>
+      <div class="gf-footer-col">
+        <h3>{% trans "Legal" %}</h3>
         <ul>
           <li><a href="/legal/legal-notice">{% trans "Legal Notice" %}</a></li>
           <li><a href="/legal/privacy-policy">{% trans "Privacy Policy" %}</a></li>
@@ -412,19 +380,6 @@
           <li><a href="/legal/terms-of-service">{% trans "Terms of Service" %}</a></li>
         </ul>
       </div>
-
-      <!-- CONTACT -->
-      <div class="gf-footer-col gf-footer-contact">
-        <h6>{% trans "Contact Us" %}</h6>
-        <ul>
-          <li><a href="tel:+34630176674"><i class="fa-solid fa-phone" aria-hidden="true"></i><span>+34 630 176 674</span></a></li>
-          <li><a href="https://wa.me/34630176674" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i><span>WhatsApp</span></a></li>
-          <li><a href="mailto:hello@g-fenix.com"><i class="fa-regular fa-envelope" aria-hidden="true"></i><span>hello@g-fenix.com</span></a></li>
-          <li><div><i class="fa-solid fa-location-dot" aria-hidden="true"></i><span>{% trans "Barcelona, Spain" %}</span></div></li>
-          <li><div><i class="fa-regular fa-clock" aria-hidden="true"></i><span>{% trans "Mon – Fri, 9am – 6pm GMT" %}</span></div></li>
-        </ul>
-      </div>
-
     </div>
 
     <!-- GIANT WORDMARK (decorative) -->
@@ -434,10 +389,10 @@
     <div class="gf-footer-bottom">
       <span>© 2025 G-Fenix. {% trans "All rights reserved." %} · <button type="button" class="gf-cookie-settings-btn" onclick="gfCookieSettings()">{% trans "Cookie settings" %}</button></span>
       <div class="gf-footer-bottom-lang">
-        <a href="#" onclick="gfSwitchLang('en');return false;"><span class="fi fi-gb gf-flag-sm"></span> EN</a>
-        <a href="#" onclick="gfSwitchLang('tr');return false;"><span class="fi fi-tr gf-flag-sm"></span> TR</a>
-        <a href="#" onclick="gfSwitchLang('es');return false;"><span class="fi fi-es gf-flag-sm"></span> ES</a>
-        <a href="#" onclick="gfSwitchLang('ca');return false;"><span class="fi fi-es-ct gf-flag-sm"></span> CA</a>
+        <a href="#" onclick="gfSwitchLang('en');return false;" lang="en" aria-label="English" title="English"><span class="fi fi-gb" aria-hidden="true"></span></a>
+        <a href="#" onclick="gfSwitchLang('tr');return false;" lang="tr" aria-label="Türkçe" title="Türkçe"><span class="fi fi-tr" aria-hidden="true"></span></a>
+        <a href="#" onclick="gfSwitchLang('es');return false;" lang="es" aria-label="Español" title="Español"><span class="fi fi-es" aria-hidden="true"></span></a>
+        <a href="#" onclick="gfSwitchLang('ca');return false;" lang="ca" aria-label="Català" title="Català"><span class="fi fi-es-ct" aria-hidden="true"></span></a>
       </div>
     </div>
   </div>
@@ -447,7 +402,7 @@
 <!-- ══ COOKIE CONSENT ══ -->
 <div class="gf-cookie" id="gfCookieBanner" role="dialog" aria-live="polite" aria-labelledby="gfCookieTitle" hidden>
   <div class="gf-cookie-title" id="gfCookieTitle"><i class="fa-solid fa-cookie-bite"></i> {% trans "Cookies" %}</div>
-  <p>{% trans "We only use the technical cookies this website needs to work. If you accept, we will also load the Google Maps map on the Contact page, which sets Google cookies." %} <a href="{% url 'cookiepolicy' %}">{% trans "Cookie Policy" %}</a></p>
+  <p>{% trans "We only use the technical cookies this website needs to work. If you accept, we will also load the Google Maps map in the footer, which sets Google cookies." %} <a href="{% url 'cookiepolicy' %}">{% trans "Cookie Policy" %}</a></p>
   <div class="gf-cookie-actions">
     <button type="button" class="gf-cookie-btn" data-consent="rejected">{% trans "Reject" %}</button>
     <button type="button" class="gf-cookie-btn" data-consent="accepted">{% trans "Accept" %}</button>
@@ -467,6 +422,16 @@
   }
   window.gfConsent = { get: get, accept: function () { set('accepted'); } };
   window.gfCookieSettings = function () { banner.hidden = false; };
+
+  /* Google Maps in the footer: only after consent, and only once the footer is near */
+  var map = document.getElementById('gfMap'), frame = map.querySelector('iframe'), near = false;
+  function loadMap() {
+    if (!near || get() !== 'accepted' || !frame.dataset.src) return;
+    frame.src = frame.dataset.src; frame.removeAttribute('data-src'); frame.hidden = false; map.querySelector('.gf-map-ask').remove();
+  }
+  map.querySelector('button').addEventListener('click', window.gfConsent.accept);
+  document.addEventListener('gf:consent', loadMap);
+  new IntersectionObserver(function (e, o) { if (e.some(function (x) { return x.isIntersecting; })) { near = true; o.disconnect(); loadMap(); } }, { rootMargin: '900px' }).observe(map);
   banner.querySelectorAll('[data-consent]').forEach(function (btn) {
     btn.addEventListener('click', function () { set(btn.dataset.consent); });
   });
@@ -486,6 +451,7 @@ AOS.init({ once: false, duration: 800, offset: 60, easing: 'ease-out-quart' });
 (function(){
   const items = document.querySelectorAll('.gf-has-mega');
   const overlay = document.getElementById('gfOverlay');
+  const bar = document.getElementById('gfNavbar');
   let openPanel = null;
   let closeTimer = null;
 
@@ -497,13 +463,16 @@ AOS.init({ once: false, duration: 800, offset: 60, easing: 'ease-out-quart' });
     if (openPanel && openPanel !== panel) closeMega();
     openPanel = panel;
     item.classList.add('is-active');
+    item.querySelector('.gf-nav-link').setAttribute('aria-expanded', 'true');
+    bar.classList.add('is-open');
     panel.classList.add('is-open');
     overlay.classList.add('is-visible');
   }
 
   function closeMega() {
     if (!openPanel) return;
-    document.querySelectorAll('.gf-has-mega').forEach(i => i.classList.remove('is-active'));
+    document.querySelectorAll('.gf-has-mega').forEach(i => { i.classList.remove('is-active'); i.querySelector('.gf-nav-link').setAttribute('aria-expanded', 'false'); });
+    bar.classList.remove('is-open');
     openPanel.classList.remove('is-open');
     overlay.classList.remove('is-visible');
     openPanel = null;
@@ -511,6 +480,11 @@ AOS.init({ once: false, duration: 800, offset: 60, easing: 'ease-out-quart' });
 
   items.forEach(item => {
     item.addEventListener('mouseenter', () => openMega(item));
+    item.querySelector('.gf-nav-link').addEventListener('click', e => { e.preventDefault(); openMega(item); });
+    item.querySelector('.gf-nav-link').addEventListener('keydown', e => {
+      if (e.key === ' ') { e.preventDefault(); openMega(item); }
+      if (e.key === 'ArrowDown') { e.preventDefault(); openMega(item); setTimeout(() => openPanel && openPanel.querySelector('a').focus(), 60); }
+    });
     item.addEventListener('mouseleave', () => {
       closeTimer = setTimeout(closeMega, 150);
     });
@@ -523,16 +497,23 @@ AOS.init({ once: false, duration: 800, offset: 60, easing: 'ease-out-quart' });
     });
   });
 
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') closeMega(); });
+
+  /* Underline the part of the site you are in */
+  const here = location.pathname.replace(/^\/(tr|es|ca)(?=\/)/, '');
+  [['services', '/services/'], ['portfolio', '/portfolio/'], ['about', '/about-us/']].forEach(([k, p]) => { if (here.startsWith(p)) document.querySelector('[data-mega=' + k + '] .gf-nav-link').setAttribute('aria-current', 'true'); });
+  if (here.startsWith('/blog')) document.querySelector('.gf-nav-center a[href$="/blog"]').setAttribute('aria-current', 'page');
+
   const bookBtn = document.getElementById('bookACallBtn');
   if (bookBtn) {
     bookBtn.addEventListener('click', function(e) {
       e.preventDefault();
       closeMega();
-      window.location.href = '/contact-us';
+      window.location.href = bookBtn.href;
     });
   }
 
-  overlay.addEventListener('mouseenter', closeMega);
+  overlay.addEventListener('pointermove', closeMega);
 
   const navbar = document.getElementById('gfNavbar');
   let lastY = 0;
@@ -961,7 +942,7 @@ window.addEventListener('load', function() {
     if (a.dataset.lang === current) a.classList.add('active');
   });
   /* Mark active in mobile lang grid */
-  document.querySelectorAll('.gf-mob-lang a').forEach(function(a){
+  document.querySelectorAll('.gf-mob-lang a, .gf-footer-bottom-lang a').forEach(function(a){
     var fn = a.getAttribute('onclick') || '';
     var m = fn.match(/gfSwitchLang\('([^']+)'\)/);
     if (m && m[1] === current) a.classList.add('active');
@@ -985,94 +966,8 @@ window.addEventListener('load', function() {
 }());
 </script>
 
-<!-- Star canvas + Mouse glow -->
-<script>
-(function () {
-  const cv = document.getElementById('gf-star-canvas');
-  if (!cv) return;
-  const calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  let W, H, mx = -9999, my = -9999;
-  function resize() { W = window.innerWidth; H = window.innerHeight; }
-  resize();
-  window.addEventListener('resize', resize);
-  const stars = Array.from({ length: 200 }, () => ({
-    x: Math.random(), y: Math.random(),
-    r: Math.random() * 1.3 + 0.2,
-    base: Math.random() * .4 + .06,
-    twinkle: Math.random() * Math.PI * 2
-  }));
-  document.addEventListener('mousemove', e => { mx = e.clientX; my = e.clientY; });
-
-  /* Sections marked data-tone="light" have a coloured or white background:
-     the same stars turn dark there, so they stay visible and never move. */
-  const light = [...document.querySelectorAll('[data-tone]')];
-  window.gfSkies = window.gfSkies || [];
-  window.gfLightAt = function (x, y) {
-    for (const s of window.gfSkies) {
-      const r = s.cv.getBoundingClientRect();
-      if (y >= r.top && y < r.bottom && r.height) return s.light(x);
-    }
-    return light.some(el => { if (el.dataset.tone !== 'light') return false; const r = el.getBoundingClientRect(); return y >= r.top && y < r.bottom; });
-  };
-
-  function paint(canvas, top, isLight) {
-    const h = canvas === cv ? H : canvas.clientHeight;
-    if (canvas.width !== W || canvas.height !== h) { canvas.width = W; canvas.height = h; }
-    const ctx = canvas.getContext('2d');
-    ctx.clearRect(0, 0, W, h);
-    stars.forEach(s => {
-      const px = s.x * W, py = s.y * H, dy = py - top;
-      if (dy < 0 || dy > h) return;
-      const boost = Math.max(0, 1 - Math.hypot(px - mx, py - my) / 280) * .6;
-      const a = Math.min(1, s.base + Math.sin(s.twinkle) * .18 + boost), dark = isLight(px, py);
-      if (boost > .05) {
-        ctx.beginPath();
-        ctx.arc(px, dy, (s.r + boost * 2) * 2.5, 0, Math.PI * 2);
-        ctx.fillStyle = dark ? `rgba(255,255,255,${boost * .55})` : `rgba(34,211,238,${boost * .12})`;
-        ctx.fill();
-      }
-      ctx.beginPath();
-      ctx.arc(px, dy, s.r + boost * 1.2, 0, Math.PI * 2);
-      ctx.fillStyle = dark ? `rgba(10,12,16,${a * .6})` : boost > .06 ? `rgba(173,255,47,${a * .7})` : `rgba(210,225,255,${a})`;
-      ctx.fill();
-    });
-  }
-  /* Navbar: every item takes the colour that reads best on what is behind it */
-  const nav = document.getElementById('gfNavbar'), navItems = [...nav.querySelectorAll('.gf-nav-item,.gf-lang-pill,.gf-lang-sep,.gf-mobile-toggle')];
-  let frame = 0;
-  function tintNav() {
-    if (frame++ % 4 || nav.classList.contains('is-hidden')) return;
-    const y = nav.offsetHeight / 2;
-    nav.classList.toggle('on-light', window.gfLightAt(W / 2, y));
-    const hits = navItems.map(e => { const r = e.getBoundingClientRect(); return r.width > 0 && window.gfLightAt(r.left + r.width / 2, y); });
-    navItems.forEach((e, i) => e.classList.toggle('on-light', hits[i]));
-  }
-  (function draw() {
-    tintNav();
-    if (!calm) stars.forEach(s => { s.twinkle += .014; });
-    const bands = light.filter(el => el.dataset.tone === 'light').map(el => el.getBoundingClientRect()).filter(r => r.bottom > 0 && r.top < H);
-    paint(cv, 0, (x, y) => bands.some(r => y >= r.top && y < r.bottom));
-    window.gfSkies.forEach(s => { const r = s.cv.getBoundingClientRect(); if (r.bottom > 0 && r.top < H) paint(s.cv, r.top, s.light); });
-    requestAnimationFrame(draw);
-  })();
-
-  /* Mouse glow */
-  const g = document.getElementById('gf-mouse-glow');
-  if (g) {
-    document.addEventListener('mousemove', e => {
-      g.style.left = e.clientX + 'px';
-      g.style.top  = e.clientY + 'px';
-    });
-  }
-  /* The G-Chat robot looks towards the pointer */
-  const bot = document.querySelector('.gf-bot');
-  if (bot) document.addEventListener('mousemove', e => {
-    const r = bot.getBoundingClientRect(), dx = e.clientX - r.left - r.width / 2, dy = e.clientY - r.top - r.height / 2, d = Math.hypot(dx, dy) || 1, k = Math.min(1, d / 160);
-    bot.style.setProperty('--ex', (dx / d * 5 * k).toFixed(1) + 'px');
-    bot.style.setProperty('--ey', (dy / d * 4 * k).toFixed(1) + 'px');
-  }, { passive: true });
-})();
-</script>
+<!-- Living background; colours of the navbar, its dropdowns and the cursor -->
+<script src="{% static 'js/ambient.js' %}"></script>
 
 <!-- Custom cursor JS: a dot inside a ring. The ring trails, stretches with speed and opens up over anything clickable. -->
 <script>
@@ -1080,7 +975,7 @@ window.addEventListener('load', function() {
   if (window.matchMedia('(hover: none)').matches) return;
   const dot  = document.getElementById('gf-cursor-dot');
   const ring = document.getElementById('gf-cursor-ring');
-  let onDark = false;
+  let onDark = false, onLight = false;
   if (!dot || !ring) return;
 
   let rx = -999, ry = -999, dx = -999, dy = -999, seen = false;
@@ -1100,12 +995,12 @@ window.addEventListener('load', function() {
     ring.style.setProperty('--r', Math.atan2(vy, vx) + 'rad');
     ring.style.setProperty('--sx', 1 + v);
     ring.style.setProperty('--sy', 1 - v * .6);
-    if (seen && window.gfLightAt) document.body.classList.toggle('gf-on-light', !onDark && window.gfLightAt(dx, dy));
+    if (seen && window.gfLightAt) document.body.classList.toggle('gf-on-light', onLight || (!onDark && window.gfLightAt(dx, dy)));
     requestAnimationFrame(animRing);
   })();
 
   const hot = 'a,button,input,textarea,label,summary,[role="button"]';
-  document.addEventListener('mouseover', e => { onDark = !!(e.target.closest && e.target.closest('.who,.gf-mega-panel')); });
+  document.addEventListener('mouseover', e => { onDark = !!(e.target.closest && e.target.closest('.who,.gf-mega-panel:not(.on-light)')); onLight = !!(e.target.closest && e.target.closest('.tape')); });
   document.addEventListener('mouseover', e => document.body.classList.toggle('gf-hovering', !!(e.target.closest && e.target.closest(hot))));
   document.addEventListener('mousedown', () => document.body.classList.add('gf-press'));
   document.addEventListener('mouseup', () => document.body.classList.remove('gf-press'));

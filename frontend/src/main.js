@@ -97,10 +97,6 @@ if ($('#cuForm')) {
     btn.disabled = false; btn.innerHTML = label;
   };
   $('#cuResend').onclick = () => { f.reset(); own = false; press(chips, null); done.hidden = true; f.hidden = false; ScrollTrigger.refresh(); $('#cuFirst').focus(); };
-
-  // Google Maps only loads after cookie consent (see the cookie banner in layout.html)
-  const box = $('#cuMapConsent'), fr = $('.map iframe'), load = () => { if (!fr.dataset.src) return; fr.src = fr.dataset.src; fr.removeAttribute('data-src'); fr.hidden = false; box.remove(); };
-  $('#cuMapLoad').onclick = () => window.gfConsent.accept(); document.addEventListener('gf:consent', e => { if (e.detail === 'accepted') load(); }); if (window.gfConsent.get() === 'accepted') load();
 }
 
 /* ---------- gallery videos: loaded and played only while on screen ---------- */

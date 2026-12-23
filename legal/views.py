@@ -3,7 +3,7 @@ from datetime import date
 from django.shortcuts import render
 
 # Date shown as "Last updated" on every legal page. Bump it whenever the texts change.
-LAST_UPDATED = date(2026, 10, 13)
+LAST_UPDATED = date(2026, 12, 23)
 
 # Identity of the website owner, required by Art. 10 LSSI-CE (Legal Notice) and
 # Art. 13 GDPR (Privacy Policy). Empty fields are simply not displayed.
